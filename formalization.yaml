@@ -1,0 +1,238 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
+  description: >-
+    Proves unconditionally that the minimum number of fragments of a 2-avoidable loopless
+    4-variable xyx-formula is 9, answering the four-variable fewer-fragments problem in
+    Section 7 of Ochem and Rosenfeld (2021). The fixed point w = sigma^omega(0) of the binary
+    bifix morphism sigma(0) = 001011, sigma(1) = 0011001 avoids the 9-fragment formula
+    F_{S_1} = ABA.BAB.ACA.CAC.BCB.CBC.ADA.BDB.CDC, certified by a reflected 2,829-state
+    pure-kernel descent closure. Conversely, partitioning all 4,096 loopless 4-vertex digraphs
+    into 217 non-empty S_4 isomorphism classes proves every class with at most 8 arcs embeds
+    into one of five maximal digraphs M_1..M_5, all five refuted inside Lean 4 via reflected
+    two-sided factor-learning DAGs. Pure-kernel Lean 4.35 + Mathlib formalization covering all
+    7 of 7 main results across 56 modules (362 audited theorems, 36 compared theorems, zero
+    sorry, zero native_decide, standard axioms only).
+    https://mathdiscoveries.org/results/xyx-fewest-fragments
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["68R15", "05C20", "05A05", "68V20"]
+
+sources:
+  - title: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/xyx-fewest-fragments"
+    type: paper
+    location: "https://mathdiscoveries.org/results/xyx-fewest-fragments"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion version 3 working paper. Covers all 7/7 main results, 4/4 abstract claims, and
+      2/2 headline results unconditionally in pure-kernel Lean 4 (56 modules, 362 audited
+      theorems, 36 compared theorems). Generated and checked by AI systems. No human
+      mathematician has yet refereed the proof.
+  - title: "Avoidability of palindrome patterns"
+    authors:
+      - "Pascal Ochem"
+      - "Matthieu Rosenfeld"
+    id: "https://doi.org/10.37236/9593"
+    type: paper
+    location: "Electronic Journal of Combinatorics 28(1) (2021), #P1.4"
+    relationship: background
+    note: "Introduces xyx-formulas of digraphs, proves Theorem 23 (12 fragments on 4 variables), and poses the fewer-fragments problem in Section 7."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    All 36 compared theorems and all 362 audited public theorems across the 56-module
+    XYXAvoid.FewestFragments closure compile cleanly under leanprover/lean4:v4.35.0 with
+    Mathlib, zero sorry, zero native_decide, and only standard axioms
+    [propext, Classical.choice, Quot.sound]. sorry_count does not count the sorry bodies of
+    the statements in Challenge.lean, which Solution.lean proves.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems discovered the bifix morphism sigma, constructed the factor-learning DAG and reflected descent certificates in Lean 4.35, and audited statement fidelity and the companion manuscript."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: ""
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems"
+  notes: >-
+    All 7 Lean-proved main results passed cross-family statement-fidelity audits and full
+    axiom verification across all 362 public theorems in the 56-module closure. No human
+    mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "XYXAvoid"
+  statements:
+    - source: "r10_2_1_le8_unavoidable_uncond"
+      lean: "XYXAvoid.r10_2_1_le8_unavoidable_uncond"
+      module: "Solution"
+      status: proved
+    - source: "thm_nine_suffice"
+      lean: "XYXAvoid.thm_nine_suffice"
+      module: "Solution"
+      status: proved
+    - source: "min_avoidable_fragments_eq_9"
+      lean: "XYXAvoid.min_avoidable_fragments_eq_9"
+      module: "Solution"
+      status: proved
+    - source: "W_sigma_avoids_S1"
+      lean: "XYXAvoid.W_sigma_avoids_S1"
+      module: "Solution"
+      status: proved
+    - source: "S1_avoidable2"
+      lean: "XYXAvoid.S1_avoidable2"
+      module: "Solution"
+      status: proved
+    - source: "lem_card_classes_complete"
+      lean: "XYXAvoid.lem_card_classes_complete"
+      module: "Solution"
+      status: proved
+    - source: "card_classes_4"
+      lean: "XYXAvoid.card_classes_4"
+      module: "Solution"
+      status: proved
+    - source: "card_all_classes_4"
+      lean: "XYXAvoid.card_all_classes_4"
+      module: "Solution"
+      status: proved
+    - source: "lem_mask_dichotomy_complete"
+      lean: "XYXAvoid.lem_mask_dichotomy_complete"
+      module: "Solution"
+      status: proved
+    - source: "mask4_dichotomy"
+      lean: "XYXAvoid.mask4_dichotomy"
+      module: "Solution"
+      status: proved
+    - source: "not_above_and_below"
+      lean: "XYXAvoid.not_above_and_below"
+      module: "Solution"
+      status: proved
+    - source: "lem_le8_unavoidable_complete"
+      lean: "XYXAvoid.lem_le8_unavoidable_complete"
+      module: "Solution"
+      status: proved
+    - source: "all_le8_arcs_unavoidable"
+      lean: "XYXAvoid.all_le8_arcs_unavoidable"
+      module: "Solution"
+      status: proved
+    - source: "arcCount_ge_9_of_avoidable"
+      lean: "XYXAvoid.arcCount_ge_9_of_avoidable"
+      module: "Solution"
+      status: proved
+    - source: "freeze_or_desub_soundness"
+      lean: "XYXAvoid.freeze_or_desub_soundness"
+      module: "Solution"
+      status: proved
+    - source: "five_maximal_unavoidable"
+      lean: "XYXAvoid.five_maximal_unavoidable"
+      module: "Solution"
+      status: proved
+    - source: "M1_not_avoidable2"
+      lean: "XYXAvoid.M1_not_avoidable2"
+      module: "Solution"
+      status: proved
+    - source: "M2_not_avoidable2"
+      lean: "XYXAvoid.M2_not_avoidable2"
+      module: "Solution"
+      status: proved
+    - source: "M3_not_avoidable2"
+      lean: "XYXAvoid.M3_not_avoidable2"
+      module: "Solution"
+      status: proved
+    - source: "M4_not_avoidable2"
+      lean: "XYXAvoid.M4_not_avoidable2"
+      module: "Solution"
+      status: proved
+    - source: "M5_not_avoidable2"
+      lean: "XYXAvoid.M5_not_avoidable2"
+      module: "Solution"
+      status: proved
+    - source: "sigma_bifix_coding"
+      lean: "XYXAvoid.sigma_bifix_coding"
+      module: "Solution"
+      status: proved
+    - source: "fSigma_isPrefixCode"
+      lean: "XYXAvoid.fSigma_isPrefixCode"
+      module: "Solution"
+      status: proved
+    - source: "fSigma_isSuffixCode"
+      lean: "XYXAvoid.fSigma_isSuffixCode"
+      module: "Solution"
+      status: proved
+    - source: "applyMorph_fSigma_injective"
+      lean: "XYXAvoid.applyMorph_fSigma_injective"
+      module: "Solution"
+      status: proved
+    - source: "avoidable2_of_hom"
+      lean: "XYXAvoid.avoidable2_of_hom"
+      module: "Solution"
+      status: proved
+    - source: "avoidable2_of_emb"
+      lean: "XYXAvoid.avoidable2_of_emb"
+      module: "Solution"
+      status: proved
+    - source: "min7_antichain"
+      lean: "XYXAvoid.min7_antichain"
+      module: "Solution"
+      status: proved
+    - source: "max5_antichain"
+      lean: "XYXAvoid.max5_antichain"
+      module: "Solution"
+      status: proved
+    - source: "no_min7_embeds_max5"
+      lean: "XYXAvoid.no_min7_embeds_max5"
+      module: "Solution"
+      status: proved
+    - source: "r10_2_1_le8_unavoidable"
+      lean: "XYXAvoid.r10_2_1_le8_unavoidable"
+      module: "Solution"
+      status: proved
+    - source: "lt_iterMorph_length"
+      lean: "XYXAvoid.lt_iterMorph_length"
+      module: "Solution"
+      status: proved
+    - source: "fSigma_nonempty"
+      lean: "XYXAvoid.fSigma_nonempty"
+      module: "Solution"
+      status: proved
+    - source: "fSigma_prolongable"
+      lean: "XYXAvoid.fSigma_prolongable"
+      module: "Solution"
+      status: proved
+    - source: "canon4Val_lt"
+      lean: "XYXAvoid.canon4Val_lt"
+      module: "Solution"
+      status: proved
+    - source: "embedsMask_iff_bool"
+      lean: "XYXAvoid.embedsMask_iff_bool"
+      module: "Solution"
+      status: proved
