@@ -42,7 +42,7 @@ namespace XYXAvoid
 
 section SigmaMorphism
 
-/-- The R10-2-1 binary bifix morphism `σ : Bool → List Bool`:
+/-- The binary bifix morphism `σ : Bool → List Bool`:
 `0 ↦ 001011`, `1 ↦ 0011001`. -/
 def fSigma : Bool → List Bool
   | false => [false, false, true, false, true, true]

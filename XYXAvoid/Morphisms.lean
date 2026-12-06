@@ -13,7 +13,7 @@ import Mathlib.Tactic
 # Prolongable Fixed Points & Morphic Words (`b5`, `U = τ(b5)`, `nar`, `α(nar)`, `β(nar)`, `γ(nar)`)
 
 This module builds a general framework for non-erasing morphisms and prolongable fixed
-points, then instantiates all concrete infinite words of R16-1-1 and R17-1-1:
+points, then instantiates all concrete infinite words for the 4-variable classification:
 
 - **Ochem–Rosenfeld's `b5`** (`fB5 : 0→01, 1→23, 2→4, 3→21, 4→0`), with exact prefix
   lengths `1, 2, 4, 7, 11, 17, 27, 44, 72` and exact 17-letter prefix `01234210423010421`.
@@ -21,7 +21,7 @@ points, then instantiates all concrete infinite words of R16-1-1 and R17-1-1:
   the exact 100-letter prefix from `tau_b5.out`.
 - **Narayana word `nar`** (`fNar : 0→01, 1→2, 2→0`), with exact Narayana-cows prefix
   lengths `1, 2, 3, 4, 6, 9, 13, 19, 28` and 13-letter prefix `0120010120120`.
-- **R16-1-1 Narayana binary images** `W_alpha = α(nar)` (`0→0, 1→11, 2→01`),
+- **Narayana binary images** `W_alpha = α(nar)` (`0→0, 1→11, 2→01`),
   `W_beta = β(nar)` (`0→01, 1→0, 2→0110`), and `W_gamma = γ(nar)` (`0→001, 1→1001, 2→101`).
 - **Explicit minimal occurrences in `U`** (from `tt_hand.out`):
   - `C3` in `U[0..7]` (`0110010`, witness `A=0, B=01, C=10`),
@@ -337,7 +337,7 @@ theorem U_prefix_100 :
   rw [hb5] at hU
   exact hU.trans rfl
 
-/-! ### Narayana Word `nar` and the R16-1-1 Morphisms `α`, `β`, `γ` -/
+/-! ### Narayana Word `nar` and the Morphisms `α`, `β`, `γ` -/
 
 /-- The Narayana endomorphism `fNar : Fin 3 → List (Fin 3)`:
 `0 ↦ 01`, `1 ↦ 2`, `2 ↦ 0`. -/
@@ -370,7 +370,7 @@ theorem nar_prefix_13 :
   rw [hlen] at h
   exact h.trans (by decide)
 
-/-- R16-1-1 morphism `α : Fin 3 → List Bool` (`0 ↦ 0, 1 ↦ 11, 2 ↦ 01`). -/
+/-- Binary morphism `α : Fin 3 → List Bool` (`0 ↦ 0, 1 ↦ 11, 2 ↦ 01`). -/
 def alpha : Fin 3 → List Bool
   | 0 => [false]
   | 1 => [true, true]
@@ -379,7 +379,7 @@ def alpha : Fin 3 → List Bool
 theorem alpha_nonempty : ∀ a : Fin 3, alpha a ≠ [] := by
   intro a; fin_cases a <;> decide
 
-/-- R16-1-1 morphism `β : Fin 3 → List Bool` (`0 ↦ 01, 1 ↦ 0, 2 ↦ 0110`). -/
+/-- Binary morphism `β : Fin 3 → List Bool` (`0 ↦ 01, 1 ↦ 0, 2 ↦ 0110`). -/
 def beta : Fin 3 → List Bool
   | 0 => [false, true]
   | 1 => [false]
@@ -388,7 +388,7 @@ def beta : Fin 3 → List Bool
 theorem beta_nonempty : ∀ a : Fin 3, beta a ≠ [] := by
   intro a; fin_cases a <;> decide
 
-/-- R16-1-1/R16-1-2 morphism `γ : Fin 3 → List Bool` (`0 ↦ 001, 1 ↦ 1001, 2 ↦ 101`). -/
+/-- Binary morphism `γ : Fin 3 → List Bool` (`0 ↦ 001, 1 ↦ 1001, 2 ↦ 101`). -/
 def gamma : Fin 3 → List Bool
   | 0 => [false, false, true]
   | 1 => [true, false, false, true]

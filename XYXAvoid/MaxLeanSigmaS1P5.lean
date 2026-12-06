@@ -7,8 +7,8 @@ module
 
 public import XYXAvoid.MaxLeanSigmaHelpers
 public import XYXAvoid.MaxLeanSigmaS1Tbl
-public import XYXAvoid.MaxLeanSigmaS1P5a
 
+public import XYXAvoid.MaxLeanSigmaS1P5A
 import Mathlib.Tactic
 
 /-!
@@ -46,7 +46,7 @@ private abbrev LD := LongWit.deadDesub
 private abbrev MF := SigmaMove.freeze
 private abbrev MD := SigmaMove.desub
 
-private abbrev st_503 := sigmaS1P5_st503
+private abbrev st_503 : SState := sigmaS1P5_st_503
 private def h2274 : HereWit := (HS (SW 619 0 1 2 0 [2,0,1,3,5,4,6,7,8]))
 private theorem h2274_ok : checkHereWit certSigmaS1Tbl st_503 3 [T] h2274 = true := rfl
 private def h2276_st : SState := (SS [(SF [0,1,0] [[],[]] [] []),(SF [0,2,0] [[],[]] [] []),(SF [0,0] [[T,F]] [] []),(SF [1,0,1] [[],[]] [] []),(SF [1,2,1] [[],[]] [] []),(SF [1,1] [[T,F]] [] []),(SF [2,0,2] [[],[]] [] []),(SF [2,1,2] [[],[]] [] []),(SF [2,2] [[T,F]] [] [])] 7)
@@ -7572,10 +7572,11 @@ private def t3437 : ShortTree := SN (some h3438) t3463 t4137
 private theorem t3437_ok : checkShortTree certSigmaS1Tbl st_503 3 T [T,T] t3437 = true := checkShortTree_node_of h3438_ok t3463_ok t4137_ok
 private def t2273 : ShortTree := SN (some h2274) t2275 t3437
 private theorem t2273_ok : checkShortTree certSigmaS1Tbl st_503 3 T [T] t2273 = true := checkShortTree_node_of h2274_ok t2275_ok t3437_ok
-private theorem st_503_ok : ∃ st mv, certSigmaS1Tbl.get 503 = some st ∧ checkSigmaMove certSigmaS1Tbl st mv = true :=
-  let ⟨t1, t1_ok⟩ := sigmaS1P5_t1_exists
-  sigma_state_of_get_move (st := st_503) (mv := MF 3 T (LS (SW 533 0 1 2 3 [0,1,2,3,4,5,6,7,8])) (SN none t1 t2273)) rfl (checkSigmaMove_freeze_of rfl rfl (checkShortTree_node_of rfl t1_ok t2273_ok))
-
+private theorem st_503_ok : ∃ st mv, certSigmaS1Tbl.get 503 = some st ∧ checkSigmaMove certSigmaS1Tbl st mv = true := by
+  rcases sigmaS1P5_t1_exists with ⟨t1, t1_ok⟩
+  have t0_ok : checkShortTree certSigmaS1Tbl st_503 3 T [] (SN none t1 t2273) = true :=
+    checkShortTree_node_of rfl t1_ok t2273_ok
+  exact sigma_state_of_get_move (st := st_503) (mv := MF 3 T (LS (SW 533 0 1 2 3 [0,1,2,3,4,5,6,7,8])) (SN none t1 t2273)) rfl (checkSigmaMove_freeze_of rfl rfl t0_ok)
 
 theorem sigmaS1P5_ok :
     ∀ i, 503 ≤ i → i < 504 →

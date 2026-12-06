@@ -6,7 +6,7 @@
     }
   ],
   "title": "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula (Lean 4 Formalization)",
-  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization proving that the exact minimum number of fragments of a 2-avoidable loopless 4-variable xyx-formula is 9, answering a Section 7 problem of Ochem and Rosenfeld (2021). The binary fixed point w = sigma^omega(0) of 0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1}, certified by a 2,829-state pure-kernel bifix-descent closure. Conversely, every loopless 4-vertex digraph with at most 8 arcs embeds into one of five maximal digraphs M_1..M_5, all five proved non-2-avoidable in Lean 4 via reflected factor-learning DAGs. Covers all 7 of 7 main results across 56 modules (362 audited theorems, 36 compared theorems, zero sorry, zero native_decide, standard axioms only). AI-assisted research; no human mathematician has yet refereed the proof.",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization proving all 7 of 7 main results establishing that 9 is the exact minimum number of fragments of a 2-avoidable loopless four-variable xyx-formula: every 4-vertex loopless digraph with at most 8 arcs is unavoidable over {0, 1}, while the fixed point w = sigma^omega(0) of 0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1} (7 compared theorems in Challenge.lean / Solution.lean; zero sorry, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -16,8 +16,7 @@
     "formalized mathematics",
     "combinatorics on words",
     "xyx-formulas",
-    "avoidability",
-    "binary morphisms"
+    "pattern avoidability"
   ],
   "related_identifiers": [
     {
@@ -29,7 +28,17 @@
       "identifier": "10.37236/9593",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2503.01026",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://oeis.org/A105083",
+      "relation": "references",
+      "resource_type": "other"
     }
   ],
-  "notes": "Unrefereed AI-assisted formalization and proof check."
+  "notes": "Unrefereed. Generated and checked by AI systems."
 }

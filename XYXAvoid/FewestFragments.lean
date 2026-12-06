@@ -17,13 +17,13 @@ public import XYXAvoid.MaxLeanSigmaS1
 import Mathlib.Tactic
 
 /-!
-# Unconditional Pure-Kernel Minimum-Fragment Threshold (`xyx-fewest-fragments`)
+# Unconditional Pure-Kernel Minimum-Fragment Threshold
 
 Assembles the exact minimal import closure (excluding the Narayana and pairwise-incompatibility
-modules) proving all 7/7 main results of `xyx-fewest-fragments` unconditionally inside the
+modules) proving all 7/7 minimum-fragment threshold results unconditionally inside the
 pure Lean 4 kernel (`0 sorry`, `0 native_decide`, standard 3 axioms only):
 
-1. `r10_2_1_le8_unavoidable_uncond`: every loopless 4-vertex digraph with `≤ 8` arcs is not
+1. `four_var_le8_unavoidable_uncond`: every loopless 4-vertex digraph with `≤ 8` arcs is not
    2-avoidable ("Eight do not").
 2. `thm_nine_suffice`: `W_sigma = fSigma^ω(0)` avoids the 9-fragment formula `S1`, so `S1` is
    2-avoidable and `9` is the exact minimum number of fragments ("Nine suffice").
@@ -52,23 +52,23 @@ theorem five_maximal_unavoidable : ∀ j : Fin 5, ¬ Avoidable2 (max5Graph j) :=
   · exact M4_not_avoidable2
   · exact M5_not_avoidable2
 
-/-- **Unconditional R10-2-1 ("Eight do not")**: every 4-vertex loopless digraph with at most
+/-- **Unconditional Eight-Do-Not Bound**: every 4-vertex loopless digraph with at most
 `8` arcs defines an unavoidable `xyx`-formula over the binary alphabet. -/
-theorem r10_2_1_le8_unavoidable_uncond (m : Mask4) (h8 : arcCount m.val ≤ 8) :
+theorem four_var_le8_unavoidable_uncond (m : Mask4) (h8 : arcCount m.val ≤ 8) :
     ¬ Avoidable2 (maskToDigraph m) :=
-  r10_2_1_le8_unavoidable five_maximal_unavoidable m h8
+  four_var_le8_unavoidable five_maximal_unavoidable m h8
 
 /-- `S1` (9 arcs) is 2-avoidable (witnessed by `W_sigma`). -/
 theorem S1_avoidable2 : Avoidable2 S1_graph :=
   ⟨W_sigma, W_sigma_avoids_S1⟩
 
-/-- **Unconditional Minimum-Fragment Threshold (`xyx-fewest-fragments`)**:
+/-- **Unconditional Minimum-Fragment Threshold**:
 a 4-variable `xyx`-formula with `9` fragments is 2-avoidable (`S1`), and NO 4-variable
 `xyx`-formula with `≤ 8` fragments is 2-avoidable. -/
 theorem min_avoidable_fragments_eq_9 :
     (∃ m : Mask4, arcCount m.val = 9 ∧ Avoidable2 (maskToDigraph m)) ∧
     (∀ m : Mask4, arcCount m.val ≤ 8 → ¬ Avoidable2 (maskToDigraph m)) :=
-  ⟨⟨S1_mask, rfl, S1_avoidable2⟩, r10_2_1_le8_unavoidable_uncond⟩
+  ⟨⟨S1_mask, rfl, S1_avoidable2⟩, four_var_le8_unavoidable_uncond⟩
 
 /-- Headline bundle for Theorem 2 (`thm:nine-suffice`): `W_sigma` avoids `S1_graph`,
 `S1_graph` is 2-avoidable, a 9-arc 2-avoidable loopless 4-vertex digraph exists, and no

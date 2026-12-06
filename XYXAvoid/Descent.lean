@@ -15,7 +15,7 @@ import Mathlib.Tactic
 # Coding, Synchronization, and Well-Founded Morphism Descent Soundness
 
 This module establishes the exact algebraic and combinatorial foundations of the
-Cassaigne / Ochem–Rosenfeld descent method used across R16-1-1 and R17-1-1:
+Cassaigne / Ochem–Rosenfeld descent method used across the 4-variable classification:
 
 1. **General Prefix/Suffix Code Injectivity**:
    - `applyMorph_injective_of_prefixCode` and `applyMorph_injective_of_suffixCode`.

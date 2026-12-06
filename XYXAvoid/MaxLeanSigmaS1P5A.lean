@@ -11,14 +11,14 @@ public import XYXAvoid.MaxLeanSigmaS1Tbl
 import Mathlib.Tactic
 
 /-!
-# Pure-Kernel `W_sigma` Verification Part 5a for `S1` (states 503..503)
+# Pure-Kernel `W_sigma` Verification Part 5 for `S1` (states 503..503)
 -/
 
 @[expose] public section
 
 namespace XYXAvoid
 
-section SigmaS1P5a
+section SigmaS1P5
 
 private abbrev F := false
 private abbrev T := true
@@ -45,8 +45,12 @@ private abbrev LD := LongWit.deadDesub
 private abbrev MF := SigmaMove.freeze
 private abbrev MD := SigmaMove.desub
 
-def sigmaS1P5_st503 : SState := (SState.mk [(SFrag.mk [0,1,0] [[],[]] [] []),(SFrag.mk [0,2,0] [[],[]] [] []),(SFrag.mk [0,3,0] [[],[]] [] []),(SFrag.mk [1,0,1] [[],[]] [] []),(SFrag.mk [1,2,1] [[],[]] [] []),(SFrag.mk [1,3,1] [[],[]] [] []),(SFrag.mk [2,0,2] [[],[]] [] []),(SFrag.mk [2,1,2] [[],[]] [] []),(SFrag.mk [2,3,2] [[],[]] [] [])] 7)
-private abbrev st_503 := sigmaS1P5_st503
+def sigmaS1P5_st_503 : SState :=
+  SState.mk
+    [SFrag.mk [0,1,0] [[],[]] [] [], SFrag.mk [0,2,0] [[],[]] [] [], SFrag.mk [0,3,0] [[],[]] [] [],
+     SFrag.mk [1,0,1] [[],[]] [] [], SFrag.mk [1,2,1] [[],[]] [] [], SFrag.mk [1,3,1] [[],[]] [] [],
+     SFrag.mk [2,0,2] [[],[]] [] [], SFrag.mk [2,1,2] [[],[]] [] [], SFrag.mk [2,3,2] [[],[]] [] []] 7
+private abbrev st_503 : SState := sigmaS1P5_st_503
 private def h2 : HereWit := (HS (SW 617 0 1 2 0 [2,0,1,3,5,4,6,7,8]))
 private theorem h2_ok : checkHereWit certSigmaS1Tbl st_503 3 [F] h2 = true := rfl
 private def h4 : HereWit := (HS (SW 618 0 1 2 0 [2,0,1,3,5,4,6,7,8]))
@@ -9211,8 +9215,11 @@ private def t924 : ShortTree := SN (some h925) t950 t1705
 private theorem t924_ok : checkShortTree certSigmaS1Tbl st_503 3 T [F,T] t924 = true := checkShortTree_node_of h925_ok t950_ok t1705_ok
 private def t1 : ShortTree := SN (some h2) t3 t924
 private theorem t1_ok : checkShortTree certSigmaS1Tbl st_503 3 T [F] t1 = true := checkShortTree_node_of h2_ok t3_ok t924_ok
-theorem sigmaS1P5_t1_exists : ∃ t : ShortTree, checkShortTree certSigmaS1Tbl sigmaS1P5_st503 3 true [false] t = true := ⟨t1, t1_ok⟩
 
-end SigmaS1P5a
+theorem sigmaS1P5_t1_exists :
+    ∃ t1 : ShortTree, checkShortTree certSigmaS1Tbl sigmaS1P5_st_503 3 true [false] t1 = true :=
+  ⟨t1, t1_ok⟩
+
+end SigmaS1P5
 
 end XYXAvoid

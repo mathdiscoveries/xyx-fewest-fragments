@@ -91,6 +91,6 @@
    "inputRev": "v4.35.0",
    "inherited": true,
    "configFile": "lakefile.toml"}],
- "name": "deepcollatz",
+ "name": "xyx_fewest_fragments",
  "lakeDir": ".lake",
  "fixedToolchain": false}

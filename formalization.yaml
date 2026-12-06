@@ -4,17 +4,15 @@ version: "v0.4"
 project:
   name: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
   description: >-
-    Proves unconditionally that the minimum number of fragments of a 2-avoidable loopless
-    4-variable xyx-formula is 9, answering the four-variable fewer-fragments problem in
-    Section 7 of Ochem and Rosenfeld (2021). The fixed point w = sigma^omega(0) of the binary
-    bifix morphism sigma(0) = 001011, sigma(1) = 0011001 avoids the 9-fragment formula
-    F_{S_1} = ABA.BAB.ACA.CAC.BCB.CBC.ADA.BDB.CDC, certified by a reflected 2,829-state
-    pure-kernel descent closure. Conversely, partitioning all 4,096 loopless 4-vertex digraphs
-    into 217 non-empty S_4 isomorphism classes proves every class with at most 8 arcs embeds
-    into one of five maximal digraphs M_1..M_5, all five refuted inside Lean 4 via reflected
-    two-sided factor-learning DAGs. Pure-kernel Lean 4.35 + Mathlib formalization covering all
-    7 of 7 main results across 56 modules (362 audited theorems, 36 compared theorems, zero
-    sorry, zero native_decide, standard axioms only).
+    Answers a question of Ochem and Rosenfeld (2021) by determining the exact minimum number of
+    fragments of a 2-avoidable loopless four-variable xyx-formula: 9 fragments suffice, and 8 do
+    not. Proves all 7 of 7 main results unconditionally in pure-kernel Lean 4.35 + Mathlib (zero
+    sorry, zero native_decide, standard axioms only): every 4-vertex loopless digraph with at most
+    8 arcs yields an unavoidable xyx-formula over {0, 1}, certified by an exact 217-class S_4
+    census and reflected factor-learning DAGs refuting all five maximal unavoidable digraphs
+    M_1..M_5; conversely, the fixed point w = sigma^omega(0) of the binary bifix morphism
+    0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1}, certified by a 2,829-state
+    lexicographic two-move descent closure. Unrefereed.
     https://mathdiscoveries.org/results/xyx-fewest-fragments
   authors:
     - "Tyler B. Hughes"
@@ -23,8 +21,8 @@ project:
     - "Tyler B. Hughes"
 
 classification:
-  arxiv: ["math.CO"]
-  msc2020: ["68R15", "05C20", "05A05", "68V20"]
+  arxiv: ["math.CO", "cs.FL"]
+  msc2020: ["68R15", "05C20", "68V20"]
 
 sources:
   - title: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
@@ -36,29 +34,48 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      Companion version 3 working paper. Covers all 7/7 main results, 4/4 abstract claims, and
-      2/2 headline results unconditionally in pure-kernel Lean 4 (56 modules, 362 audited
-      theorems, 36 compared theorems). Generated and checked by AI systems. No human
-      mathematician has yet refereed the proof.
+      Companion preprint. All 7 of 7 main results (4 of 4 abstract claims) are proved
+      unconditionally in pure-kernel Lean 4 and compared directly in Challenge.lean and
+      Solution.lean (XYXAvoid.FewestFragments closure, zero sorry, zero native_decide, standard
+      axioms only). Generated and checked by AI systems. No human mathematician has yet refereed
+      the proof.
   - title: "Avoidability of palindrome patterns"
     authors:
       - "Pascal Ochem"
       - "Matthieu Rosenfeld"
     id: "https://doi.org/10.37236/9593"
     type: paper
-    location: "Electronic Journal of Combinatorics 28(1) (2021), #P1.4"
+    location: "Electronic Journal of Combinatorics 28(1) (2021), #P1.4; arXiv:2005.05505"
     relationship: background
-    note: "Introduces xyx-formulas of digraphs, proves Theorem 23 (12 fragments on 4 variables), and poses the fewer-fragments problem in Section 7."
+    author_endorsement: not-contacted
+    note: "Read in full (both journal and arXiv printings). Defines xyx-formulas and their digraph correspondence (Section 5), Lemma 18, Theorem 19, Theorem 23 (12-arc complete 4-vertex digraph is 2-avoidable), and Section 7 open question asking for a 2-avoidable 4-variable xyx-formula with fewer fragments."
+  - title: "The Narayana Morphism and Related Words"
+    authors:
+      - "Jeffrey Shallit"
+    id: "https://arxiv.org/abs/2503.01026"
+    type: paper
+    location: "arXiv:2503.01026 (2025)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (arXiv PDF). Classical Narayana morphism background."
+  - title: "Entry A105083: Trajectory of 1 under the morphism 1 -> 12, 2 -> 3, 3 -> 1"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A105083"
+    type: other
+    location: "https://oeis.org/A105083"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (OEIS record). Classical definition of Narayana's word on {1, 2, 3}."
 
 related_formalizations: []
 
 status:
   scope: >-
-    All 36 compared theorems and all 362 audited public theorems across the 56-module
-    XYXAvoid.FewestFragments closure compile cleanly under leanprover/lean4:v4.35.0 with
-    Mathlib, zero sorry, zero native_decide, and only standard axioms
-    [propext, Classical.choice, Quot.sound]. sorry_count does not count the sorry bodies of
-    the statements in Challenge.lean, which Solution.lean proves.
+    All 7 compared main theorems in comparator.json and the full XYXAvoid.FewestFragments closure
+    compile under leanprover/lean4:v4.35.0 with Mathlib, with zero sorry, zero native_decide, and
+    only the standard axioms [propext, Classical.choice, Quot.sound]. sorry_count does not count
+    the sorry bodies of the statements in Challenge.lean, which Solution.lean proves.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -68,171 +85,59 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "AI systems discovered the bifix morphism sigma, constructed the factor-learning DAG and reflected descent certificates in Lean 4.35, and audited statement fidelity and the companion manuscript."
+      tool_setup: "Lean 4.35 + Mathlib with lake build, XYXAvoid/VerifyFewestFragments.lean axiom checks, and Palomar Comparator; individual AI model identities and versions are unrecorded in this archive (models: [])."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Statement-first pure-kernel formalization."
+      prompting_notes: "Statement-first pure-kernel formalization of the exact 9-fragment threshold for 2-avoidable 4-variable xyx-formulas."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  notes: >-
+    The human author (Tyler B. Hughes) handled problem selection, workflow operation, and release
+    curation; AI systems carried out mathematical discovery and Lean 4 formalization; mechanical
+    checking was performed by lake build, the Lean 4.35 kernel, XYXAvoid/VerifyFewestFragments.lean,
+    and Palomar Comparator. Specific AI model identities and versions are unrecorded (models: []).
+    No human mathematician has yet refereed the proof.
 
 fidelity:
-  divergences: ""
+  divergences: "None on the 7 compared main results (Challenge.lean restates all 7 theorems over proof-free Mathlib-only definitions bridged directly to XYXAvoid.FewestFragments in XYXAvoid/ChallengeBridge.lean)."
 
 review:
-  status: agent-reviewed
-  reviewers:
-    - "AI review systems"
+  status: unchecked
+  reviewers: []
   notes: >-
-    All 7 Lean-proved main results passed cross-family statement-fidelity audits and full
-    axiom verification across all 362 public theorems in the 56-module closure. No human
-    mathematician has yet refereed the proof.
+    Mechanically checked via lake build, the Lean 4.35 kernel, XYXAvoid/VerifyFewestFragments.lean
+    (zero sorry, zero native_decide, standard axioms only), and Palomar Comparator across all 7
+    compared main theorems. No human mathematician has yet refereed the proof.
 
 alignment:
-  namespace: "XYXAvoid"
+  namespace: "XYXAvoid.Challenge"
   statements:
-    - source: "r10_2_1_le8_unavoidable_uncond"
-      lean: "XYXAvoid.r10_2_1_le8_unavoidable_uncond"
+    - source: "Theorem 1 (every loopless 4-vertex digraph with at most 8 arcs is not 2-avoidable)"
+      lean: "XYXAvoid.Challenge.four_var_le8_unavoidable_uncond"
       module: "Solution"
       status: proved
-    - source: "thm_nine_suffice"
-      lean: "XYXAvoid.thm_nine_suffice"
+    - source: "Theorem 2 (W_sigma avoids 9-fragment F_{S_1}, establishing exact threshold 9)"
+      lean: "XYXAvoid.Challenge.thm_nine_suffice"
       module: "Solution"
       status: proved
-    - source: "min_avoidable_fragments_eq_9"
-      lean: "XYXAvoid.min_avoidable_fragments_eq_9"
+    - source: "Lemma 3 (exact counts: 217 non-empty and 218 total S_4 isomorphism classes)"
+      lean: "XYXAvoid.Challenge.lem_card_classes_complete"
       module: "Solution"
       status: proved
-    - source: "W_sigma_avoids_S1"
-      lean: "XYXAvoid.W_sigma_avoids_S1"
+    - source: "Lemma 4 (exclusive antichain dichotomy between min7 and max5 across all 4,096 masks)"
+      lean: "XYXAvoid.Challenge.lem_mask_dichotomy_complete"
       module: "Solution"
       status: proved
-    - source: "S1_avoidable2"
-      lean: "XYXAvoid.S1_avoidable2"
+    - source: "Lemma 5 (every non-empty canonical class with at most 8 arcs embeds into M_1..M_5)"
+      lean: "XYXAvoid.Challenge.lem_le8_unavoidable_complete"
       module: "Solution"
       status: proved
-    - source: "lem_card_classes_complete"
-      lean: "XYXAvoid.lem_card_classes_complete"
+    - source: "Lemma 6 (two-move lexicographic descent soundness)"
+      lean: "XYXAvoid.Challenge.freeze_or_desub_soundness"
       module: "Solution"
       status: proved
-    - source: "card_classes_4"
-      lean: "XYXAvoid.card_classes_4"
-      module: "Solution"
-      status: proved
-    - source: "card_all_classes_4"
-      lean: "XYXAvoid.card_all_classes_4"
-      module: "Solution"
-      status: proved
-    - source: "lem_mask_dichotomy_complete"
-      lean: "XYXAvoid.lem_mask_dichotomy_complete"
-      module: "Solution"
-      status: proved
-    - source: "mask4_dichotomy"
-      lean: "XYXAvoid.mask4_dichotomy"
-      module: "Solution"
-      status: proved
-    - source: "not_above_and_below"
-      lean: "XYXAvoid.not_above_and_below"
-      module: "Solution"
-      status: proved
-    - source: "lem_le8_unavoidable_complete"
-      lean: "XYXAvoid.lem_le8_unavoidable_complete"
-      module: "Solution"
-      status: proved
-    - source: "all_le8_arcs_unavoidable"
-      lean: "XYXAvoid.all_le8_arcs_unavoidable"
-      module: "Solution"
-      status: proved
-    - source: "arcCount_ge_9_of_avoidable"
-      lean: "XYXAvoid.arcCount_ge_9_of_avoidable"
-      module: "Solution"
-      status: proved
-    - source: "freeze_or_desub_soundness"
-      lean: "XYXAvoid.freeze_or_desub_soundness"
-      module: "Solution"
-      status: proved
-    - source: "five_maximal_unavoidable"
-      lean: "XYXAvoid.five_maximal_unavoidable"
-      module: "Solution"
-      status: proved
-    - source: "M1_not_avoidable2"
-      lean: "XYXAvoid.M1_not_avoidable2"
-      module: "Solution"
-      status: proved
-    - source: "M2_not_avoidable2"
-      lean: "XYXAvoid.M2_not_avoidable2"
-      module: "Solution"
-      status: proved
-    - source: "M3_not_avoidable2"
-      lean: "XYXAvoid.M3_not_avoidable2"
-      module: "Solution"
-      status: proved
-    - source: "M4_not_avoidable2"
-      lean: "XYXAvoid.M4_not_avoidable2"
-      module: "Solution"
-      status: proved
-    - source: "M5_not_avoidable2"
-      lean: "XYXAvoid.M5_not_avoidable2"
-      module: "Solution"
-      status: proved
-    - source: "sigma_bifix_coding"
-      lean: "XYXAvoid.sigma_bifix_coding"
-      module: "Solution"
-      status: proved
-    - source: "fSigma_isPrefixCode"
-      lean: "XYXAvoid.fSigma_isPrefixCode"
-      module: "Solution"
-      status: proved
-    - source: "fSigma_isSuffixCode"
-      lean: "XYXAvoid.fSigma_isSuffixCode"
-      module: "Solution"
-      status: proved
-    - source: "applyMorph_fSigma_injective"
-      lean: "XYXAvoid.applyMorph_fSigma_injective"
-      module: "Solution"
-      status: proved
-    - source: "avoidable2_of_hom"
-      lean: "XYXAvoid.avoidable2_of_hom"
-      module: "Solution"
-      status: proved
-    - source: "avoidable2_of_emb"
-      lean: "XYXAvoid.avoidable2_of_emb"
-      module: "Solution"
-      status: proved
-    - source: "min7_antichain"
-      lean: "XYXAvoid.min7_antichain"
-      module: "Solution"
-      status: proved
-    - source: "max5_antichain"
-      lean: "XYXAvoid.max5_antichain"
-      module: "Solution"
-      status: proved
-    - source: "no_min7_embeds_max5"
-      lean: "XYXAvoid.no_min7_embeds_max5"
-      module: "Solution"
-      status: proved
-    - source: "r10_2_1_le8_unavoidable"
-      lean: "XYXAvoid.r10_2_1_le8_unavoidable"
-      module: "Solution"
-      status: proved
-    - source: "lt_iterMorph_length"
-      lean: "XYXAvoid.lt_iterMorph_length"
-      module: "Solution"
-      status: proved
-    - source: "fSigma_nonempty"
-      lean: "XYXAvoid.fSigma_nonempty"
-      module: "Solution"
-      status: proved
-    - source: "fSigma_prolongable"
-      lean: "XYXAvoid.fSigma_prolongable"
-      module: "Solution"
-      status: proved
-    - source: "canon4Val_lt"
-      lean: "XYXAvoid.canon4Val_lt"
-      module: "Solution"
-      status: proved
-    - source: "embedsMask_iff_bool"
-      lean: "XYXAvoid.embedsMask_iff_bool"
+    - source: "Proposition 7 (all five maximal unavoidable digraphs M_1..M_5 are not 2-avoidable)"
+      lean: "XYXAvoid.Challenge.five_maximal_unavoidable"
       module: "Solution"
       status: proved

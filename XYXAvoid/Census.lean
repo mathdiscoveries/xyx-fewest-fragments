@@ -20,7 +20,7 @@ set_option maxRecDepth 4096
 # Complete 4-Variable Loopless Digraph Census (`4096 → 217` Classes, Exact `12 / 205` Split)
 
 This module unconditionally formalizes the complete combinatorial census underlying
-**R10-2-1** and **R16-1-1** (answering Ochem & Rosenfeld 2021, Section 7, item 1):
+the 4-variable binary avoidability classification (answering Ochem & Rosenfeld 2021, Section 7, item 1):
 
 - Faithful 12-bit representation `Mask4 := Fin 4096` of all `2^12 = 4096` loopless digraphs
   on `Fin 4`, bridged via exact isomorphism to `LooplessDigraph (Fin 4)`.
@@ -40,7 +40,7 @@ This module unconditionally formalizes the complete combinatorial census underly
   - `all_le8_arcs_unavoidable`: every class with `≤ 8` arcs lies among the `205` classes.
   - `card_avoidable_9_arcs`: **exact 6 classes** with `9` arcs lie in the `12` (`S1, G2..G6`),
     establishing `9` as the exact minimum arc count.
-- **R16-1-1 Complete 4-Variable Classification Theorem (`r16_1_1_classification`)**:
+- **Complete 4-Variable Classification Theorem (`four_var_classification`)**:
   bridged directly to `Avoidable2` and parameterized cleanly by only the `7` minimal
   avoidability witnesses (`h_min7`) and `5` maximal unavoidability witnesses (`h_max5`).
 -/
@@ -1203,22 +1203,22 @@ theorem embedsMask_iff_nonempty_emb (m₁ m₂ : Mask4) :
 
 /-! ### The 7 Minimal 2-Avoidable Digraphs, `G7`, `G8`, and the 5 Maximal Unavoidable Digraphs -/
 
-def S1_mask  : Mask4 := ⟨511, of_decide_eq_true rfl⟩   -- 01 02 03 10 12 13 20 21 23 (9 arcs)
-def G2_mask  : Mask4 := ⟨2303, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 13 20 21 32 (9 arcs)
-def G3_mask  : Mask4 := ⟨895, of_decide_eq_true rfl⟩   -- 01 02 03 10 12 13 20 23 30 (9 arcs)
-def G4_mask  : Mask4 := ⟨3295, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 20 21 31 32 (9 arcs)
-def G5_mask  : Mask4 := ⟨1887, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 20 23 30 31 (9 arcs)
-def G6_mask  : Mask4 := ⟨3511, of_decide_eq_true rfl⟩  -- 01 02 03 12 13 21 23 31 32 (9 arcs)
-def S10_mask : Mask4 := ⟨3455, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 13 20 23 31 32 (10 arcs)
+def S1_mask  : Mask4 := ⟨511, by omega⟩   -- 01 02 03 10 12 13 20 21 23 (9 arcs)
+def G2_mask  : Mask4 := ⟨2303, by omega⟩  -- 01 02 03 10 12 13 20 21 32 (9 arcs)
+def G3_mask  : Mask4 := ⟨895, by omega⟩   -- 01 02 03 10 12 13 20 23 30 (9 arcs)
+def G4_mask  : Mask4 := ⟨3295, by omega⟩  -- 01 02 03 10 12 20 21 31 32 (9 arcs)
+def G5_mask  : Mask4 := ⟨1887, by omega⟩  -- 01 02 03 10 12 20 23 30 31 (9 arcs)
+def G6_mask  : Mask4 := ⟨3511, by omega⟩  -- 01 02 03 12 13 21 23 31 32 (9 arcs)
+def S10_mask : Mask4 := ⟨3455, by omega⟩  -- 01 02 03 10 12 13 20 23 31 32 (10 arcs)
 
-def G7_mask  : Mask4 := ⟨2815, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 13 20 21 30 32 (10 arcs)
-def G8_mask  : Mask4 := ⟨2943, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 13 20 23 30 32 (10 arcs)
+def G7_mask  : Mask4 := ⟨2815, by omega⟩  -- 01 02 03 10 12 13 20 21 30 32 (10 arcs)
+def G8_mask  : Mask4 := ⟨2943, by omega⟩  -- 01 02 03 10 12 13 20 23 30 32 (10 arcs)
 
-def M1_mask  : Mask4 := ⟨1791, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 13 20 21 30 31 (10 arcs, max len 81)
-def M2_mask  : Mask4 := ⟨1407, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 13 20 23 31 (9 arcs, max len 88)
-def M3_mask  : Mask4 := ⟨2431, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 13 20 23 32 (9 arcs, max len 101)
-def M4_mask  : Mask4 := ⟨3423, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 20 23 31 32 (9 arcs, max len 164)
-def M5_mask  : Mask4 := ⟨3487, of_decide_eq_true rfl⟩  -- 01 02 03 10 12 21 23 31 32 (9 arcs, max len 163)
+def M1_mask  : Mask4 := ⟨1791, by omega⟩  -- 01 02 03 10 12 13 20 21 30 31 (10 arcs, max len 81)
+def M2_mask  : Mask4 := ⟨1407, by omega⟩  -- 01 02 03 10 12 13 20 23 31 (9 arcs, max len 88)
+def M3_mask  : Mask4 := ⟨2431, by omega⟩  -- 01 02 03 10 12 13 20 23 32 (9 arcs, max len 101)
+def M4_mask  : Mask4 := ⟨3423, by omega⟩  -- 01 02 03 10 12 20 23 31 32 (9 arcs, max len 164)
+def M5_mask  : Mask4 := ⟨3487, by omega⟩  -- 01 02 03 10 12 21 23 31 32 (9 arcs, max len 163)
 
 /-- The 7 minimal 2-avoidable 4-vertex loopless digraph masks: `S1, G2, G3, G4, G5, G6, S10`. -/
 def min7Masks (i : Fin 7) : Mask4 :=
@@ -1528,14 +1528,14 @@ theorem card_avoidable_9_arcs :
   rw [List.toFinset_card_of_nodup hnd]
   rfl
 
-/-! ### Complete R16-1-1 4-Variable Classification Theorem Bridged to `Avoidable2` -/
+/-! ### Complete 4-Variable Classification Theorem Bridged to `Avoidable2` -/
 
-/-- **R16-1-1 Complete 4-Variable Classification Theorem**:
+/-- **Complete 4-Variable Classification Theorem**:
 Parameterised explicitly by the 7 minimal 2-avoidability certificates (`h_min7`) and the
 5 maximal unavoidability certificates (`h_max5`), a loopless digraph `G` on `Fin 4` is
 2-avoidable if and only if at least one of the 7 minimal digraphs `S1, G2, G3, G4, G5, G6, S10`
 embeds into `G`. -/
-theorem r16_1_1_classification
+theorem four_var_classification
     (h_min7 : ∀ i : Fin 7, Avoidable2 (min7Graph i))
     (h_max5 : ∀ j : Fin 5, ¬ Avoidable2 (max5Graph j))
     (G : LooplessDigraph (Fin 4)) :
@@ -1568,9 +1568,9 @@ private theorem permArcInv_perm_finRange :
 private theorem not_isAboveMin7_zero : ¬ isAboveMin7 ⟨0, by omega⟩ := by
   decide
 
-/-- **R10-2-1 Minimum-Arc Corollary**:
+/-- **Minimum-Arc Corollary**:
 Under `h_max5`, every loopless digraph on `Fin 4` with at most `8` arcs is NOT 2-avoidable. -/
-theorem r10_2_1_le8_unavoidable
+theorem four_var_le8_unavoidable
     (h_max5 : ∀ j : Fin 5, ¬ Avoidable2 (max5Graph j))
     (m : Mask4) (h8 : arcCount m.val ≤ 8) :
     ¬ Avoidable2 (maskToDigraph m) := by
