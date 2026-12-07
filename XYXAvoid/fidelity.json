@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "8d01d78a6ad93078074a2625e2e08c5b5fab1f424f50d2f4b4f11c89aa9642f8",
+  "claims": [
+    {
+      "claim_id": "claim-01-four_var_le8_unavoidable_uncond",
+      "informal_statement": "For every 12-bit loopless digraph $m \\in \\mathrm{Mask}_4$ on 4 vertices with at most 8 arcs, the associated $xyx$-formula $F_m$ is not 2-avoidable.",
+      "lean_theorem": "XYXAvoid.Challenge.four_var_le8_unavoidable_uncond",
+      "lean_statement_sha256": "daef66cfac1636d59d41db89e621771d7e870e3baa341d7177c203746dbbb006",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "XYXAvoidSanity.four_var_le8_unavoidable_uncond_nonvacuous"
+    },
+    {
+      "claim_id": "claim-02-thm_nine_suffice",
+      "informal_statement": "Let $w = \\sigma^\\omega(0)$ be the infinite binary fixed point of the morphism $\\sigma : 0 \\mapsto 001011, 1 \\mapsto 0011001$. Then $w$ avoids the 9-fragment loopless $xyx$-formula $F_{S_1}$, whose digraph $S_1$ consists of a bidirected triangle on $A, B, C$ together with the three arcs $A \\to D$, $B \\to D$, and $C \\to D$. Consequently, $F_{S_1}$ is 2-avoidable, a 9-arc loopless 4-vertex digraph is 2-avoidable, and no loopless 4-vertex digraph with at most 8 arcs is 2-avoidable.",
+      "lean_theorem": "XYXAvoid.Challenge.thm_nine_suffice",
+      "lean_statement_sha256": "63b23d337cc3187d8f02a0a23fa2bc417e384e28d66e8383d504928abae5a7b2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-03-lem_card_classes_complete",
+      "informal_statement": "The set `nonemptyClasses4` of non-empty $S_4$-isomorphism classes of loopless digraphs on 4 vertices has exact cardinality 217, and `allClasses4` (including the empty digraph) has exact cardinality 218.",
+      "lean_theorem": "XYXAvoid.Challenge.lem_card_classes_complete",
+      "lean_statement_sha256": "c71c2b768fccad3ae71bd95ac9fcc57cd03485865375ca0415583ee6f4b403d1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-04-lem_mask_dichotomy_complete",
+      "informal_statement": "Every 12-bit loopless digraph $m \\in \\mathrm{Mask}_4$ on 4 vertices either contains an isomorphic subgraph copy of at least one of the 7 minimal digraphs $\\{S_1, G_2, G_3, G_4, G_5, G_6, S_{10}\\}$ or embeds as a subgraph into at least one of the 5 maximal digraphs $\\{M_1, M_2, M_3, M_4, M_5\\}$, and never both.",
+      "lean_theorem": "XYXAvoid.Challenge.lem_mask_dichotomy_complete",
+      "lean_statement_sha256": "700f5a1ce9ed640a4aa65825fad1f56295436cffe9ec4cb1d6fbd68a7e5841bb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "XYXAvoidSanity.lem_mask_dichotomy_complete_nonvacuous"
+    },
+    {
+      "claim_id": "claim-05-lem_le8_unavoidable_complete",
+      "informal_statement": "Every non-empty canonical isomorphism class $c \\in \\mathrm{nonemptyClasses4}$ with at most 8 arcs belongs to `unavoidableClasses4` (outside the upward closure of the 7 minimal classes) and embeds into at least one of $M_1, \\dots, M_5$.",
+      "lean_theorem": "XYXAvoid.Challenge.lem_le8_unavoidable_complete",
+      "lean_statement_sha256": "f5da6bdda0045ac99410b46b2f97ed43884b5f44e55427f2945e6c171d84b06d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "XYXAvoidSanity.lem_le8_unavoidable_complete_nonvacuous"
+    },
+    {
+      "claim_id": "claim-06-freeze_or_desub_soundness",
+      "lean_theorem": "XYXAvoid.Challenge.freeze_or_desub_soundness",
+      "lean_statement_sha256": "6bafe85dd09c24b410190f6241b2bbe7851cc259b837035ce0475968ea7f773a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "XYXAvoidSanity.freeze_or_desub_soundness_nonvacuous"
+    },
+    {
+      "claim_id": "claim-07-five_maximal_unavoidable",
+      "informal_statement": "None of the five maximal unavoidable digraphs $M_1, M_2, M_3, M_4, M_5$ defines a 2-avoidable $xyx$-formula; every infinite binary word contains an occurrence of each $F_{M_j}$ ($1 \\le j \\le 5$).",
+      "lean_theorem": "XYXAvoid.Challenge.five_maximal_unavoidable",
+      "lean_statement_sha256": "43a8031fb91c7502ce7ca8a2c69a14c181d36bf858c198fa0057ab19ba10132d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "XYXAvoidSanity.five_maximal_unavoidable_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "XYXAvoid.Challenge.hasBit",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "For i in Fin 12 the table gives exactly 2ⁱ, from 1 through 2048. Its last branch is reached only at 11. The positive divisor makes natural floor division the intended right shift by i places."
+    },
+    {
+      "declaration": "XYXAvoid.Challenge.hasBit",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "justification": "After the right shift, the natural quotient modulo the fixed positive divisor 2 is either 0 or 1. Comparing that remainder with 1 extracts exactly the original bit at i."
+    }
+  ]
+}

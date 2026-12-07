@@ -85,7 +85,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Lean 4.35 + Mathlib with lake build, XYXAvoid/VerifyFewestFragments.lean axiom checks, and Palomar Comparator; individual AI model identities and versions are unrecorded in this archive (models: [])."
+      tool_setup: "Lean 4.35 + Mathlib with lake build, XYXAvoid/Verify.lean axiom checks, and Palomar Comparator; individual AI model identities and versions are unrecorded in this archive (models: [])."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -95,18 +95,18 @@ automation:
   notes: >-
     The human author (Tyler B. Hughes) handled problem selection, workflow operation, and release
     curation; AI systems carried out mathematical discovery and Lean 4 formalization; mechanical
-    checking was performed by lake build, the Lean 4.35 kernel, XYXAvoid/VerifyFewestFragments.lean,
+    checking was performed by lake build, the Lean 4.35 kernel, XYXAvoid/Verify.lean,
     and Palomar Comparator. Specific AI model identities and versions are unrecorded (models: []).
     No human mathematician has yet refereed the proof.
 
 fidelity:
-  divergences: "None on the 7 compared main results (Challenge.lean restates all 7 theorems over proof-free Mathlib-only definitions bridged directly to XYXAvoid.FewestFragments in XYXAvoid/ChallengeBridge.lean)."
+  divergences: "None on the 7 compared main results (Challenge.lean restates all 7 theorems over proof-free Mathlib-only definitions bridged directly to XYXAvoid.FewestFragments in Solution.lean)."
 
 review:
   status: unchecked
   reviewers: []
   notes: >-
-    Mechanically checked via lake build, the Lean 4.35 kernel, XYXAvoid/VerifyFewestFragments.lean
+    Mechanically checked via lake build, the Lean 4.35 kernel, XYXAvoid/Verify.lean
     (zero sorry, zero native_decide, standard axioms only), and Palomar Comparator across all 7
     compared main theorems. No human mathematician has yet refereed the proof.
 

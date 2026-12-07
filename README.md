@@ -25,3 +25,5 @@ No human mathematician has yet refereed the proof.
 - **Pascal Ochem and Matthieu Rosenfeld**, *"Avoidability of palindrome patterns"* (`https://doi.org/10.37236/9593`, arXiv:2005.05505) — Defines `xyx`-formulas and their digraph correspondence, proves 12 fragments suffice on 4 variables (Theorem 23), and asks for fewer fragments in Section 7.
 - **Jeffrey Shallit**, *"The Narayana Morphism and Related Words"* (`https://arxiv.org/abs/2503.01026`) — Background on the Narayana morphism.
 - **OEIS Foundation Inc.**, *"Entry A105083"* (`https://oeis.org/A105083`) — Classical definition of Narayana's word.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files; `READER_CHECKSUMS.json` maps each modified file to the reader copy supplied here.

@@ -372,3 +372,4 @@ public import XYXAvoid.FewestFragments
 #print axioms XYXAvoid.weakRcovSigma_sound
 #print axioms XYXAvoid.well_founded_descent_soundness
 #print axioms XYXAvoid.xyx_descent_soundness
+#print axioms XYXAvoid.sigmaS1P5_t1_exists

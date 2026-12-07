@@ -17,7 +17,7 @@ points, then instantiates all concrete infinite words for the 4-variable classif
 
 - **Ochem–Rosenfeld's `b5`** (`fB5 : 0→01, 1→23, 2→4, 3→21, 4→0`), with exact prefix
   lengths `1, 2, 4, 7, 11, 17, 27, 44, 72` and exact 17-letter prefix `01234210423010421`.
-- **R17-1-1 witness `U = τ(b5)`** (`tau : 0→01, 1→1001, 2→0110, 3→1, 4→0`), matching
+- **Explicit witness `U = τ(b5)`** (`tau : 0→01, 1→1001, 2→0110, 3→1, 4→0`), matching
   the exact 100-letter prefix from `tau_b5.out`.
 - **Narayana word `nar`** (`fNar : 0→01, 1→2, 2→0`), with exact Narayana-cows prefix
   lengths `1, 2, 3, 4, 6, 9, 13, 19, 28` and 13-letter prefix `0120010120120`.
@@ -258,7 +258,7 @@ theorem applyMorph_isFactorInf (τ : α → List β) (hτ : ∀ a, τ a ≠ []) 
 
 end MorphismFramework
 
-/-! ### Ochem–Rosenfeld's `b5` and the R17-1-1 witness `U = τ(b5)` -/
+/-! ### Ochem–Rosenfeld's `b5` and the witness `U = τ(b5)` -/
 
 /-- Ochem–Rosenfeld's endomorphism `f : Fin 5 → List (Fin 5)`:
 `0 ↦ 01`, `1 ↦ 23`, `2 ↦ 4`, `3 ↦ 21`, `4 ↦ 0`. -/
@@ -293,7 +293,7 @@ theorem b5_prefix_17 :
   rw [hlen] at h
   exact h.trans (by decide)
 
-/-- The R17-1-1 binary morphism `τ : Fin 5 → List Bool`:
+/-- The binary morphism `τ : Fin 5 → List Bool`:
 `0 ↦ 01`, `1 ↦ 1001`, `2 ↦ 0110`, `3 ↦ 1`, `4 ↦ 0`. -/
 def tau : Fin 5 → List Bool
   | 0 => [false, true]
@@ -305,7 +305,7 @@ def tau : Fin 5 → List Bool
 theorem tau_nonempty : ∀ a : Fin 5, tau a ≠ [] := by
   intro a; fin_cases a <;> decide
 
-/-- The R17-1-1 infinite binary word `U = τ(b5)`. -/
+/-- The infinite binary word `U = τ(b5)`. -/
 def U : ℕ → Bool :=
   applyMorphInf tau tau_nonempty b5
 

@@ -6,4 +6,3 @@ Authors: Tyler B. Hughes
 module
 
 public import XYXAvoid.FewestFragments
-public import XYXAvoid.ChallengeBridge
