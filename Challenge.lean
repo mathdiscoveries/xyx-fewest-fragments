@@ -239,7 +239,8 @@ def M3_mask  : Mask4 := 2431
 def M4_mask  : Mask4 := 3423
 def M5_mask  : Mask4 := 3487
 
-/-- The 7 minimal 2-avoidable 4-vertex loopless digraph masks: `S1, G2, G3, G4, G5, G6, S10`. -/
+/-- The 7 specified upper-antichain 4-vertex loopless digraph masks: `S1, G2, G3, G4, G5, G6, S10`
+(unconditional 2-avoidability is proved in this package for `S1`). -/
 def min7Masks (i : Fin 7) : Mask4 :=
   match i.val with
   | 0 => S1_mask
@@ -263,16 +264,16 @@ def S1_graph : LooplessDigraph (Fin 4) := maskToDigraph S1_mask
 def min7Graph (i : Fin 7) : LooplessDigraph (Fin 4) := maskToDigraph (min7Masks i)
 def max5Graph (j : Fin 5) : LooplessDigraph (Fin 4) := maskToDigraph (max5Masks j)
 
-/-- Upward-closure predicate: at least one of the 7 minimal digraphs embeds into `c`. -/
+/-- Upward-closure predicate: at least one of the 7 `min7` upper-antichain digraphs embeds into `c`. -/
 def isAboveMin7 (c : Mask4) : Prop :=
   ∃ i : Fin 7, Nonempty (DigraphEmb (min7Graph i) (maskToDigraph c))
 
-/-- Downward-closure predicate: `c` embeds into at least one of the 5 maximal digraphs. -/
+/-- Downward-closure predicate: `c` embeds into at least one of the 5 `max5` lower-antichain digraphs. -/
 def isBelowMax5 (c : Mask4) : Prop :=
   ∃ j : Fin 5, Nonempty (DigraphEmb (maskToDigraph c) (max5Graph j))
 
 open Classical in
-/-- The `Finset` of unavoidable non-empty isomorphism classes. -/
+/-- The `Finset` of non-empty isomorphism classes in the downward closure of `max5` (complement of `isAboveMin7`). -/
 noncomputable def unavoidableClasses4 : Finset Mask4 :=
   nonemptyClasses4.filter (fun c => ¬ isAboveMin7 c)
 

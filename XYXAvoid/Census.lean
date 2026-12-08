@@ -1206,7 +1206,7 @@ theorem embedsMask_iff_nonempty_emb (m₁ m₂ : Mask4) :
       rw [← permArc_idxOfArc k hpne, hidx, permArc_permArcInv]
     simpa [maskToDigraph, perm4Equiv, hpair] using hadj₂.2
 
-/-! ### The 7 Minimal 2-Avoidable Digraphs, `G7`, `G8`, and the 5 Maximal Unavoidable Digraphs -/
+/-! ### The 7 Upper-Antichain Digraphs (`min7`), `G7`, `G8`, and the 5 Lower-Antichain Digraphs (`max5`) -/
 
 def S1_mask  : Mask4 := ⟨511, by omega⟩   -- 01 02 03 10 12 13 20 21 23 (9 arcs)
 def G2_mask  : Mask4 := ⟨2303, by omega⟩  -- 01 02 03 10 12 13 20 21 32 (9 arcs)
@@ -1274,17 +1274,17 @@ theorem min7_antichain : ∀ i j : Fin 7, i ≠ j → ¬ embedsMask (min7Masks i
 theorem max5_antichain : ∀ i j : Fin 5, i ≠ j → ¬ embedsMask (max5Masks i) (max5Masks j) := by
   decide
 
-/-- None of the 7 minimal digraphs embeds into any of the 5 maximal unavoidable digraphs. -/
+/-- None of the 7 `min7` upper-antichain digraphs embeds into any of the 5 `max5` lower-antichain digraphs. -/
 theorem no_min7_embeds_max5 : ∀ (i : Fin 7) (j : Fin 5), ¬ embedsMask (min7Masks i) (max5Masks j) := by
   decide
 
-/-- Witness list `(c, minIdx, permIdx)` for the exact 12 avoidable canonical classes. -/
+/-- Witness list `(c, minIdx, permIdx)` for the exact 12 canonical classes in the upward closure of `min7`. -/
 def avoidWits12 : List (ℕ × Fin 7 × Fin 24) :=
   [ (511, 0, 0), (895, 2, 0), (1019, 1, 8), (1023, 0, 0),
     (1887, 4, 0), (1917, 3, 7), (1919, 1, 1), (2029, 5, 12),
     (2031, 2, 2), (2039, 6, 3), (2047, 0, 0), (4095, 0, 0) ]
 
-/-- Witness list `(c, maxIdx, permIdx)` for the exact 205 non-empty unavoidable canonical classes. -/
+/-- Witness list `(c, maxIdx, permIdx)` for the exact 205 non-empty canonical classes in the downward closure of `max5`. -/
 def unavoidWits205 : List (ℕ × Fin 5 × Fin 24) :=
   [ (1,0,0), (3,0,0), (7,0,0), (9,0,0), (10,0,0), (11,0,0), (14,0,0),
     (15,0,0), (18,0,0), (19,0,0), (20,0,0), (21,0,0), (22,0,0), (23,0,0),
@@ -1345,7 +1345,7 @@ theorem avoid12_subset_canon217 : ∀ c ∈ avoid12Nat, c ∈ canon218Nat.tail :
 theorem unavoid205_subset_canon217 : ∀ c ∈ unavoid205Nat, c ∈ canon218Nat.tail :=
   (mergeCheck_sound canon217_merge_ok).2.2
 
-/-- Upward-closure predicate: `c` contains at least one of the 7 minimal digraphs. -/
+/-- Upward-closure predicate: `c` contains at least one of the 7 `min7` upper-antichain digraphs. -/
 def isAboveMin7 (c : Mask4) : Prop :=
   ∃ i : Fin 7, embedsMask (min7Masks i) c
 
@@ -1433,7 +1433,7 @@ theorem mask4_dichotomy (m : Mask4) : isAboveMin7 m ∨ isBelowMax5 m := by
 def avoidableClasses4 : Finset Mask4 :=
   nonemptyClasses4.filter isAboveMin7
 
-/-- The `Finset` of unavoidable non-empty isomorphism classes (complement in the 217 classes). -/
+/-- The `Finset` of non-empty isomorphism classes in the complement of the upward closure of `min7` (equivalently, downward closure of `max5`). -/
 def unavoidableClasses4 : Finset Mask4 :=
   nonemptyClasses4.filter (fun c => ¬ isAboveMin7 c)
 
@@ -1501,7 +1501,7 @@ theorem arcCount_ge_9_of_avoidable {c : Mask4} (hc : c ∈ avoidableClasses4) :
   have hall : avoid12Nat.all (fun m => decide (9 ≤ arcCount m)) = true := rfl
   exact of_decide_eq_true (List.all_eq_true.mp hall c.val hmem)
 
-/-- **Every non-empty class with at most `8` arcs lies among the `205` unavoidable classes.** -/
+/-- **Every non-empty class with at most `8` arcs lies among the `205` classes in the downward closure of `max5`.** -/
 theorem all_le8_arcs_unavoidable {c : Mask4} (hc : c ∈ nonemptyClasses4) (h8 : arcCount c.val ≤ 8) :
     c ∈ unavoidableClasses4 := by
   simp only [unavoidableClasses4, Finset.mem_filter]
@@ -1509,7 +1509,7 @@ theorem all_le8_arcs_unavoidable {c : Mask4} (hc : c ∈ nonemptyClasses4) (h8 :
   have h9 := arcCount_ge_9_of_avoidable (Finset.mem_filter.mpr ⟨hc, hab⟩)
   omega
 
-/-- **Exactly `6` of the `12` avoidable classes have `9` arcs (`S1, G2, G3, G4, G5, G6`).** -/
+/-- **Exactly `6` of the `12` classes in the upward closure of `min7` have `9` arcs (`S1, G2, G3, G4, G5, G6`).** -/
 theorem card_avoidable_9_arcs :
     (avoidableClasses4.filter (fun c => arcCount c.val = 9)).card = 6 := by
   have himg : ((avoidableClasses4.filter (fun c => arcCount c.val = 9)).image Fin.val) =

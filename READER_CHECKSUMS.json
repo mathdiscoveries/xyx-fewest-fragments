@@ -14,15 +14,15 @@
       "path": "XYXAvoid/fidelity.json",
       "source_sha256": "4dffed0c37f736f2fa0a0ea5f661df11893e3d6dc3e9533a60b6d8280c0913fc",
       "source_lines": 146,
-      "reader_sha256": "4c31f0b4fcf79887f0bae0f817a2e65f993102caf5a9d5a5a4f54a225db96d90",
+      "reader_sha256": "d1982010b573bdce00968afb2708d3f6cdd44c0d7a3421191336d36a13b2d0ed",
       "reader_lines": 83,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "XYXAvoid/receipt.json",
-      "source_sha256": "c4d98c82242ae64261d847df7c0eae81de320b5aa218b46163aef8d3eb4c19d6",
+      "source_sha256": "312116519d7558fb8af1f6466d77178b66809e72d17d8272f2033cce835d9c77",
       "source_lines": 4895,
-      "reader_sha256": "cf05750b315fac5ba42cd6df7910cb85b320b6797839448bd0cf0572f12e5bd8",
+      "reader_sha256": "7ed4066d9f61db8409c3e9dfd84952f2034dcdd393b9ef07cc4d244aff8795ac",
       "reader_lines": 4869,
       "summary": "standalone reader metadata export"
     }
