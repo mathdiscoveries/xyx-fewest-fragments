@@ -6,15 +6,14 @@ project:
   description: >-
     Answers a question of Ochem and Rosenfeld (2021) by determining the exact minimum number of
     fragments of a 2-avoidable loopless four-variable xyx-formula: 9 fragments suffice, and 8 do
-    not. Proves all 7 of 7 main results unconditionally in pure-kernel Lean 4.35 + Mathlib
-    (Solution.lean and the audited library contain zero sorry, zero native_decide, and only
-    standard axioms; Challenge.lean holds 7 intentional Palomar Comparator placeholders): every
-    4-vertex loopless digraph with at most 8 arcs yields an unavoidable xyx-formula over {0, 1},
-    certified by an exact 217-class S_4 census, an exclusive combinatorial partition by the
-    specified antichains min7 and max5, and reflected factor-learning DAGs refuting all five
-    boundary unavoidable digraphs M_1..M_5; conversely, the fixed point w = sigma^omega(0) of
-    the binary bifix morphism 0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1},
-    certified by a 2,829-state lexicographic two-move descent closure. Unrefereed.
+    not. Proves all 7 of 7 main results unconditionally in pure-kernel Lean 4.35 + Mathlib (zero
+    sorry in proofs, zero native_decide, standard axioms only): every 4-vertex loopless digraph
+    with at most 8 arcs yields an unavoidable xyx-formula over {0, 1}, certified by an exact
+    217-class S_4 census, an exclusive combinatorial partition by the specified antichains min7
+    and max5, and reflected factor-learning DAGs refuting all five boundary unavoidable digraphs
+    M_1..M_5; conversely, the fixed point w = sigma^omega(0) of the binary bifix morphism
+    0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1}, certified by a 2,829-state
+    lexicographic two-move descent closure. Unrefereed.
     https://mathdiscoveries.org/results/xyx-fewest-fragments
   authors:
     - "Tyler B. Hughes"
