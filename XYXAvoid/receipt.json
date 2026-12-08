@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "XYXAvoid/Verify.lean",
-  "declarations_verified": 362,
-  "axioms_stdout_sha256": "9c94505c3ac6ff6dbf4881682d846dc904c335da9fd50a6c641cab2ac9a54f19",
+  "print_axioms_statements": 362,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -52,6 +51,2433 @@
     },
     "errors": []
   },
+  "target": "XYXAvoid",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "XYXAvoid/Sanity.lean",
+  "source_files": 59,
+  "sources_sha256": "64ebda3c1b9a0ed01002ee65e595da2bea09dd9a13fc9b1dd89c0a2b7dfb3086",
+  "per_file_sha256": {
+    "XYXAvoid.lean": "a9a825ad779358d5ee93ff9498706b25071ce773299ade661df384657eda4efb",
+    "XYXAvoid/Basic.lean": "41109cedd6178958253cc0536abbf9a23234ee28f64e9f7cd19ba85dab45dad1",
+    "XYXAvoid/Census.lean": "f0a7b22a8443b46953ae1b80dab1ba9e5f5ba16f3cf6a49ae203149c09f0b2d0",
+    "XYXAvoid/Descent.lean": "ca607b6dca0b8bb7f3df31c5957a28f52de48c7d0f2fadb305a6d59d30b52c1d",
+    "XYXAvoid/FewestFragments.lean": "c1ff8ad43bf816f31691200e0317357d63abbc079de545439878268252ef13ca",
+    "XYXAvoid/MaxLeanM1.lean": "e00aecbe2128c23595fde09918ea92eceb1b042b903ba951616811d7f4844dc6",
+    "XYXAvoid/MaxLeanM2.lean": "c864ca8e20404b6290136eeddad3d62481e96943bade55c28ef06565c87abba6",
+    "XYXAvoid/MaxLeanM3.lean": "2e344049068152952fb1d60b5669072dc914e1f2fedda067e7707b47b0d35adc",
+    "XYXAvoid/MaxLeanM4.lean": "f2a3e984cdf96995272fc2e47b37b25e2976db7291fa55f7384de37413ec2f58",
+    "XYXAvoid/MaxLeanM5.lean": "521f4b3fc09976f8e100bb89287131c3a33bbfcf5e655228bcc12704c6cd12ee",
+    "XYXAvoid/MaxLeanSigmaBase.lean": "52c54813599be813204337e49ca27a299ed902e48cdfb46fbdb6bf881e43ab33",
+    "XYXAvoid/MaxLeanSigmaHelpers.lean": "c0b4ecb9146d46c2e07b181a12f4caebf963c854293c51d4d0aa592218c84885",
+    "XYXAvoid/MaxLeanSigmaS1.lean": "00eeafa9d863a0030f30991d75a9ef63d8bc407857c8c9c44a4876597dceff24",
+    "XYXAvoid/MaxLeanSigmaS1P0.lean": "61da9a13376ce12e93fe184513c422e20328667d2d077d3278c1855aa442f534",
+    "XYXAvoid/MaxLeanSigmaS1P1.lean": "7b2ec95fb000bef0d1b91ad3714ce8693bbd9b5bbec8072757537eab6aa68d3a",
+    "XYXAvoid/MaxLeanSigmaS1P10.lean": "e0fba1c94ae443fba6c2a08f7cd2ea87926dbfb61a4dcef9e281d8b9c2b92be5",
+    "XYXAvoid/MaxLeanSigmaS1P11.lean": "5adc2e1ce8782ad753e60dc8d720d96b29dfb62f92cf2f3c08bd95811b7fa44d",
+    "XYXAvoid/MaxLeanSigmaS1P12.lean": "1840483784f0ee87f1dd1c4bc1b4f247de4050c1923ad496bc59809046ba5ca8",
+    "XYXAvoid/MaxLeanSigmaS1P13.lean": "66b1086b97a16e99ac5bf728bbd591b264609acededce8c397e2f8d2074e8baa",
+    "XYXAvoid/MaxLeanSigmaS1P14.lean": "5e2852ca7147d2e7385fe28cec8c575a6bd2306e0ef28b2e0f9dab0f57cd5dd9",
+    "XYXAvoid/MaxLeanSigmaS1P15.lean": "aa710321fe7ad5fe5cffb164409f52751bb4dfb82fe4635a36da043e618ad81e",
+    "XYXAvoid/MaxLeanSigmaS1P16.lean": "274fc40d05cd7c6802824b03d776ebd12c9cde06af483531bddb8a3e49631c6e",
+    "XYXAvoid/MaxLeanSigmaS1P17.lean": "4d3e310bde93059fbe8721c4f579ca68c812b1ec65841832875bd1f8c38ad78c",
+    "XYXAvoid/MaxLeanSigmaS1P18.lean": "b1bfcbbcc8a181a9f33a9be2e0a060134cbfe9a1a8c401b2c1e5c3f8d2a7ba6b",
+    "XYXAvoid/MaxLeanSigmaS1P19.lean": "8fccdfa5454d63a2a70ae77a25276a6822c9104c23e1195b87788bc632e2c7ed",
+    "XYXAvoid/MaxLeanSigmaS1P2.lean": "71ee41ece4395b0344277423f7320859e5abead3ba719d2bf38952040454fbd0",
+    "XYXAvoid/MaxLeanSigmaS1P20.lean": "9c48118c7ee8a05fae1e87437597bdff868dd9dbc9a1d11a9c8249bcd09e5eda",
+    "XYXAvoid/MaxLeanSigmaS1P21.lean": "1de71f1dbb3fb4031f56f2c079084b783b6030d417efa2eaa7c85e4c554e2d38",
+    "XYXAvoid/MaxLeanSigmaS1P22.lean": "fea8d931518957bbbafb73d443e215890d263acdcf897e2bf3476fb87bd513c8",
+    "XYXAvoid/MaxLeanSigmaS1P23.lean": "bfc2e7e5d15dac4b1f0af9643cf78a109712becb264d0fd533662898968409e6",
+    "XYXAvoid/MaxLeanSigmaS1P24.lean": "5b49dbc1c9e8808111cdc83ca67d3a4213c725206de7975732ea2d8baa42b516",
+    "XYXAvoid/MaxLeanSigmaS1P25.lean": "9f2164088388975b5614ae8c5bf517f9fb3e86e2c3704f32bd54a69b015c9067",
+    "XYXAvoid/MaxLeanSigmaS1P26.lean": "286977ae98cd50355bfecfd4a4aef1086890b7c10da756374b67363a30f5d2d8",
+    "XYXAvoid/MaxLeanSigmaS1P27.lean": "28e3c102a167849130543341fae56911e540e4c88c66f40ec31db84c77f53856",
+    "XYXAvoid/MaxLeanSigmaS1P28.lean": "138437a0eba991fb8e72c8c27b2f3178a28f2eeb55d44ec32a88aadb2ffd5c91",
+    "XYXAvoid/MaxLeanSigmaS1P29.lean": "960cbea8784f772085dd4ab431a7c29c80a74c0050993deb332180040b0241cf",
+    "XYXAvoid/MaxLeanSigmaS1P3.lean": "435c92c3c0e40b1685c36ab6a93f18a65edcca97aefa540b83f9fd0e905cfdf3",
+    "XYXAvoid/MaxLeanSigmaS1P30.lean": "d2afc6faebb9dc6f02fa9ff378fada8200f07f99b7898d098f566b5b19b3f9c7",
+    "XYXAvoid/MaxLeanSigmaS1P31.lean": "bda1c31598200b8e24929d7993305c1a89cf2b21b3039e41b19a84f0372d29bf",
+    "XYXAvoid/MaxLeanSigmaS1P32.lean": "e85377bc4d9607d8e7baf72f72697b25deb02062ad9af5b98ef046c3dea25590",
+    "XYXAvoid/MaxLeanSigmaS1P33.lean": "3722bc9a804c6cdf8939345bffb7a554d4221d219055273c9e6b22bbb1be0549",
+    "XYXAvoid/MaxLeanSigmaS1P34.lean": "3f11f5765e7bf67bc32d7487bfb54d0ba37281a03bb1452ada51edbb912d3494",
+    "XYXAvoid/MaxLeanSigmaS1P35.lean": "a5712a8aa6cd68453ed4dec44e012e751bbbbc92e26353da7892944084d4b893",
+    "XYXAvoid/MaxLeanSigmaS1P36.lean": "99bd4d9416548a13337d7902daea07d5544c8212d548a22ceb913b88516a3084",
+    "XYXAvoid/MaxLeanSigmaS1P37.lean": "9cf824111a620414bb2c5a0ef8a4388ad48157ef516a04fb00c77fba051f00c4",
+    "XYXAvoid/MaxLeanSigmaS1P38.lean": "7ea20138c690f93ff94c18a0c864b332b7b1eefca072a166b69ee22457f363d9",
+    "XYXAvoid/MaxLeanSigmaS1P4.lean": "50c96bb9036a056daa276754401863636569ffe0395235ed6fc7ba7a708fa160",
+    "XYXAvoid/MaxLeanSigmaS1P5.lean": "b69875cbbd81d48bc741a7cd1b0dbfe7c7bbfc7f5ed7de6c3e443cfb7f2b2985",
+    "XYXAvoid/MaxLeanSigmaS1P5A.lean": "767c7bd7aaabc9870aa77ce4e58efa5fee1ecacd701c5934927a3d1295cc0e15",
+    "XYXAvoid/MaxLeanSigmaS1P6.lean": "3b27edec636f7fb4d96653a08a4d6801b5e8a5472544236fc72a7cfc1be0c32c",
+    "XYXAvoid/MaxLeanSigmaS1P7.lean": "5a343c76cb1befc2f23228cfa47da896fe2699e18ce3da35a4dc949d7246b41d",
+    "XYXAvoid/MaxLeanSigmaS1P8.lean": "32867d9e2a8752f26fdcddd8b3fe5e79341fa857108952c71ef6a7a7279364a9",
+    "XYXAvoid/MaxLeanSigmaS1P9.lean": "97abddaec80c95946a8152a2024144ea8ac31b68a302bddf93cbe09f1d013613",
+    "XYXAvoid/MaxLeanSigmaS1Tbl.lean": "fe961e893b1bf534e37a9a50a87c8fd1d3f055235e2f861a41cb77993064d66b",
+    "XYXAvoid/MaxLeanUnavoidBase.lean": "73c8e9a6cd58d1420b5514cc36bf6716b87c801fde24765b2f619e6dc36aa2bb",
+    "XYXAvoid/Morphisms.lean": "0a812117b445b943cca01f7b8f5afddfe5ca80e37e25348c4f2c0b7c6ea48271",
+    "XYXAvoid/Sanity.lean": "9ff83b7aaba9add71b308c4b1f1d5c8e1e513f1930b26e4bfcf0f5ad0431e0ea",
+    "XYXAvoid/Tournaments.lean": "48591a9f4aeff1c0f605f44c37d5838b71136f07d502743a8dc39a7451e25cf4",
+    "XYXAvoid/Verify.lean": "a3705e2dd23712a38d7770a8d75aa0bc994d35f067d0aca6ddc87c7a042484b1"
+  },
+  "inputs_sha256": {
+    "XYXAvoid/Verify.lean": "a3705e2dd23712a38d7770a8d75aa0bc994d35f067d0aca6ddc87c7a042484b1",
+    "XYXAvoid.lean": "a9a825ad779358d5ee93ff9498706b25071ce773299ade661df384657eda4efb",
+    "XYXAvoid/Basic.lean": "41109cedd6178958253cc0536abbf9a23234ee28f64e9f7cd19ba85dab45dad1",
+    "XYXAvoid/Census.lean": "f0a7b22a8443b46953ae1b80dab1ba9e5f5ba16f3cf6a49ae203149c09f0b2d0",
+    "XYXAvoid/Descent.lean": "ca607b6dca0b8bb7f3df31c5957a28f52de48c7d0f2fadb305a6d59d30b52c1d",
+    "XYXAvoid/FewestFragments.lean": "c1ff8ad43bf816f31691200e0317357d63abbc079de545439878268252ef13ca",
+    "XYXAvoid/MaxLeanM1.lean": "e00aecbe2128c23595fde09918ea92eceb1b042b903ba951616811d7f4844dc6",
+    "XYXAvoid/MaxLeanM2.lean": "c864ca8e20404b6290136eeddad3d62481e96943bade55c28ef06565c87abba6",
+    "XYXAvoid/MaxLeanM3.lean": "2e344049068152952fb1d60b5669072dc914e1f2fedda067e7707b47b0d35adc",
+    "XYXAvoid/MaxLeanM4.lean": "f2a3e984cdf96995272fc2e47b37b25e2976db7291fa55f7384de37413ec2f58",
+    "XYXAvoid/MaxLeanM5.lean": "521f4b3fc09976f8e100bb89287131c3a33bbfcf5e655228bcc12704c6cd12ee",
+    "XYXAvoid/MaxLeanSigmaBase.lean": "52c54813599be813204337e49ca27a299ed902e48cdfb46fbdb6bf881e43ab33",
+    "XYXAvoid/MaxLeanSigmaHelpers.lean": "c0b4ecb9146d46c2e07b181a12f4caebf963c854293c51d4d0aa592218c84885",
+    "XYXAvoid/MaxLeanSigmaS1.lean": "00eeafa9d863a0030f30991d75a9ef63d8bc407857c8c9c44a4876597dceff24",
+    "XYXAvoid/MaxLeanSigmaS1P0.lean": "61da9a13376ce12e93fe184513c422e20328667d2d077d3278c1855aa442f534",
+    "XYXAvoid/MaxLeanSigmaS1P1.lean": "7b2ec95fb000bef0d1b91ad3714ce8693bbd9b5bbec8072757537eab6aa68d3a",
+    "XYXAvoid/MaxLeanSigmaS1P10.lean": "e0fba1c94ae443fba6c2a08f7cd2ea87926dbfb61a4dcef9e281d8b9c2b92be5",
+    "XYXAvoid/MaxLeanSigmaS1P11.lean": "5adc2e1ce8782ad753e60dc8d720d96b29dfb62f92cf2f3c08bd95811b7fa44d",
+    "XYXAvoid/MaxLeanSigmaS1P12.lean": "1840483784f0ee87f1dd1c4bc1b4f247de4050c1923ad496bc59809046ba5ca8",
+    "XYXAvoid/MaxLeanSigmaS1P13.lean": "66b1086b97a16e99ac5bf728bbd591b264609acededce8c397e2f8d2074e8baa",
+    "XYXAvoid/MaxLeanSigmaS1P14.lean": "5e2852ca7147d2e7385fe28cec8c575a6bd2306e0ef28b2e0f9dab0f57cd5dd9",
+    "XYXAvoid/MaxLeanSigmaS1P15.lean": "aa710321fe7ad5fe5cffb164409f52751bb4dfb82fe4635a36da043e618ad81e",
+    "XYXAvoid/MaxLeanSigmaS1P16.lean": "274fc40d05cd7c6802824b03d776ebd12c9cde06af483531bddb8a3e49631c6e",
+    "XYXAvoid/MaxLeanSigmaS1P17.lean": "4d3e310bde93059fbe8721c4f579ca68c812b1ec65841832875bd1f8c38ad78c",
+    "XYXAvoid/MaxLeanSigmaS1P18.lean": "b1bfcbbcc8a181a9f33a9be2e0a060134cbfe9a1a8c401b2c1e5c3f8d2a7ba6b",
+    "XYXAvoid/MaxLeanSigmaS1P19.lean": "8fccdfa5454d63a2a70ae77a25276a6822c9104c23e1195b87788bc632e2c7ed",
+    "XYXAvoid/MaxLeanSigmaS1P2.lean": "71ee41ece4395b0344277423f7320859e5abead3ba719d2bf38952040454fbd0",
+    "XYXAvoid/MaxLeanSigmaS1P20.lean": "9c48118c7ee8a05fae1e87437597bdff868dd9dbc9a1d11a9c8249bcd09e5eda",
+    "XYXAvoid/MaxLeanSigmaS1P21.lean": "1de71f1dbb3fb4031f56f2c079084b783b6030d417efa2eaa7c85e4c554e2d38",
+    "XYXAvoid/MaxLeanSigmaS1P22.lean": "fea8d931518957bbbafb73d443e215890d263acdcf897e2bf3476fb87bd513c8",
+    "XYXAvoid/MaxLeanSigmaS1P23.lean": "bfc2e7e5d15dac4b1f0af9643cf78a109712becb264d0fd533662898968409e6",
+    "XYXAvoid/MaxLeanSigmaS1P24.lean": "5b49dbc1c9e8808111cdc83ca67d3a4213c725206de7975732ea2d8baa42b516",
+    "XYXAvoid/MaxLeanSigmaS1P25.lean": "9f2164088388975b5614ae8c5bf517f9fb3e86e2c3704f32bd54a69b015c9067",
+    "XYXAvoid/MaxLeanSigmaS1P26.lean": "286977ae98cd50355bfecfd4a4aef1086890b7c10da756374b67363a30f5d2d8",
+    "XYXAvoid/MaxLeanSigmaS1P27.lean": "28e3c102a167849130543341fae56911e540e4c88c66f40ec31db84c77f53856",
+    "XYXAvoid/MaxLeanSigmaS1P28.lean": "138437a0eba991fb8e72c8c27b2f3178a28f2eeb55d44ec32a88aadb2ffd5c91",
+    "XYXAvoid/MaxLeanSigmaS1P29.lean": "960cbea8784f772085dd4ab431a7c29c80a74c0050993deb332180040b0241cf",
+    "XYXAvoid/MaxLeanSigmaS1P3.lean": "435c92c3c0e40b1685c36ab6a93f18a65edcca97aefa540b83f9fd0e905cfdf3",
+    "XYXAvoid/MaxLeanSigmaS1P30.lean": "d2afc6faebb9dc6f02fa9ff378fada8200f07f99b7898d098f566b5b19b3f9c7",
+    "XYXAvoid/MaxLeanSigmaS1P31.lean": "bda1c31598200b8e24929d7993305c1a89cf2b21b3039e41b19a84f0372d29bf",
+    "XYXAvoid/MaxLeanSigmaS1P32.lean": "e85377bc4d9607d8e7baf72f72697b25deb02062ad9af5b98ef046c3dea25590",
+    "XYXAvoid/MaxLeanSigmaS1P33.lean": "3722bc9a804c6cdf8939345bffb7a554d4221d219055273c9e6b22bbb1be0549",
+    "XYXAvoid/MaxLeanSigmaS1P34.lean": "3f11f5765e7bf67bc32d7487bfb54d0ba37281a03bb1452ada51edbb912d3494",
+    "XYXAvoid/MaxLeanSigmaS1P35.lean": "a5712a8aa6cd68453ed4dec44e012e751bbbbc92e26353da7892944084d4b893",
+    "XYXAvoid/MaxLeanSigmaS1P36.lean": "99bd4d9416548a13337d7902daea07d5544c8212d548a22ceb913b88516a3084",
+    "XYXAvoid/MaxLeanSigmaS1P37.lean": "9cf824111a620414bb2c5a0ef8a4388ad48157ef516a04fb00c77fba051f00c4",
+    "XYXAvoid/MaxLeanSigmaS1P38.lean": "7ea20138c690f93ff94c18a0c864b332b7b1eefca072a166b69ee22457f363d9",
+    "XYXAvoid/MaxLeanSigmaS1P4.lean": "50c96bb9036a056daa276754401863636569ffe0395235ed6fc7ba7a708fa160",
+    "XYXAvoid/MaxLeanSigmaS1P5.lean": "b69875cbbd81d48bc741a7cd1b0dbfe7c7bbfc7f5ed7de6c3e443cfb7f2b2985",
+    "XYXAvoid/MaxLeanSigmaS1P5A.lean": "767c7bd7aaabc9870aa77ce4e58efa5fee1ecacd701c5934927a3d1295cc0e15",
+    "XYXAvoid/MaxLeanSigmaS1P6.lean": "3b27edec636f7fb4d96653a08a4d6801b5e8a5472544236fc72a7cfc1be0c32c",
+    "XYXAvoid/MaxLeanSigmaS1P7.lean": "5a343c76cb1befc2f23228cfa47da896fe2699e18ce3da35a4dc949d7246b41d",
+    "XYXAvoid/MaxLeanSigmaS1P8.lean": "32867d9e2a8752f26fdcddd8b3fe5e79341fa857108952c71ef6a7a7279364a9",
+    "XYXAvoid/MaxLeanSigmaS1P9.lean": "97abddaec80c95946a8152a2024144ea8ac31b68a302bddf93cbe09f1d013613",
+    "XYXAvoid/MaxLeanSigmaS1Tbl.lean": "fe961e893b1bf534e37a9a50a87c8fd1d3f055235e2f861a41cb77993064d66b",
+    "XYXAvoid/MaxLeanUnavoidBase.lean": "73c8e9a6cd58d1420b5514cc36bf6716b87c801fde24765b2f619e6dc36aa2bb",
+    "XYXAvoid/Morphisms.lean": "0a812117b445b943cca01f7b8f5afddfe5ca80e37e25348c4f2c0b7c6ea48271",
+    "XYXAvoid/Tournaments.lean": "48591a9f4aeff1c0f605f44c37d5838b71136f07d502743a8dc39a7451e25cf4",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "7046db8a5c00d2b91866889e06954f53350fd9262ea82779673b82695a35c424"
+  },
+  "per_file_code_signatures": {
+    "XYXAvoid.lean": {
+      "code_sha256": "2b5aa9e299607c31443b58258c07fc48a83dba782de9fd6e4a52cb67773d3a5c",
+      "code_lines": 2,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/Basic.lean": {
+      "code_sha256": "b1293ca34c817288e4bd4d7441ac818584d9bb80b4a90d87edd088a5f5f8ff11",
+      "code_lines": 276,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          180,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "mod_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "mod_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/Census.lean": {
+      "code_sha256": "2cd82f5f40c2cb9baa79c511d6e0d197bd9164df82165b7891be2106b616c442",
+      "code_lines": 1337,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ],
+        [
+          329,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          393,
+          false,
+          "decl_doc"
+        ],
+        [
+          404,
+          false,
+          "decl_doc"
+        ],
+        [
+          414,
+          false,
+          "decl_doc"
+        ],
+        [
+          417,
+          false,
+          "decl_doc"
+        ],
+        [
+          423,
+          false,
+          "decl_doc"
+        ],
+        [
+          425,
+          false,
+          "decl_doc"
+        ],
+        [
+          436,
+          false,
+          "decl_doc"
+        ],
+        [
+          496,
+          false,
+          "decl_doc"
+        ],
+        [
+          529,
+          false,
+          "decl_doc"
+        ],
+        [
+          549,
+          false,
+          "decl_doc"
+        ],
+        [
+          562,
+          false,
+          "decl_doc"
+        ],
+        [
+          579,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ],
+        [
+          721,
+          false,
+          "decl_doc"
+        ],
+        [
+          723,
+          false,
+          "decl_doc"
+        ],
+        [
+          733,
+          false,
+          "decl_doc"
+        ],
+        [
+          736,
+          false,
+          "decl_doc"
+        ],
+        [
+          738,
+          false,
+          "decl_doc"
+        ],
+        [
+          746,
+          false,
+          "decl_doc"
+        ],
+        [
+          793,
+          false,
+          "decl_doc"
+        ],
+        [
+          808,
+          false,
+          "decl_doc"
+        ],
+        [
+          816,
+          false,
+          "decl_doc"
+        ],
+        [
+          825,
+          false,
+          "decl_doc"
+        ],
+        [
+          827,
+          false,
+          "decl_doc"
+        ],
+        [
+          847,
+          false,
+          "decl_doc"
+        ],
+        [
+          849,
+          false,
+          "decl_doc"
+        ],
+        [
+          896,
+          false,
+          "decl_doc"
+        ],
+        [
+          898,
+          false,
+          "decl_doc"
+        ],
+        [
+          968,
+          false,
+          "decl_doc"
+        ],
+        [
+          996,
+          false,
+          "mod_doc"
+        ],
+        [
+          1010,
+          false,
+          "decl_doc"
+        ],
+        [
+          1019,
+          false,
+          "decl_doc"
+        ],
+        [
+          1041,
+          false,
+          "decl_doc"
+        ],
+        [
+          1043,
+          false,
+          "decl_doc"
+        ],
+        [
+          1045,
+          false,
+          "decl_doc"
+        ],
+        [
+          1047,
+          false,
+          "decl_doc"
+        ],
+        [
+          1051,
+          false,
+          "decl_doc"
+        ],
+        [
+          1094,
+          false,
+          "decl_doc"
+        ],
+        [
+          1101,
+          false,
+          "decl_doc"
+        ],
+        [
+          1103,
+          false,
+          "decl_doc"
+        ],
+        [
+          1144,
+          false,
+          "decl_doc"
+        ],
+        [
+          1171,
+          false,
+          "decl_doc"
+        ],
+        [
+          1173,
+          false,
+          "decl_doc"
+        ],
+        [
+          1202,
+          false,
+          "decl_doc"
+        ],
+        [
+          1206,
+          false,
+          "decl_doc"
+        ],
+        [
+          1225,
+          false,
+          "decl_doc"
+        ],
+        [
+          1232,
+          false,
+          "decl_doc"
+        ],
+        [
+          1238,
+          false,
+          "decl_doc"
+        ],
+        [
+          1262,
+          false,
+          "mod_doc"
+        ],
+        [
+          1262,
+          false,
+          "decl_doc"
+        ],
+        [
+          1292,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/Descent.lean": {
+      "code_sha256": "1dd84c6f35176781a57b3a580b10fa9d7e232573cd6c2729116cfbc23e22685c",
+      "code_lines": 367,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "mod_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          286,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/FewestFragments.lean": {
+      "code_sha256": "42185d996a862fcf093d3b015c6bb396542e0f0fa7f60ac9700be09f04e10b87",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanM1.lean": {
+      "code_sha256": "0b3cdb9df63ff3877b3b4eb96397319785f413663e872d88390556025ddd8b1c",
+      "code_lines": 211,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanM2.lean": {
+      "code_sha256": "82f1bcd1dbbbb2a8143868c36ff82cf32cff54aa1a9be670e50eaed250652fac",
+      "code_lines": 296,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanM3.lean": {
+      "code_sha256": "60cbdf289809339f590d557d39415ad5bc898ae0db5d021af36930fc77370640",
+      "code_lines": 1074,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanM4.lean": {
+      "code_sha256": "1e4f59fdc87a5c39d4ac5af4347724bd60dc4262b8f6a310a8f15f5258268954",
+      "code_lines": 793,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanM5.lean": {
+      "code_sha256": "557873d254533f738701f3528bf56ad070118ff07bfe6a0220b0a9c16fe10b65",
+      "code_lines": 833,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaBase.lean": {
+      "code_sha256": "ddf4c39eaa2d227cf4926a226eb01a94f6d70db88a35c08f86de76cf79428371",
+      "code_lines": 3119,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "mod_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          329,
+          false,
+          "decl_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          423,
+          false,
+          "decl_doc"
+        ],
+        [
+          504,
+          false,
+          "decl_doc"
+        ],
+        [
+          560,
+          false,
+          "decl_doc"
+        ],
+        [
+          742,
+          false,
+          "decl_doc"
+        ],
+        [
+          747,
+          false,
+          "decl_doc"
+        ],
+        [
+          834,
+          false,
+          "decl_doc"
+        ],
+        [
+          846,
+          false,
+          "decl_doc"
+        ],
+        [
+          858,
+          false,
+          "decl_doc"
+        ],
+        [
+          889,
+          false,
+          "decl_doc"
+        ],
+        [
+          1073,
+          false,
+          "decl_doc"
+        ],
+        [
+          1090,
+          false,
+          "decl_doc"
+        ],
+        [
+          1109,
+          false,
+          "decl_doc"
+        ],
+        [
+          1139,
+          false,
+          "decl_doc"
+        ],
+        [
+          1145,
+          false,
+          "decl_doc"
+        ],
+        [
+          1149,
+          false,
+          "decl_doc"
+        ],
+        [
+          1184,
+          false,
+          "decl_doc"
+        ],
+        [
+          1186,
+          false,
+          "decl_doc"
+        ],
+        [
+          1188,
+          false,
+          "decl_doc"
+        ],
+        [
+          1195,
+          false,
+          "decl_doc"
+        ],
+        [
+          1376,
+          false,
+          "decl_doc"
+        ],
+        [
+          1398,
+          false,
+          "decl_doc"
+        ],
+        [
+          1409,
+          false,
+          "decl_doc"
+        ],
+        [
+          1591,
+          false,
+          "mod_doc"
+        ],
+        [
+          1591,
+          false,
+          "decl_doc"
+        ],
+        [
+          1639,
+          false,
+          "decl_doc"
+        ],
+        [
+          1673,
+          false,
+          "decl_doc"
+        ],
+        [
+          1743,
+          false,
+          "decl_doc"
+        ],
+        [
+          1802,
+          false,
+          "decl_doc"
+        ],
+        [
+          2399,
+          false,
+          "decl_doc"
+        ],
+        [
+          2463,
+          false,
+          "mod_doc"
+        ],
+        [
+          2463,
+          false,
+          "decl_doc"
+        ],
+        [
+          2467,
+          false,
+          "decl_doc"
+        ],
+        [
+          2486,
+          false,
+          "decl_doc"
+        ],
+        [
+          2498,
+          false,
+          "decl_doc"
+        ],
+        [
+          2863,
+          false,
+          "decl_doc"
+        ],
+        [
+          2866,
+          false,
+          "decl_doc"
+        ],
+        [
+          2930,
+          false,
+          "decl_doc"
+        ],
+        [
+          3009,
+          false,
+          "decl_doc"
+        ],
+        [
+          3031,
+          false,
+          "decl_doc"
+        ],
+        [
+          3061,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaHelpers.lean": {
+      "code_sha256": "5364913d0d19683098eb601c22198af1f42c31721cd110c04a88b0e74b29681b",
+      "code_lines": 94,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1.lean": {
+      "code_sha256": "ac05418ca87198757f56b49654613ae6d65ee329642d232d992fd9e1d53222e8",
+      "code_lines": 176,
+      "doc_slots": [
+        [
+          41,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P0.lean": {
+      "code_sha256": "6c0e0321f0c6e7f7795a502ce9b51fbb39482cc902f4fbc47343113537b1fbfc",
+      "code_lines": 3011,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P1.lean": {
+      "code_sha256": "8fc30d5f688ad9666469903bfd1e283e1d9b902377561c7d7cdec7cd7ed3c3f8",
+      "code_lines": 3008,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P10.lean": {
+      "code_sha256": "9fbbed633badc9ad6411eea1f8f06db7af8424480b15f16b4dd65604ea9290d4",
+      "code_lines": 2747,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P11.lean": {
+      "code_sha256": "4561f0cff01ad9fd9b392f8b817624b4feee92da6a05fa0f5fdc770d8a01c71e",
+      "code_lines": 2528,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P12.lean": {
+      "code_sha256": "12abe9067e6cd4e6ca463ba765ddb60d4135666993e80f79f5350eb0ff8ef372",
+      "code_lines": 2454,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P13.lean": {
+      "code_sha256": "dfcce084090400d4d8db7083c12063541ebb129d9004e37c800228be3f927d4e",
+      "code_lines": 2614,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P14.lean": {
+      "code_sha256": "ccd897bb918d92608354fe3d5f824205f32322b965be73b0d994dd26efe4bc28",
+      "code_lines": 2589,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P15.lean": {
+      "code_sha256": "aec1fb5c758f610118e72c570609f1685480d6be4e1e67f96e0be6613668e521",
+      "code_lines": 2554,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P16.lean": {
+      "code_sha256": "9226aa42765524a47a40530460f80b6a0d1b524bca01fef96af8045223929403",
+      "code_lines": 2268,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P17.lean": {
+      "code_sha256": "c3c9073ccaab368f084d1ff89e30a2eb23b98d488f0f7736a15b8699b70f5a1e",
+      "code_lines": 2488,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P18.lean": {
+      "code_sha256": "71cf1a7155bf0453af030a808e8aafabeda48a7c25b6391faafbb9f03fafb284",
+      "code_lines": 1974,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P19.lean": {
+      "code_sha256": "1f3250587203dbe3f4cd587223338f626c58883313b0bfb2fef9e743375b290f",
+      "code_lines": 2854,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P2.lean": {
+      "code_sha256": "0d7993f95d9bf870f22fc4c4ed7a32bfda6454e450329100494c0f6a42f5f2ca",
+      "code_lines": 2615,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P20.lean": {
+      "code_sha256": "0967424ea6e61200ab43ad78e6285646924af23ad4971ab80e6a26e3318037da",
+      "code_lines": 2413,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P21.lean": {
+      "code_sha256": "a821b7596d69eef0236d8f533ba32716dba9abefa6d349fe967731b58b076b69",
+      "code_lines": 2796,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P22.lean": {
+      "code_sha256": "836878e03b622f4f68d656ebfdf7bad30072ef2eb28049955a7e1b02c902814c",
+      "code_lines": 1180,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P23.lean": {
+      "code_sha256": "8b276e881e16cc63cf06cdfc0de460a488ab2fb0503d543f8e2a47fc48b83468",
+      "code_lines": 3222,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P24.lean": {
+      "code_sha256": "e51a46dbb1b4d1283dfa3958f5b464b8df908af9b92ff146db2bc09a75a1f6ab",
+      "code_lines": 2886,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P25.lean": {
+      "code_sha256": "73b73585c0c55ac3c7b4d3c2206a0363074e5b3129665acabdff5e097ff07e41",
+      "code_lines": 4486,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P26.lean": {
+      "code_sha256": "907f8faa334208e8d8337aa5d124e7347491ce24803a01379d7e38a2ec7ed9d8",
+      "code_lines": 710,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P27.lean": {
+      "code_sha256": "7c02ca55db9aba286f87fb707381bd86b1cfa0ad96f5fd346bc822a591d8de83",
+      "code_lines": 4689,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P28.lean": {
+      "code_sha256": "0c5ffeb1e7d583c2ef39cc27f183c6204ea3ff0b53c7cd2539c65583afe96f6a",
+      "code_lines": 2490,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P29.lean": {
+      "code_sha256": "f61016e750562ad0e3727d26ac3648d6572e6845de135b6c1ecf15d481d69c16",
+      "code_lines": 3057,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P3.lean": {
+      "code_sha256": "549a52215c856ae75eec97e56c4d4d9bf49d1be40fb114c7f02f755efce2d196",
+      "code_lines": 2772,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P30.lean": {
+      "code_sha256": "6b07ec1fb047d8cb10f8e9dd90e2484af9a262b7de5781a683298ef6eaa361ae",
+      "code_lines": 2749,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P31.lean": {
+      "code_sha256": "f0d0b689e53ef2decfeae16a4c72f24425d9b735ecf7205297e267b17aad5ea2",
+      "code_lines": 4350,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P32.lean": {
+      "code_sha256": "5a13bd70fd318e525ea92a511715e94abe064fa70317e4ad0ecd9f930a30b4cb",
+      "code_lines": 4484,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P33.lean": {
+      "code_sha256": "05d2fe232c342bed57e9130a3031f30708aed2f1ee7b5b33ddc495111ba01c03",
+      "code_lines": 4492,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P34.lean": {
+      "code_sha256": "43a770a15e1c80417db1f5d2c54214c720772ab65697ca67847cbf2a4f97c579",
+      "code_lines": 4960,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P35.lean": {
+      "code_sha256": "b85db0d0d28190577ab768c2f1e519f2790ee149e3b189d7547d1c10eb7220c4",
+      "code_lines": 4884,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P36.lean": {
+      "code_sha256": "85d91638e7a4e5c935426f488f92ba542d4fd1fbffab8309f82514249914b7b4",
+      "code_lines": 4514,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P37.lean": {
+      "code_sha256": "7187fa0a2bc4f074f03782342d9daff696d1c1160ff860235f233709c34c389e",
+      "code_lines": 4304,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P38.lean": {
+      "code_sha256": "b6e4cad8deef6417ea99b8cf17c2e3a6022c03d974818c5908388aaac968c5fe",
+      "code_lines": 2210,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P4.lean": {
+      "code_sha256": "44c89378211a61afd965a684414b45625d146974e47106200d089c281695151e",
+      "code_lines": 350,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P5.lean": {
+      "code_sha256": "f1d096231380439ec1dbbb1da563131f464011d65017df5031a3663bc7122503",
+      "code_lines": 7570,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P5A.lean": {
+      "code_sha256": "1ce25a37b04e86f97e7cb76466873f3ba4d5cedb2a596c259668f7e2e675c7f5",
+      "code_lines": 9206,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P6.lean": {
+      "code_sha256": "a3cd4f7777d94cfaa804429f4199aa50fe7c4b7b5ec84bab906fa42a62185f9f",
+      "code_lines": 4158,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P7.lean": {
+      "code_sha256": "8db2478db9bfea28a90b902532d27379a171f58fb3c37a39be35f3daff4be1dc",
+      "code_lines": 4742,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P8.lean": {
+      "code_sha256": "c6e5783bff30ddea1e4e60827cd2832a58b5531dd6094a129dec4087e85132bc",
+      "code_lines": 2716,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1P9.lean": {
+      "code_sha256": "39f052b96d69e849fbe10d6f53de80a8d8137d2a214df5d88aad7d6296dc8ac6",
+      "code_lines": 2740,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanSigmaS1Tbl.lean": {
+      "code_sha256": "7196515ae5e6a76249068d2488a770d29229cd7d81782a9ca578b47860bb9bf8",
+      "code_lines": 80,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/MaxLeanUnavoidBase.lean": {
+      "code_sha256": "12e13beca2a067ebc8999c9a41900f0c7fec37b632880ffb5a15a36a65a58a16",
+      "code_lines": 527,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          327,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ],
+        [
+          355,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          466,
+          false,
+          "decl_doc"
+        ],
+        [
+          469,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "decl_doc"
+        ],
+        [
+          501,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/Morphisms.lean": {
+      "code_sha256": "e673cf2dde52c275db64aa0302e1c1530b4782c75646d67ca812c624817cba78",
+      "code_lines": 375,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "mod_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "mod_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          286,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "mod_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/Sanity.lean": {
+      "code_sha256": "0a50e5f4b5c094b13595e4feb187874dd82631b57ea0fa54d21cf1b290ae59f1",
+      "code_lines": 243,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          45,
+          false,
+          "mod_doc"
+        ],
+        [
+          215,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/Tournaments.lean": {
+      "code_sha256": "e344d056da2b4abfee2978db94aa6d89ba2cfdce61e97892cea3ee933e9709bd",
+      "code_lines": 1624,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          799,
+          false,
+          "decl_doc"
+        ],
+        [
+          1457,
+          false,
+          "decl_doc"
+        ],
+        [
+          1470,
+          false,
+          "decl_doc"
+        ],
+        [
+          1472,
+          false,
+          "decl_doc"
+        ],
+        [
+          1485,
+          false,
+          "decl_doc"
+        ],
+        [
+          1489,
+          false,
+          "decl_doc"
+        ],
+        [
+          1498,
+          false,
+          "decl_doc"
+        ],
+        [
+          1520,
+          false,
+          "decl_doc"
+        ],
+        [
+          1544,
+          false,
+          "decl_doc"
+        ],
+        [
+          1559,
+          false,
+          "decl_doc"
+        ],
+        [
+          1564,
+          false,
+          "decl_doc"
+        ],
+        [
+          1589,
+          false,
+          "decl_doc"
+        ],
+        [
+          1594,
+          false,
+          "decl_doc"
+        ],
+        [
+          1599,
+          false,
+          "decl_doc"
+        ],
+        [
+          1606,
+          false,
+          "decl_doc"
+        ],
+        [
+          1609,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XYXAvoid/Verify.lean": {
+      "code_sha256": "cf718849882a2a76960338d0d2025657b682b03166de022d0125080137cb892d",
+      "code_lines": 364,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "7046db8a5c00d2b91866889e06954f53350fd9262ea82779673b82695a35c424",
+    "lakefile.toml": "b1b0a6d5fec11c2451e7541fa3918a0aec905c74db6a08260dbd0196f0c52627"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "XYXAvoidSanity.not_occurs_oneArc_natId",
+      "XYXAvoidSanity.occurs_oneArc_constBool",
+      "XYXAvoidSanity.IsFactorInf_pos",
+      "XYXAvoidSanity.IsFactorInf_neg",
+      "XYXAvoidSanity.LooplessDigraph_pos",
+      "XYXAvoidSanity.LooplessDigraph_neg",
+      "XYXAvoidSanity.DigraphEmb_pos",
+      "XYXAvoidSanity.DigraphEmb_neg",
+      "XYXAvoidSanity.OccursDigraphInf_pos",
+      "XYXAvoidSanity.OccursDigraphInf_neg",
+      "XYXAvoidSanity.AvoidsDigraphInf_pos",
+      "XYXAvoidSanity.AvoidsDigraphInf_neg",
+      "XYXAvoidSanity.Avoidable2_pos",
+      "XYXAvoidSanity.Avoidable2_neg",
+      "XYXAvoidSanity.occMeasure_pos",
+      "XYXAvoidSanity.occMeasure_neg",
+      "XYXAvoidSanity.Mask4_pos",
+      "XYXAvoidSanity.Mask4_neg",
+      "XYXAvoidSanity.pow2_pos",
+      "XYXAvoidSanity.pow2_neg",
+      "XYXAvoidSanity.hasBit_pos",
+      "XYXAvoidSanity.hasBit_neg",
+      "XYXAvoidSanity.packBits_pos",
+      "XYXAvoidSanity.packBits_neg",
+      "XYXAvoidSanity.arcOfIdx_pos",
+      "XYXAvoidSanity.arcOfIdx_neg",
+      "XYXAvoidSanity.idxOfArc_pos",
+      "XYXAvoidSanity.idxOfArc_neg",
+      "XYXAvoidSanity.maskToDigraph_pos",
+      "XYXAvoidSanity.maskToDigraph_neg",
+      "XYXAvoidSanity.arcCount_pos",
+      "XYXAvoidSanity.arcCount_neg",
+      "XYXAvoidSanity.mkPerm4_pos",
+      "XYXAvoidSanity.mkPerm4_neg",
+      "XYXAvoidSanity.perm4Fun_pos",
+      "XYXAvoidSanity.perm4Fun_neg",
+      "XYXAvoidSanity.perm4InvIdx_pos",
+      "XYXAvoidSanity.perm4InvIdx_neg",
+      "XYXAvoidSanity.permArc_pos",
+      "XYXAvoidSanity.permArc_neg",
+      "XYXAvoidSanity.permArcInv_pos",
+      "XYXAvoidSanity.permArcInv_neg",
+      "XYXAvoidSanity.permMaskNat_pos",
+      "XYXAvoidSanity.permMaskNat_neg",
+      "XYXAvoidSanity.canon4Val_pos",
+      "XYXAvoidSanity.canon4Val_neg",
+      "XYXAvoidSanity.canon4_pos",
+      "XYXAvoidSanity.canon4_neg",
+      "XYXAvoidSanity.allClasses4_pos",
+      "XYXAvoidSanity.allClasses4_neg",
+      "XYXAvoidSanity.nonemptyClasses4_pos",
+      "XYXAvoidSanity.nonemptyClasses4_neg",
+      "XYXAvoidSanity.S1_mask_pos",
+      "XYXAvoidSanity.S1_mask_neg",
+      "XYXAvoidSanity.G2_mask_pos",
+      "XYXAvoidSanity.G2_mask_neg",
+      "XYXAvoidSanity.G3_mask_pos",
+      "XYXAvoidSanity.G3_mask_neg",
+      "XYXAvoidSanity.G4_mask_pos",
+      "XYXAvoidSanity.G4_mask_neg",
+      "XYXAvoidSanity.G5_mask_pos",
+      "XYXAvoidSanity.G5_mask_neg",
+      "XYXAvoidSanity.G6_mask_pos",
+      "XYXAvoidSanity.G6_mask_neg",
+      "XYXAvoidSanity.S10_mask_pos",
+      "XYXAvoidSanity.S10_mask_neg",
+      "XYXAvoidSanity.M1_mask_pos",
+      "XYXAvoidSanity.M1_mask_neg",
+      "XYXAvoidSanity.M2_mask_pos",
+      "XYXAvoidSanity.M2_mask_neg",
+      "XYXAvoidSanity.M3_mask_pos",
+      "XYXAvoidSanity.M3_mask_neg",
+      "XYXAvoidSanity.M4_mask_pos",
+      "XYXAvoidSanity.M4_mask_neg",
+      "XYXAvoidSanity.M5_mask_pos",
+      "XYXAvoidSanity.M5_mask_neg",
+      "XYXAvoidSanity.min7Masks_pos",
+      "XYXAvoidSanity.min7Masks_neg",
+      "XYXAvoidSanity.max5Masks_pos",
+      "XYXAvoidSanity.max5Masks_neg",
+      "XYXAvoidSanity.S1_graph_pos",
+      "XYXAvoidSanity.S1_graph_neg",
+      "XYXAvoidSanity.min7Graph_pos",
+      "XYXAvoidSanity.min7Graph_neg",
+      "XYXAvoidSanity.max5Graph_pos",
+      "XYXAvoidSanity.max5Graph_neg",
+      "XYXAvoidSanity.isAboveMin7_pos",
+      "XYXAvoidSanity.isAboveMin7_neg",
+      "XYXAvoidSanity.isBelowMax5_pos",
+      "XYXAvoidSanity.isBelowMax5_neg",
+      "XYXAvoidSanity.unavoidableClasses4_pos",
+      "XYXAvoidSanity.unavoidableClasses4_neg",
+      "XYXAvoidSanity.applyMorph_pos",
+      "XYXAvoidSanity.applyMorph_neg",
+      "XYXAvoidSanity.iterMorph_pos",
+      "XYXAvoidSanity.iterMorph_neg",
+      "XYXAvoidSanity.fSigma_pos",
+      "XYXAvoidSanity.fSigma_neg",
+      "XYXAvoidSanity.W_sigma_pos",
+      "XYXAvoidSanity.W_sigma_neg",
+      "XYXAvoidSanity.four_var_le8_unavoidable_uncond_nonvacuous",
+      "XYXAvoidSanity.lem_mask_dichotomy_complete_nonvacuous",
+      "XYXAvoidSanity.lem_le8_unavoidable_complete_nonvacuous",
+      "XYXAvoidSanity.freeze_or_desub_soundness_nonvacuous",
+      "XYXAvoidSanity.five_maximal_unavoidable_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 52,
+    "negative_tests": 48,
+    "errors": []
+  },
+  "declarations_verified": 362,
+  "axioms_stdout_sha256": "9c94505c3ac6ff6dbf4881682d846dc904c335da9fd50a6c641cab2ac9a54f19",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2439,2430 +4865,5 @@
         "statement": "XYXAvoid.Challenge.fSigma true = [false, false, true, true, false, false, true]"
       }
     ]
-  },
-  "target": "XYXAvoid",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "XYXAvoid/Sanity.lean",
-  "source_files": 59,
-  "sources_sha256": "8d01d78a6ad93078074a2625e2e08c5b5fab1f424f50d2f4b4f11c89aa9642f8",
-  "per_file_sha256": {
-    "XYXAvoid.lean": "a9a825ad779358d5ee93ff9498706b25071ce773299ade661df384657eda4efb",
-    "XYXAvoid/Basic.lean": "41109cedd6178958253cc0536abbf9a23234ee28f64e9f7cd19ba85dab45dad1",
-    "XYXAvoid/Census.lean": "054de750697501764697c5a1fae130b4e88d9b3eab4ecfb6f9c807ece6983001",
-    "XYXAvoid/Descent.lean": "ca607b6dca0b8bb7f3df31c5957a28f52de48c7d0f2fadb305a6d59d30b52c1d",
-    "XYXAvoid/FewestFragments.lean": "c1ff8ad43bf816f31691200e0317357d63abbc079de545439878268252ef13ca",
-    "XYXAvoid/MaxLeanM1.lean": "e00aecbe2128c23595fde09918ea92eceb1b042b903ba951616811d7f4844dc6",
-    "XYXAvoid/MaxLeanM2.lean": "c864ca8e20404b6290136eeddad3d62481e96943bade55c28ef06565c87abba6",
-    "XYXAvoid/MaxLeanM3.lean": "2e344049068152952fb1d60b5669072dc914e1f2fedda067e7707b47b0d35adc",
-    "XYXAvoid/MaxLeanM4.lean": "f2a3e984cdf96995272fc2e47b37b25e2976db7291fa55f7384de37413ec2f58",
-    "XYXAvoid/MaxLeanM5.lean": "521f4b3fc09976f8e100bb89287131c3a33bbfcf5e655228bcc12704c6cd12ee",
-    "XYXAvoid/MaxLeanSigmaBase.lean": "52c54813599be813204337e49ca27a299ed902e48cdfb46fbdb6bf881e43ab33",
-    "XYXAvoid/MaxLeanSigmaHelpers.lean": "c0b4ecb9146d46c2e07b181a12f4caebf963c854293c51d4d0aa592218c84885",
-    "XYXAvoid/MaxLeanSigmaS1.lean": "00eeafa9d863a0030f30991d75a9ef63d8bc407857c8c9c44a4876597dceff24",
-    "XYXAvoid/MaxLeanSigmaS1P0.lean": "61da9a13376ce12e93fe184513c422e20328667d2d077d3278c1855aa442f534",
-    "XYXAvoid/MaxLeanSigmaS1P1.lean": "7b2ec95fb000bef0d1b91ad3714ce8693bbd9b5bbec8072757537eab6aa68d3a",
-    "XYXAvoid/MaxLeanSigmaS1P10.lean": "e0fba1c94ae443fba6c2a08f7cd2ea87926dbfb61a4dcef9e281d8b9c2b92be5",
-    "XYXAvoid/MaxLeanSigmaS1P11.lean": "5adc2e1ce8782ad753e60dc8d720d96b29dfb62f92cf2f3c08bd95811b7fa44d",
-    "XYXAvoid/MaxLeanSigmaS1P12.lean": "1840483784f0ee87f1dd1c4bc1b4f247de4050c1923ad496bc59809046ba5ca8",
-    "XYXAvoid/MaxLeanSigmaS1P13.lean": "66b1086b97a16e99ac5bf728bbd591b264609acededce8c397e2f8d2074e8baa",
-    "XYXAvoid/MaxLeanSigmaS1P14.lean": "5e2852ca7147d2e7385fe28cec8c575a6bd2306e0ef28b2e0f9dab0f57cd5dd9",
-    "XYXAvoid/MaxLeanSigmaS1P15.lean": "aa710321fe7ad5fe5cffb164409f52751bb4dfb82fe4635a36da043e618ad81e",
-    "XYXAvoid/MaxLeanSigmaS1P16.lean": "274fc40d05cd7c6802824b03d776ebd12c9cde06af483531bddb8a3e49631c6e",
-    "XYXAvoid/MaxLeanSigmaS1P17.lean": "4d3e310bde93059fbe8721c4f579ca68c812b1ec65841832875bd1f8c38ad78c",
-    "XYXAvoid/MaxLeanSigmaS1P18.lean": "b1bfcbbcc8a181a9f33a9be2e0a060134cbfe9a1a8c401b2c1e5c3f8d2a7ba6b",
-    "XYXAvoid/MaxLeanSigmaS1P19.lean": "8fccdfa5454d63a2a70ae77a25276a6822c9104c23e1195b87788bc632e2c7ed",
-    "XYXAvoid/MaxLeanSigmaS1P2.lean": "71ee41ece4395b0344277423f7320859e5abead3ba719d2bf38952040454fbd0",
-    "XYXAvoid/MaxLeanSigmaS1P20.lean": "9c48118c7ee8a05fae1e87437597bdff868dd9dbc9a1d11a9c8249bcd09e5eda",
-    "XYXAvoid/MaxLeanSigmaS1P21.lean": "1de71f1dbb3fb4031f56f2c079084b783b6030d417efa2eaa7c85e4c554e2d38",
-    "XYXAvoid/MaxLeanSigmaS1P22.lean": "fea8d931518957bbbafb73d443e215890d263acdcf897e2bf3476fb87bd513c8",
-    "XYXAvoid/MaxLeanSigmaS1P23.lean": "bfc2e7e5d15dac4b1f0af9643cf78a109712becb264d0fd533662898968409e6",
-    "XYXAvoid/MaxLeanSigmaS1P24.lean": "5b49dbc1c9e8808111cdc83ca67d3a4213c725206de7975732ea2d8baa42b516",
-    "XYXAvoid/MaxLeanSigmaS1P25.lean": "9f2164088388975b5614ae8c5bf517f9fb3e86e2c3704f32bd54a69b015c9067",
-    "XYXAvoid/MaxLeanSigmaS1P26.lean": "286977ae98cd50355bfecfd4a4aef1086890b7c10da756374b67363a30f5d2d8",
-    "XYXAvoid/MaxLeanSigmaS1P27.lean": "28e3c102a167849130543341fae56911e540e4c88c66f40ec31db84c77f53856",
-    "XYXAvoid/MaxLeanSigmaS1P28.lean": "138437a0eba991fb8e72c8c27b2f3178a28f2eeb55d44ec32a88aadb2ffd5c91",
-    "XYXAvoid/MaxLeanSigmaS1P29.lean": "960cbea8784f772085dd4ab431a7c29c80a74c0050993deb332180040b0241cf",
-    "XYXAvoid/MaxLeanSigmaS1P3.lean": "435c92c3c0e40b1685c36ab6a93f18a65edcca97aefa540b83f9fd0e905cfdf3",
-    "XYXAvoid/MaxLeanSigmaS1P30.lean": "d2afc6faebb9dc6f02fa9ff378fada8200f07f99b7898d098f566b5b19b3f9c7",
-    "XYXAvoid/MaxLeanSigmaS1P31.lean": "bda1c31598200b8e24929d7993305c1a89cf2b21b3039e41b19a84f0372d29bf",
-    "XYXAvoid/MaxLeanSigmaS1P32.lean": "e85377bc4d9607d8e7baf72f72697b25deb02062ad9af5b98ef046c3dea25590",
-    "XYXAvoid/MaxLeanSigmaS1P33.lean": "3722bc9a804c6cdf8939345bffb7a554d4221d219055273c9e6b22bbb1be0549",
-    "XYXAvoid/MaxLeanSigmaS1P34.lean": "3f11f5765e7bf67bc32d7487bfb54d0ba37281a03bb1452ada51edbb912d3494",
-    "XYXAvoid/MaxLeanSigmaS1P35.lean": "a5712a8aa6cd68453ed4dec44e012e751bbbbc92e26353da7892944084d4b893",
-    "XYXAvoid/MaxLeanSigmaS1P36.lean": "99bd4d9416548a13337d7902daea07d5544c8212d548a22ceb913b88516a3084",
-    "XYXAvoid/MaxLeanSigmaS1P37.lean": "9cf824111a620414bb2c5a0ef8a4388ad48157ef516a04fb00c77fba051f00c4",
-    "XYXAvoid/MaxLeanSigmaS1P38.lean": "7ea20138c690f93ff94c18a0c864b332b7b1eefca072a166b69ee22457f363d9",
-    "XYXAvoid/MaxLeanSigmaS1P4.lean": "50c96bb9036a056daa276754401863636569ffe0395235ed6fc7ba7a708fa160",
-    "XYXAvoid/MaxLeanSigmaS1P5.lean": "b69875cbbd81d48bc741a7cd1b0dbfe7c7bbfc7f5ed7de6c3e443cfb7f2b2985",
-    "XYXAvoid/MaxLeanSigmaS1P5A.lean": "767c7bd7aaabc9870aa77ce4e58efa5fee1ecacd701c5934927a3d1295cc0e15",
-    "XYXAvoid/MaxLeanSigmaS1P6.lean": "3b27edec636f7fb4d96653a08a4d6801b5e8a5472544236fc72a7cfc1be0c32c",
-    "XYXAvoid/MaxLeanSigmaS1P7.lean": "5a343c76cb1befc2f23228cfa47da896fe2699e18ce3da35a4dc949d7246b41d",
-    "XYXAvoid/MaxLeanSigmaS1P8.lean": "32867d9e2a8752f26fdcddd8b3fe5e79341fa857108952c71ef6a7a7279364a9",
-    "XYXAvoid/MaxLeanSigmaS1P9.lean": "97abddaec80c95946a8152a2024144ea8ac31b68a302bddf93cbe09f1d013613",
-    "XYXAvoid/MaxLeanSigmaS1Tbl.lean": "fe961e893b1bf534e37a9a50a87c8fd1d3f055235e2f861a41cb77993064d66b",
-    "XYXAvoid/MaxLeanUnavoidBase.lean": "73c8e9a6cd58d1420b5514cc36bf6716b87c801fde24765b2f619e6dc36aa2bb",
-    "XYXAvoid/Morphisms.lean": "0a812117b445b943cca01f7b8f5afddfe5ca80e37e25348c4f2c0b7c6ea48271",
-    "XYXAvoid/Sanity.lean": "9ff83b7aaba9add71b308c4b1f1d5c8e1e513f1930b26e4bfcf0f5ad0431e0ea",
-    "XYXAvoid/Tournaments.lean": "48591a9f4aeff1c0f605f44c37d5838b71136f07d502743a8dc39a7451e25cf4",
-    "XYXAvoid/Verify.lean": "a3705e2dd23712a38d7770a8d75aa0bc994d35f067d0aca6ddc87c7a042484b1"
-  },
-  "inputs_sha256": {
-    "XYXAvoid/Verify.lean": "a3705e2dd23712a38d7770a8d75aa0bc994d35f067d0aca6ddc87c7a042484b1",
-    "XYXAvoid.lean": "a9a825ad779358d5ee93ff9498706b25071ce773299ade661df384657eda4efb",
-    "XYXAvoid/Basic.lean": "41109cedd6178958253cc0536abbf9a23234ee28f64e9f7cd19ba85dab45dad1",
-    "XYXAvoid/Census.lean": "054de750697501764697c5a1fae130b4e88d9b3eab4ecfb6f9c807ece6983001",
-    "XYXAvoid/Descent.lean": "ca607b6dca0b8bb7f3df31c5957a28f52de48c7d0f2fadb305a6d59d30b52c1d",
-    "XYXAvoid/FewestFragments.lean": "c1ff8ad43bf816f31691200e0317357d63abbc079de545439878268252ef13ca",
-    "XYXAvoid/MaxLeanM1.lean": "e00aecbe2128c23595fde09918ea92eceb1b042b903ba951616811d7f4844dc6",
-    "XYXAvoid/MaxLeanM2.lean": "c864ca8e20404b6290136eeddad3d62481e96943bade55c28ef06565c87abba6",
-    "XYXAvoid/MaxLeanM3.lean": "2e344049068152952fb1d60b5669072dc914e1f2fedda067e7707b47b0d35adc",
-    "XYXAvoid/MaxLeanM4.lean": "f2a3e984cdf96995272fc2e47b37b25e2976db7291fa55f7384de37413ec2f58",
-    "XYXAvoid/MaxLeanM5.lean": "521f4b3fc09976f8e100bb89287131c3a33bbfcf5e655228bcc12704c6cd12ee",
-    "XYXAvoid/MaxLeanSigmaBase.lean": "52c54813599be813204337e49ca27a299ed902e48cdfb46fbdb6bf881e43ab33",
-    "XYXAvoid/MaxLeanSigmaHelpers.lean": "c0b4ecb9146d46c2e07b181a12f4caebf963c854293c51d4d0aa592218c84885",
-    "XYXAvoid/MaxLeanSigmaS1.lean": "00eeafa9d863a0030f30991d75a9ef63d8bc407857c8c9c44a4876597dceff24",
-    "XYXAvoid/MaxLeanSigmaS1P0.lean": "61da9a13376ce12e93fe184513c422e20328667d2d077d3278c1855aa442f534",
-    "XYXAvoid/MaxLeanSigmaS1P1.lean": "7b2ec95fb000bef0d1b91ad3714ce8693bbd9b5bbec8072757537eab6aa68d3a",
-    "XYXAvoid/MaxLeanSigmaS1P10.lean": "e0fba1c94ae443fba6c2a08f7cd2ea87926dbfb61a4dcef9e281d8b9c2b92be5",
-    "XYXAvoid/MaxLeanSigmaS1P11.lean": "5adc2e1ce8782ad753e60dc8d720d96b29dfb62f92cf2f3c08bd95811b7fa44d",
-    "XYXAvoid/MaxLeanSigmaS1P12.lean": "1840483784f0ee87f1dd1c4bc1b4f247de4050c1923ad496bc59809046ba5ca8",
-    "XYXAvoid/MaxLeanSigmaS1P13.lean": "66b1086b97a16e99ac5bf728bbd591b264609acededce8c397e2f8d2074e8baa",
-    "XYXAvoid/MaxLeanSigmaS1P14.lean": "5e2852ca7147d2e7385fe28cec8c575a6bd2306e0ef28b2e0f9dab0f57cd5dd9",
-    "XYXAvoid/MaxLeanSigmaS1P15.lean": "aa710321fe7ad5fe5cffb164409f52751bb4dfb82fe4635a36da043e618ad81e",
-    "XYXAvoid/MaxLeanSigmaS1P16.lean": "274fc40d05cd7c6802824b03d776ebd12c9cde06af483531bddb8a3e49631c6e",
-    "XYXAvoid/MaxLeanSigmaS1P17.lean": "4d3e310bde93059fbe8721c4f579ca68c812b1ec65841832875bd1f8c38ad78c",
-    "XYXAvoid/MaxLeanSigmaS1P18.lean": "b1bfcbbcc8a181a9f33a9be2e0a060134cbfe9a1a8c401b2c1e5c3f8d2a7ba6b",
-    "XYXAvoid/MaxLeanSigmaS1P19.lean": "8fccdfa5454d63a2a70ae77a25276a6822c9104c23e1195b87788bc632e2c7ed",
-    "XYXAvoid/MaxLeanSigmaS1P2.lean": "71ee41ece4395b0344277423f7320859e5abead3ba719d2bf38952040454fbd0",
-    "XYXAvoid/MaxLeanSigmaS1P20.lean": "9c48118c7ee8a05fae1e87437597bdff868dd9dbc9a1d11a9c8249bcd09e5eda",
-    "XYXAvoid/MaxLeanSigmaS1P21.lean": "1de71f1dbb3fb4031f56f2c079084b783b6030d417efa2eaa7c85e4c554e2d38",
-    "XYXAvoid/MaxLeanSigmaS1P22.lean": "fea8d931518957bbbafb73d443e215890d263acdcf897e2bf3476fb87bd513c8",
-    "XYXAvoid/MaxLeanSigmaS1P23.lean": "bfc2e7e5d15dac4b1f0af9643cf78a109712becb264d0fd533662898968409e6",
-    "XYXAvoid/MaxLeanSigmaS1P24.lean": "5b49dbc1c9e8808111cdc83ca67d3a4213c725206de7975732ea2d8baa42b516",
-    "XYXAvoid/MaxLeanSigmaS1P25.lean": "9f2164088388975b5614ae8c5bf517f9fb3e86e2c3704f32bd54a69b015c9067",
-    "XYXAvoid/MaxLeanSigmaS1P26.lean": "286977ae98cd50355bfecfd4a4aef1086890b7c10da756374b67363a30f5d2d8",
-    "XYXAvoid/MaxLeanSigmaS1P27.lean": "28e3c102a167849130543341fae56911e540e4c88c66f40ec31db84c77f53856",
-    "XYXAvoid/MaxLeanSigmaS1P28.lean": "138437a0eba991fb8e72c8c27b2f3178a28f2eeb55d44ec32a88aadb2ffd5c91",
-    "XYXAvoid/MaxLeanSigmaS1P29.lean": "960cbea8784f772085dd4ab431a7c29c80a74c0050993deb332180040b0241cf",
-    "XYXAvoid/MaxLeanSigmaS1P3.lean": "435c92c3c0e40b1685c36ab6a93f18a65edcca97aefa540b83f9fd0e905cfdf3",
-    "XYXAvoid/MaxLeanSigmaS1P30.lean": "d2afc6faebb9dc6f02fa9ff378fada8200f07f99b7898d098f566b5b19b3f9c7",
-    "XYXAvoid/MaxLeanSigmaS1P31.lean": "bda1c31598200b8e24929d7993305c1a89cf2b21b3039e41b19a84f0372d29bf",
-    "XYXAvoid/MaxLeanSigmaS1P32.lean": "e85377bc4d9607d8e7baf72f72697b25deb02062ad9af5b98ef046c3dea25590",
-    "XYXAvoid/MaxLeanSigmaS1P33.lean": "3722bc9a804c6cdf8939345bffb7a554d4221d219055273c9e6b22bbb1be0549",
-    "XYXAvoid/MaxLeanSigmaS1P34.lean": "3f11f5765e7bf67bc32d7487bfb54d0ba37281a03bb1452ada51edbb912d3494",
-    "XYXAvoid/MaxLeanSigmaS1P35.lean": "a5712a8aa6cd68453ed4dec44e012e751bbbbc92e26353da7892944084d4b893",
-    "XYXAvoid/MaxLeanSigmaS1P36.lean": "99bd4d9416548a13337d7902daea07d5544c8212d548a22ceb913b88516a3084",
-    "XYXAvoid/MaxLeanSigmaS1P37.lean": "9cf824111a620414bb2c5a0ef8a4388ad48157ef516a04fb00c77fba051f00c4",
-    "XYXAvoid/MaxLeanSigmaS1P38.lean": "7ea20138c690f93ff94c18a0c864b332b7b1eefca072a166b69ee22457f363d9",
-    "XYXAvoid/MaxLeanSigmaS1P4.lean": "50c96bb9036a056daa276754401863636569ffe0395235ed6fc7ba7a708fa160",
-    "XYXAvoid/MaxLeanSigmaS1P5.lean": "b69875cbbd81d48bc741a7cd1b0dbfe7c7bbfc7f5ed7de6c3e443cfb7f2b2985",
-    "XYXAvoid/MaxLeanSigmaS1P5A.lean": "767c7bd7aaabc9870aa77ce4e58efa5fee1ecacd701c5934927a3d1295cc0e15",
-    "XYXAvoid/MaxLeanSigmaS1P6.lean": "3b27edec636f7fb4d96653a08a4d6801b5e8a5472544236fc72a7cfc1be0c32c",
-    "XYXAvoid/MaxLeanSigmaS1P7.lean": "5a343c76cb1befc2f23228cfa47da896fe2699e18ce3da35a4dc949d7246b41d",
-    "XYXAvoid/MaxLeanSigmaS1P8.lean": "32867d9e2a8752f26fdcddd8b3fe5e79341fa857108952c71ef6a7a7279364a9",
-    "XYXAvoid/MaxLeanSigmaS1P9.lean": "97abddaec80c95946a8152a2024144ea8ac31b68a302bddf93cbe09f1d013613",
-    "XYXAvoid/MaxLeanSigmaS1Tbl.lean": "fe961e893b1bf534e37a9a50a87c8fd1d3f055235e2f861a41cb77993064d66b",
-    "XYXAvoid/MaxLeanUnavoidBase.lean": "73c8e9a6cd58d1420b5514cc36bf6716b87c801fde24765b2f619e6dc36aa2bb",
-    "XYXAvoid/Morphisms.lean": "0a812117b445b943cca01f7b8f5afddfe5ca80e37e25348c4f2c0b7c6ea48271",
-    "XYXAvoid/Tournaments.lean": "48591a9f4aeff1c0f605f44c37d5838b71136f07d502743a8dc39a7451e25cf4",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "7046db8a5c00d2b91866889e06954f53350fd9262ea82779673b82695a35c424"
-  },
-  "per_file_code_signatures": {
-    "XYXAvoid.lean": {
-      "code_sha256": "2b5aa9e299607c31443b58258c07fc48a83dba782de9fd6e4a52cb67773d3a5c",
-      "code_lines": 2,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/Basic.lean": {
-      "code_sha256": "b1293ca34c817288e4bd4d7441ac818584d9bb80b4a90d87edd088a5f5f8ff11",
-      "code_lines": 276,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          112,
-          false,
-          "decl_doc"
-        ],
-        [
-          143,
-          false,
-          "decl_doc"
-        ],
-        [
-          146,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          152,
-          false,
-          "decl_doc"
-        ],
-        [
-          174,
-          false,
-          "decl_doc"
-        ],
-        [
-          176,
-          false,
-          "decl_doc"
-        ],
-        [
-          178,
-          false,
-          "decl_doc"
-        ],
-        [
-          180,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ],
-        [
-          184,
-          false,
-          "mod_doc"
-        ],
-        [
-          199,
-          false,
-          "decl_doc"
-        ],
-        [
-          217,
-          false,
-          "decl_doc"
-        ],
-        [
-          226,
-          false,
-          "decl_doc"
-        ],
-        [
-          232,
-          false,
-          "mod_doc"
-        ],
-        [
-          232,
-          false,
-          "decl_doc"
-        ],
-        [
-          237,
-          false,
-          "decl_doc"
-        ],
-        [
-          242,
-          false,
-          "decl_doc"
-        ],
-        [
-          245,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ],
-        [
-          252,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ],
-        [
-          258,
-          false,
-          "mod_doc"
-        ],
-        [
-          258,
-          false,
-          "decl_doc"
-        ],
-        [
-          261,
-          false,
-          "decl_doc"
-        ],
-        [
-          265,
-          false,
-          "decl_doc"
-        ],
-        [
-          268,
-          false,
-          "decl_doc"
-        ],
-        [
-          271,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/Census.lean": {
-      "code_sha256": "2cd82f5f40c2cb9baa79c511d6e0d197bd9164df82165b7891be2106b616c442",
-      "code_lines": 1337,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          118,
-          false,
-          "decl_doc"
-        ],
-        [
-          119,
-          false,
-          "decl_doc"
-        ],
-        [
-          135,
-          false,
-          "decl_doc"
-        ],
-        [
-          137,
-          false,
-          "decl_doc"
-        ],
-        [
-          265,
-          false,
-          "decl_doc"
-        ],
-        [
-          279,
-          false,
-          "decl_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ],
-        [
-          305,
-          false,
-          "decl_doc"
-        ],
-        [
-          319,
-          false,
-          "decl_doc"
-        ],
-        [
-          325,
-          false,
-          "decl_doc"
-        ],
-        [
-          329,
-          false,
-          "decl_doc"
-        ],
-        [
-          335,
-          false,
-          "decl_doc"
-        ],
-        [
-          361,
-          false,
-          "decl_doc"
-        ],
-        [
-          393,
-          false,
-          "decl_doc"
-        ],
-        [
-          404,
-          false,
-          "decl_doc"
-        ],
-        [
-          414,
-          false,
-          "decl_doc"
-        ],
-        [
-          417,
-          false,
-          "decl_doc"
-        ],
-        [
-          423,
-          false,
-          "decl_doc"
-        ],
-        [
-          425,
-          false,
-          "decl_doc"
-        ],
-        [
-          436,
-          false,
-          "decl_doc"
-        ],
-        [
-          496,
-          false,
-          "decl_doc"
-        ],
-        [
-          529,
-          false,
-          "decl_doc"
-        ],
-        [
-          549,
-          false,
-          "decl_doc"
-        ],
-        [
-          562,
-          false,
-          "decl_doc"
-        ],
-        [
-          579,
-          false,
-          "decl_doc"
-        ],
-        [
-          612,
-          false,
-          "decl_doc"
-        ],
-        [
-          721,
-          false,
-          "decl_doc"
-        ],
-        [
-          723,
-          false,
-          "decl_doc"
-        ],
-        [
-          733,
-          false,
-          "decl_doc"
-        ],
-        [
-          736,
-          false,
-          "decl_doc"
-        ],
-        [
-          738,
-          false,
-          "decl_doc"
-        ],
-        [
-          746,
-          false,
-          "decl_doc"
-        ],
-        [
-          793,
-          false,
-          "decl_doc"
-        ],
-        [
-          808,
-          false,
-          "decl_doc"
-        ],
-        [
-          816,
-          false,
-          "decl_doc"
-        ],
-        [
-          825,
-          false,
-          "decl_doc"
-        ],
-        [
-          827,
-          false,
-          "decl_doc"
-        ],
-        [
-          847,
-          false,
-          "decl_doc"
-        ],
-        [
-          849,
-          false,
-          "decl_doc"
-        ],
-        [
-          896,
-          false,
-          "decl_doc"
-        ],
-        [
-          898,
-          false,
-          "decl_doc"
-        ],
-        [
-          968,
-          false,
-          "decl_doc"
-        ],
-        [
-          996,
-          false,
-          "mod_doc"
-        ],
-        [
-          1010,
-          false,
-          "decl_doc"
-        ],
-        [
-          1019,
-          false,
-          "decl_doc"
-        ],
-        [
-          1041,
-          false,
-          "decl_doc"
-        ],
-        [
-          1043,
-          false,
-          "decl_doc"
-        ],
-        [
-          1045,
-          false,
-          "decl_doc"
-        ],
-        [
-          1047,
-          false,
-          "decl_doc"
-        ],
-        [
-          1051,
-          false,
-          "decl_doc"
-        ],
-        [
-          1094,
-          false,
-          "decl_doc"
-        ],
-        [
-          1101,
-          false,
-          "decl_doc"
-        ],
-        [
-          1103,
-          false,
-          "decl_doc"
-        ],
-        [
-          1144,
-          false,
-          "decl_doc"
-        ],
-        [
-          1171,
-          false,
-          "decl_doc"
-        ],
-        [
-          1173,
-          false,
-          "decl_doc"
-        ],
-        [
-          1202,
-          false,
-          "decl_doc"
-        ],
-        [
-          1206,
-          false,
-          "decl_doc"
-        ],
-        [
-          1225,
-          false,
-          "decl_doc"
-        ],
-        [
-          1232,
-          false,
-          "decl_doc"
-        ],
-        [
-          1238,
-          false,
-          "decl_doc"
-        ],
-        [
-          1262,
-          false,
-          "mod_doc"
-        ],
-        [
-          1262,
-          false,
-          "decl_doc"
-        ],
-        [
-          1292,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/Descent.lean": {
-      "code_sha256": "1dd84c6f35176781a57b3a580b10fa9d7e232573cd6c2729116cfbc23e22685c",
-      "code_lines": 367,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          109,
-          false,
-          "decl_doc"
-        ],
-        [
-          119,
-          false,
-          "decl_doc"
-        ],
-        [
-          131,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          187,
-          false,
-          "decl_doc"
-        ],
-        [
-          204,
-          false,
-          "decl_doc"
-        ],
-        [
-          217,
-          false,
-          "decl_doc"
-        ],
-        [
-          228,
-          false,
-          "mod_doc"
-        ],
-        [
-          228,
-          false,
-          "decl_doc"
-        ],
-        [
-          286,
-          false,
-          "decl_doc"
-        ],
-        [
-          306,
-          false,
-          "decl_doc"
-        ],
-        [
-          313,
-          false,
-          "decl_doc"
-        ],
-        [
-          315,
-          false,
-          "decl_doc"
-        ],
-        [
-          325,
-          false,
-          "decl_doc"
-        ],
-        [
-          336,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/FewestFragments.lean": {
-      "code_sha256": "42185d996a862fcf093d3b015c6bb396542e0f0fa7f60ac9700be09f04e10b87",
-      "code_lines": 55,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanM1.lean": {
-      "code_sha256": "0b3cdb9df63ff3877b3b4eb96397319785f413663e872d88390556025ddd8b1c",
-      "code_lines": 211,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanM2.lean": {
-      "code_sha256": "82f1bcd1dbbbb2a8143868c36ff82cf32cff54aa1a9be670e50eaed250652fac",
-      "code_lines": 296,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanM3.lean": {
-      "code_sha256": "60cbdf289809339f590d557d39415ad5bc898ae0db5d021af36930fc77370640",
-      "code_lines": 1074,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanM4.lean": {
-      "code_sha256": "1e4f59fdc87a5c39d4ac5af4347724bd60dc4262b8f6a310a8f15f5258268954",
-      "code_lines": 793,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanM5.lean": {
-      "code_sha256": "557873d254533f738701f3528bf56ad070118ff07bfe6a0220b0a9c16fe10b65",
-      "code_lines": 833,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaBase.lean": {
-      "code_sha256": "ddf4c39eaa2d227cf4926a226eb01a94f6d70db88a35c08f86de76cf79428371",
-      "code_lines": 3119,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          150,
-          false,
-          "decl_doc"
-        ],
-        [
-          183,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ],
-        [
-          253,
-          false,
-          "mod_doc"
-        ],
-        [
-          253,
-          false,
-          "decl_doc"
-        ],
-        [
-          329,
-          false,
-          "decl_doc"
-        ],
-        [
-          350,
-          false,
-          "decl_doc"
-        ],
-        [
-          362,
-          false,
-          "decl_doc"
-        ],
-        [
-          423,
-          false,
-          "decl_doc"
-        ],
-        [
-          504,
-          false,
-          "decl_doc"
-        ],
-        [
-          560,
-          false,
-          "decl_doc"
-        ],
-        [
-          742,
-          false,
-          "decl_doc"
-        ],
-        [
-          747,
-          false,
-          "decl_doc"
-        ],
-        [
-          834,
-          false,
-          "decl_doc"
-        ],
-        [
-          846,
-          false,
-          "decl_doc"
-        ],
-        [
-          858,
-          false,
-          "decl_doc"
-        ],
-        [
-          889,
-          false,
-          "decl_doc"
-        ],
-        [
-          1073,
-          false,
-          "decl_doc"
-        ],
-        [
-          1090,
-          false,
-          "decl_doc"
-        ],
-        [
-          1109,
-          false,
-          "decl_doc"
-        ],
-        [
-          1139,
-          false,
-          "decl_doc"
-        ],
-        [
-          1145,
-          false,
-          "decl_doc"
-        ],
-        [
-          1149,
-          false,
-          "decl_doc"
-        ],
-        [
-          1184,
-          false,
-          "decl_doc"
-        ],
-        [
-          1186,
-          false,
-          "decl_doc"
-        ],
-        [
-          1188,
-          false,
-          "decl_doc"
-        ],
-        [
-          1195,
-          false,
-          "decl_doc"
-        ],
-        [
-          1376,
-          false,
-          "decl_doc"
-        ],
-        [
-          1398,
-          false,
-          "decl_doc"
-        ],
-        [
-          1409,
-          false,
-          "decl_doc"
-        ],
-        [
-          1591,
-          false,
-          "mod_doc"
-        ],
-        [
-          1591,
-          false,
-          "decl_doc"
-        ],
-        [
-          1639,
-          false,
-          "decl_doc"
-        ],
-        [
-          1673,
-          false,
-          "decl_doc"
-        ],
-        [
-          1743,
-          false,
-          "decl_doc"
-        ],
-        [
-          1802,
-          false,
-          "decl_doc"
-        ],
-        [
-          2399,
-          false,
-          "decl_doc"
-        ],
-        [
-          2463,
-          false,
-          "mod_doc"
-        ],
-        [
-          2463,
-          false,
-          "decl_doc"
-        ],
-        [
-          2467,
-          false,
-          "decl_doc"
-        ],
-        [
-          2486,
-          false,
-          "decl_doc"
-        ],
-        [
-          2498,
-          false,
-          "decl_doc"
-        ],
-        [
-          2863,
-          false,
-          "decl_doc"
-        ],
-        [
-          2866,
-          false,
-          "decl_doc"
-        ],
-        [
-          2930,
-          false,
-          "decl_doc"
-        ],
-        [
-          3009,
-          false,
-          "decl_doc"
-        ],
-        [
-          3031,
-          false,
-          "decl_doc"
-        ],
-        [
-          3061,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaHelpers.lean": {
-      "code_sha256": "5364913d0d19683098eb601c22198af1f42c31721cd110c04a88b0e74b29681b",
-      "code_lines": 94,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1.lean": {
-      "code_sha256": "ac05418ca87198757f56b49654613ae6d65ee329642d232d992fd9e1d53222e8",
-      "code_lines": 176,
-      "doc_slots": [
-        [
-          41,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P0.lean": {
-      "code_sha256": "6c0e0321f0c6e7f7795a502ce9b51fbb39482cc902f4fbc47343113537b1fbfc",
-      "code_lines": 3011,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P1.lean": {
-      "code_sha256": "8fc30d5f688ad9666469903bfd1e283e1d9b902377561c7d7cdec7cd7ed3c3f8",
-      "code_lines": 3008,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P10.lean": {
-      "code_sha256": "9fbbed633badc9ad6411eea1f8f06db7af8424480b15f16b4dd65604ea9290d4",
-      "code_lines": 2747,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P11.lean": {
-      "code_sha256": "4561f0cff01ad9fd9b392f8b817624b4feee92da6a05fa0f5fdc770d8a01c71e",
-      "code_lines": 2528,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P12.lean": {
-      "code_sha256": "12abe9067e6cd4e6ca463ba765ddb60d4135666993e80f79f5350eb0ff8ef372",
-      "code_lines": 2454,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P13.lean": {
-      "code_sha256": "dfcce084090400d4d8db7083c12063541ebb129d9004e37c800228be3f927d4e",
-      "code_lines": 2614,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P14.lean": {
-      "code_sha256": "ccd897bb918d92608354fe3d5f824205f32322b965be73b0d994dd26efe4bc28",
-      "code_lines": 2589,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P15.lean": {
-      "code_sha256": "aec1fb5c758f610118e72c570609f1685480d6be4e1e67f96e0be6613668e521",
-      "code_lines": 2554,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P16.lean": {
-      "code_sha256": "9226aa42765524a47a40530460f80b6a0d1b524bca01fef96af8045223929403",
-      "code_lines": 2268,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P17.lean": {
-      "code_sha256": "c3c9073ccaab368f084d1ff89e30a2eb23b98d488f0f7736a15b8699b70f5a1e",
-      "code_lines": 2488,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P18.lean": {
-      "code_sha256": "71cf1a7155bf0453af030a808e8aafabeda48a7c25b6391faafbb9f03fafb284",
-      "code_lines": 1974,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P19.lean": {
-      "code_sha256": "1f3250587203dbe3f4cd587223338f626c58883313b0bfb2fef9e743375b290f",
-      "code_lines": 2854,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P2.lean": {
-      "code_sha256": "0d7993f95d9bf870f22fc4c4ed7a32bfda6454e450329100494c0f6a42f5f2ca",
-      "code_lines": 2615,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P20.lean": {
-      "code_sha256": "0967424ea6e61200ab43ad78e6285646924af23ad4971ab80e6a26e3318037da",
-      "code_lines": 2413,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P21.lean": {
-      "code_sha256": "a821b7596d69eef0236d8f533ba32716dba9abefa6d349fe967731b58b076b69",
-      "code_lines": 2796,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P22.lean": {
-      "code_sha256": "836878e03b622f4f68d656ebfdf7bad30072ef2eb28049955a7e1b02c902814c",
-      "code_lines": 1180,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P23.lean": {
-      "code_sha256": "8b276e881e16cc63cf06cdfc0de460a488ab2fb0503d543f8e2a47fc48b83468",
-      "code_lines": 3222,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P24.lean": {
-      "code_sha256": "e51a46dbb1b4d1283dfa3958f5b464b8df908af9b92ff146db2bc09a75a1f6ab",
-      "code_lines": 2886,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P25.lean": {
-      "code_sha256": "73b73585c0c55ac3c7b4d3c2206a0363074e5b3129665acabdff5e097ff07e41",
-      "code_lines": 4486,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P26.lean": {
-      "code_sha256": "907f8faa334208e8d8337aa5d124e7347491ce24803a01379d7e38a2ec7ed9d8",
-      "code_lines": 710,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P27.lean": {
-      "code_sha256": "7c02ca55db9aba286f87fb707381bd86b1cfa0ad96f5fd346bc822a591d8de83",
-      "code_lines": 4689,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P28.lean": {
-      "code_sha256": "0c5ffeb1e7d583c2ef39cc27f183c6204ea3ff0b53c7cd2539c65583afe96f6a",
-      "code_lines": 2490,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P29.lean": {
-      "code_sha256": "f61016e750562ad0e3727d26ac3648d6572e6845de135b6c1ecf15d481d69c16",
-      "code_lines": 3057,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P3.lean": {
-      "code_sha256": "549a52215c856ae75eec97e56c4d4d9bf49d1be40fb114c7f02f755efce2d196",
-      "code_lines": 2772,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P30.lean": {
-      "code_sha256": "6b07ec1fb047d8cb10f8e9dd90e2484af9a262b7de5781a683298ef6eaa361ae",
-      "code_lines": 2749,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P31.lean": {
-      "code_sha256": "f0d0b689e53ef2decfeae16a4c72f24425d9b735ecf7205297e267b17aad5ea2",
-      "code_lines": 4350,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P32.lean": {
-      "code_sha256": "5a13bd70fd318e525ea92a511715e94abe064fa70317e4ad0ecd9f930a30b4cb",
-      "code_lines": 4484,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P33.lean": {
-      "code_sha256": "05d2fe232c342bed57e9130a3031f30708aed2f1ee7b5b33ddc495111ba01c03",
-      "code_lines": 4492,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P34.lean": {
-      "code_sha256": "43a770a15e1c80417db1f5d2c54214c720772ab65697ca67847cbf2a4f97c579",
-      "code_lines": 4960,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P35.lean": {
-      "code_sha256": "b85db0d0d28190577ab768c2f1e519f2790ee149e3b189d7547d1c10eb7220c4",
-      "code_lines": 4884,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P36.lean": {
-      "code_sha256": "85d91638e7a4e5c935426f488f92ba542d4fd1fbffab8309f82514249914b7b4",
-      "code_lines": 4514,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P37.lean": {
-      "code_sha256": "7187fa0a2bc4f074f03782342d9daff696d1c1160ff860235f233709c34c389e",
-      "code_lines": 4304,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P38.lean": {
-      "code_sha256": "b6e4cad8deef6417ea99b8cf17c2e3a6022c03d974818c5908388aaac968c5fe",
-      "code_lines": 2210,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P4.lean": {
-      "code_sha256": "44c89378211a61afd965a684414b45625d146974e47106200d089c281695151e",
-      "code_lines": 350,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P5.lean": {
-      "code_sha256": "f1d096231380439ec1dbbb1da563131f464011d65017df5031a3663bc7122503",
-      "code_lines": 7570,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P5A.lean": {
-      "code_sha256": "1ce25a37b04e86f97e7cb76466873f3ba4d5cedb2a596c259668f7e2e675c7f5",
-      "code_lines": 9206,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P6.lean": {
-      "code_sha256": "a3cd4f7777d94cfaa804429f4199aa50fe7c4b7b5ec84bab906fa42a62185f9f",
-      "code_lines": 4158,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P7.lean": {
-      "code_sha256": "8db2478db9bfea28a90b902532d27379a171f58fb3c37a39be35f3daff4be1dc",
-      "code_lines": 4742,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P8.lean": {
-      "code_sha256": "c6e5783bff30ddea1e4e60827cd2832a58b5531dd6094a129dec4087e85132bc",
-      "code_lines": 2716,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1P9.lean": {
-      "code_sha256": "39f052b96d69e849fbe10d6f53de80a8d8137d2a214df5d88aad7d6296dc8ac6",
-      "code_lines": 2740,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanSigmaS1Tbl.lean": {
-      "code_sha256": "7196515ae5e6a76249068d2488a770d29229cd7d81782a9ca578b47860bb9bf8",
-      "code_lines": 80,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/MaxLeanUnavoidBase.lean": {
-      "code_sha256": "12e13beca2a067ebc8999c9a41900f0c7fec37b632880ffb5a15a36a65a58a16",
-      "code_lines": 527,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          121,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ],
-        [
-          198,
-          false,
-          "decl_doc"
-        ],
-        [
-          213,
-          false,
-          "decl_doc"
-        ],
-        [
-          229,
-          false,
-          "decl_doc"
-        ],
-        [
-          246,
-          false,
-          "decl_doc"
-        ],
-        [
-          276,
-          false,
-          "decl_doc"
-        ],
-        [
-          293,
-          false,
-          "decl_doc"
-        ],
-        [
-          327,
-          false,
-          "decl_doc"
-        ],
-        [
-          334,
-          false,
-          "decl_doc"
-        ],
-        [
-          353,
-          false,
-          "decl_doc"
-        ],
-        [
-          355,
-          false,
-          "decl_doc"
-        ],
-        [
-          378,
-          false,
-          "decl_doc"
-        ],
-        [
-          406,
-          false,
-          "decl_doc"
-        ],
-        [
-          412,
-          false,
-          "decl_doc"
-        ],
-        [
-          466,
-          false,
-          "decl_doc"
-        ],
-        [
-          469,
-          false,
-          "decl_doc"
-        ],
-        [
-          483,
-          false,
-          "decl_doc"
-        ],
-        [
-          488,
-          false,
-          "decl_doc"
-        ],
-        [
-          501,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/Morphisms.lean": {
-      "code_sha256": "e673cf2dde52c275db64aa0302e1c1530b4782c75646d67ca812c624817cba78",
-      "code_lines": 375,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          107,
-          false,
-          "decl_doc"
-        ],
-        [
-          143,
-          false,
-          "mod_doc"
-        ],
-        [
-          148,
-          false,
-          "decl_doc"
-        ],
-        [
-          187,
-          false,
-          "mod_doc"
-        ],
-        [
-          187,
-          false,
-          "decl_doc"
-        ],
-        [
-          197,
-          false,
-          "decl_doc"
-        ],
-        [
-          199,
-          false,
-          "decl_doc"
-        ],
-        [
-          203,
-          false,
-          "decl_doc"
-        ],
-        [
-          209,
-          false,
-          "decl_doc"
-        ],
-        [
-          217,
-          false,
-          "decl_doc"
-        ],
-        [
-          219,
-          false,
-          "decl_doc"
-        ],
-        [
-          221,
-          false,
-          "decl_doc"
-        ],
-        [
-          242,
-          false,
-          "mod_doc"
-        ],
-        [
-          242,
-          false,
-          "decl_doc"
-        ],
-        [
-          250,
-          false,
-          "decl_doc"
-        ],
-        [
-          252,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          262,
-          false,
-          "decl_doc"
-        ],
-        [
-          268,
-          false,
-          "decl_doc"
-        ],
-        [
-          274,
-          false,
-          "decl_doc"
-        ],
-        [
-          280,
-          false,
-          "decl_doc"
-        ],
-        [
-          282,
-          false,
-          "decl_doc"
-        ],
-        [
-          284,
-          false,
-          "decl_doc"
-        ],
-        [
-          286,
-          false,
-          "decl_doc"
-        ],
-        [
-          293,
-          false,
-          "decl_doc"
-        ],
-        [
-          300,
-          false,
-          "mod_doc"
-        ],
-        [
-          319,
-          false,
-          "decl_doc"
-        ],
-        [
-          336,
-          false,
-          "decl_doc"
-        ],
-        [
-          353,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/Sanity.lean": {
-      "code_sha256": "0a50e5f4b5c094b13595e4feb187874dd82631b57ea0fa54d21cf1b290ae59f1",
-      "code_lines": 243,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          45,
-          false,
-          "mod_doc"
-        ],
-        [
-          215,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/Tournaments.lean": {
-      "code_sha256": "e344d056da2b4abfee2978db94aa6d89ba2cfdce61e97892cea3ee933e9709bd",
-      "code_lines": 1624,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          119,
-          false,
-          "decl_doc"
-        ],
-        [
-          799,
-          false,
-          "decl_doc"
-        ],
-        [
-          1457,
-          false,
-          "decl_doc"
-        ],
-        [
-          1470,
-          false,
-          "decl_doc"
-        ],
-        [
-          1472,
-          false,
-          "decl_doc"
-        ],
-        [
-          1485,
-          false,
-          "decl_doc"
-        ],
-        [
-          1489,
-          false,
-          "decl_doc"
-        ],
-        [
-          1498,
-          false,
-          "decl_doc"
-        ],
-        [
-          1520,
-          false,
-          "decl_doc"
-        ],
-        [
-          1544,
-          false,
-          "decl_doc"
-        ],
-        [
-          1559,
-          false,
-          "decl_doc"
-        ],
-        [
-          1564,
-          false,
-          "decl_doc"
-        ],
-        [
-          1589,
-          false,
-          "decl_doc"
-        ],
-        [
-          1594,
-          false,
-          "decl_doc"
-        ],
-        [
-          1599,
-          false,
-          "decl_doc"
-        ],
-        [
-          1606,
-          false,
-          "decl_doc"
-        ],
-        [
-          1609,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XYXAvoid/Verify.lean": {
-      "code_sha256": "cf718849882a2a76960338d0d2025657b682b03166de022d0125080137cb892d",
-      "code_lines": 364,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "7046db8a5c00d2b91866889e06954f53350fd9262ea82779673b82695a35c424",
-    "lakefile.toml": "b1b0a6d5fec11c2451e7541fa3918a0aec905c74db6a08260dbd0196f0c52627"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "XYXAvoidSanity.not_occurs_oneArc_natId",
-      "XYXAvoidSanity.occurs_oneArc_constBool",
-      "XYXAvoidSanity.IsFactorInf_pos",
-      "XYXAvoidSanity.IsFactorInf_neg",
-      "XYXAvoidSanity.LooplessDigraph_pos",
-      "XYXAvoidSanity.LooplessDigraph_neg",
-      "XYXAvoidSanity.DigraphEmb_pos",
-      "XYXAvoidSanity.DigraphEmb_neg",
-      "XYXAvoidSanity.OccursDigraphInf_pos",
-      "XYXAvoidSanity.OccursDigraphInf_neg",
-      "XYXAvoidSanity.AvoidsDigraphInf_pos",
-      "XYXAvoidSanity.AvoidsDigraphInf_neg",
-      "XYXAvoidSanity.Avoidable2_pos",
-      "XYXAvoidSanity.Avoidable2_neg",
-      "XYXAvoidSanity.occMeasure_pos",
-      "XYXAvoidSanity.occMeasure_neg",
-      "XYXAvoidSanity.Mask4_pos",
-      "XYXAvoidSanity.Mask4_neg",
-      "XYXAvoidSanity.pow2_pos",
-      "XYXAvoidSanity.pow2_neg",
-      "XYXAvoidSanity.hasBit_pos",
-      "XYXAvoidSanity.hasBit_neg",
-      "XYXAvoidSanity.packBits_pos",
-      "XYXAvoidSanity.packBits_neg",
-      "XYXAvoidSanity.arcOfIdx_pos",
-      "XYXAvoidSanity.arcOfIdx_neg",
-      "XYXAvoidSanity.idxOfArc_pos",
-      "XYXAvoidSanity.idxOfArc_neg",
-      "XYXAvoidSanity.maskToDigraph_pos",
-      "XYXAvoidSanity.maskToDigraph_neg",
-      "XYXAvoidSanity.arcCount_pos",
-      "XYXAvoidSanity.arcCount_neg",
-      "XYXAvoidSanity.mkPerm4_pos",
-      "XYXAvoidSanity.mkPerm4_neg",
-      "XYXAvoidSanity.perm4Fun_pos",
-      "XYXAvoidSanity.perm4Fun_neg",
-      "XYXAvoidSanity.perm4InvIdx_pos",
-      "XYXAvoidSanity.perm4InvIdx_neg",
-      "XYXAvoidSanity.permArc_pos",
-      "XYXAvoidSanity.permArc_neg",
-      "XYXAvoidSanity.permArcInv_pos",
-      "XYXAvoidSanity.permArcInv_neg",
-      "XYXAvoidSanity.permMaskNat_pos",
-      "XYXAvoidSanity.permMaskNat_neg",
-      "XYXAvoidSanity.canon4Val_pos",
-      "XYXAvoidSanity.canon4Val_neg",
-      "XYXAvoidSanity.canon4_pos",
-      "XYXAvoidSanity.canon4_neg",
-      "XYXAvoidSanity.allClasses4_pos",
-      "XYXAvoidSanity.allClasses4_neg",
-      "XYXAvoidSanity.nonemptyClasses4_pos",
-      "XYXAvoidSanity.nonemptyClasses4_neg",
-      "XYXAvoidSanity.S1_mask_pos",
-      "XYXAvoidSanity.S1_mask_neg",
-      "XYXAvoidSanity.G2_mask_pos",
-      "XYXAvoidSanity.G2_mask_neg",
-      "XYXAvoidSanity.G3_mask_pos",
-      "XYXAvoidSanity.G3_mask_neg",
-      "XYXAvoidSanity.G4_mask_pos",
-      "XYXAvoidSanity.G4_mask_neg",
-      "XYXAvoidSanity.G5_mask_pos",
-      "XYXAvoidSanity.G5_mask_neg",
-      "XYXAvoidSanity.G6_mask_pos",
-      "XYXAvoidSanity.G6_mask_neg",
-      "XYXAvoidSanity.S10_mask_pos",
-      "XYXAvoidSanity.S10_mask_neg",
-      "XYXAvoidSanity.M1_mask_pos",
-      "XYXAvoidSanity.M1_mask_neg",
-      "XYXAvoidSanity.M2_mask_pos",
-      "XYXAvoidSanity.M2_mask_neg",
-      "XYXAvoidSanity.M3_mask_pos",
-      "XYXAvoidSanity.M3_mask_neg",
-      "XYXAvoidSanity.M4_mask_pos",
-      "XYXAvoidSanity.M4_mask_neg",
-      "XYXAvoidSanity.M5_mask_pos",
-      "XYXAvoidSanity.M5_mask_neg",
-      "XYXAvoidSanity.min7Masks_pos",
-      "XYXAvoidSanity.min7Masks_neg",
-      "XYXAvoidSanity.max5Masks_pos",
-      "XYXAvoidSanity.max5Masks_neg",
-      "XYXAvoidSanity.S1_graph_pos",
-      "XYXAvoidSanity.S1_graph_neg",
-      "XYXAvoidSanity.min7Graph_pos",
-      "XYXAvoidSanity.min7Graph_neg",
-      "XYXAvoidSanity.max5Graph_pos",
-      "XYXAvoidSanity.max5Graph_neg",
-      "XYXAvoidSanity.isAboveMin7_pos",
-      "XYXAvoidSanity.isAboveMin7_neg",
-      "XYXAvoidSanity.isBelowMax5_pos",
-      "XYXAvoidSanity.isBelowMax5_neg",
-      "XYXAvoidSanity.unavoidableClasses4_pos",
-      "XYXAvoidSanity.unavoidableClasses4_neg",
-      "XYXAvoidSanity.applyMorph_pos",
-      "XYXAvoidSanity.applyMorph_neg",
-      "XYXAvoidSanity.iterMorph_pos",
-      "XYXAvoidSanity.iterMorph_neg",
-      "XYXAvoidSanity.fSigma_pos",
-      "XYXAvoidSanity.fSigma_neg",
-      "XYXAvoidSanity.W_sigma_pos",
-      "XYXAvoidSanity.W_sigma_neg",
-      "XYXAvoidSanity.four_var_le8_unavoidable_uncond_nonvacuous",
-      "XYXAvoidSanity.lem_mask_dichotomy_complete_nonvacuous",
-      "XYXAvoidSanity.lem_le8_unavoidable_complete_nonvacuous",
-      "XYXAvoidSanity.freeze_or_desub_soundness_nonvacuous",
-      "XYXAvoidSanity.five_maximal_unavoidable_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 5,
-    "positive_tests": 52,
-    "negative_tests": 48,
-    "errors": []
   }
 }

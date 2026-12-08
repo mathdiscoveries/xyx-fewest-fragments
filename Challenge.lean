@@ -250,7 +250,7 @@ def min7Masks (i : Fin 7) : Mask4 :=
   | 5 => G6_mask
   | _ => S10_mask
 
-/-- The 5 maximal unavoidable 4-vertex loopless digraph masks: `M1..M5`. -/
+/-- The 5 boundary unavoidable 4-vertex loopless digraph masks: `M1..M5` (unavoidability proved in `five_maximal_unavoidable`; every `≤ 8`-arc class embeds into one of `M1..M5`). -/
 def max5Masks (j : Fin 5) : Mask4 :=
   match j.val with
   | 0 => M1_mask
@@ -340,7 +340,7 @@ theorem freeze_or_desub_soundness {V α State : Type*} [Fintype V]
     AvoidsDigraphInf G W := by
   sorry
 
-/-- Proposition 7: All five maximal unavoidable digraphs `M1..M5` are not 2-avoidable. -/
+/-- Proposition 7: All five boundary unavoidable digraphs `M1..M5` are not 2-avoidable. -/
 theorem five_maximal_unavoidable : ∀ j : Fin 5, ¬ Avoidable2 (max5Graph j) := by
   sorry
 

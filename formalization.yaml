@@ -6,13 +6,15 @@ project:
   description: >-
     Answers a question of Ochem and Rosenfeld (2021) by determining the exact minimum number of
     fragments of a 2-avoidable loopless four-variable xyx-formula: 9 fragments suffice, and 8 do
-    not. Proves all 7 of 7 main results unconditionally in pure-kernel Lean 4.35 + Mathlib (zero
-    sorry, zero native_decide, standard axioms only): every 4-vertex loopless digraph with at most
-    8 arcs yields an unavoidable xyx-formula over {0, 1}, certified by an exact 217-class S_4
-    census and reflected factor-learning DAGs refuting all five maximal unavoidable digraphs
-    M_1..M_5; conversely, the fixed point w = sigma^omega(0) of the binary bifix morphism
-    0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1}, certified by a 2,829-state
-    lexicographic two-move descent closure. Unrefereed.
+    not. Proves all 7 of 7 main results unconditionally in pure-kernel Lean 4.35 + Mathlib
+    (Solution.lean and the audited library contain zero sorry, zero native_decide, and only
+    standard axioms; Challenge.lean holds 7 intentional Palomar Comparator placeholders): every
+    4-vertex loopless digraph with at most 8 arcs yields an unavoidable xyx-formula over {0, 1},
+    certified by an exact 217-class S_4 census, an exclusive combinatorial partition by the
+    specified antichains min7 and max5, and reflected factor-learning DAGs refuting all five
+    boundary unavoidable digraphs M_1..M_5; conversely, the fixed point w = sigma^omega(0) of
+    the binary bifix morphism 0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1},
+    certified by a 2,829-state lexicographic two-move descent closure. Unrefereed.
     https://mathdiscoveries.org/results/xyx-fewest-fragments
   authors:
     - "Tyler B. Hughes"
@@ -35,10 +37,10 @@ sources:
     author_endorsement: participated
     note: >-
       Companion preprint. All 7 of 7 main results (4 of 4 abstract claims) are proved
-      unconditionally in pure-kernel Lean 4 and compared directly in Challenge.lean and
-      Solution.lean (XYXAvoid.FewestFragments closure, zero sorry, zero native_decide, standard
-      axioms only). Generated and checked by AI systems. No human mathematician has yet refereed
-      the proof.
+      unconditionally in pure-kernel Lean 4 (Solution.lean and the XYXAvoid.FewestFragments
+      closure contain zero sorry, zero native_decide, and only standard axioms, while
+      Challenge.lean holds the 7 intentional Palomar Comparator statement placeholders).
+      Generated and checked by AI systems. No human mathematician has yet refereed the proof.
   - title: "Avoidability of palindrome patterns"
     authors:
       - "Pascal Ochem"
@@ -85,7 +87,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Lean 4.35 + Mathlib with lake build, XYXAvoid/Verify.lean axiom checks, and Palomar Comparator; individual AI model identities and versions are unrecorded in this archive (models: [])."
+      tool_setup: "Lean 4.35 + Mathlib with local lake build and XYXAvoid/Verify.lean axiom checks; independent Challenge.lean/Solution.lean verification by Palomar Comparator runs in the Palomar submission pipeline after submission; individual AI model identities and versions are unrecorded in this archive (models: [])."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -94,21 +96,25 @@ automation:
   spend_usd: "not tracked"
   notes: >-
     The human author (Tyler B. Hughes) handled problem selection, workflow operation, and release
-    curation; AI systems carried out mathematical discovery and Lean 4 formalization; mechanical
-    checking was performed by lake build, the Lean 4.35 kernel, XYXAvoid/Verify.lean,
-    and Palomar Comparator. Specific AI model identities and versions are unrecorded (models: []).
-    No human mathematician has yet refereed the proof.
+    curation; AI systems carried out mathematical discovery and Lean 4 formalization; local
+    mechanical checking of Solution.lean and the library was performed by lake build, the
+    Lean 4.35 kernel, and XYXAvoid/Verify.lean, while independent Challenge.lean/Solution.lean
+    verification by Palomar Comparator takes place after submission. Specific AI model identities
+    and versions are unrecorded (models: []). No human mathematician has yet refereed the proof.
 
 fidelity:
-  divergences: "None on the 7 compared main results (Challenge.lean restates all 7 theorems over proof-free Mathlib-only definitions bridged directly to XYXAvoid.FewestFragments in Solution.lean)."
+  divergences: "None on the 7 compared main results (Challenge.lean restates all 7 theorems over proof-free Mathlib-only definitions bridged directly to XYXAvoid.FewestFragments in Solution.lean; Lemma 4 states the unconditional combinatorial partition of all 4,096 masks by the specified upper antichain min7 and lower antichain max5, while unconditional avoidability is proved here for S_1 and unavoidability for M_1..M_5, establishing the exact 9-fragment threshold without claiming avoidability proofs for the remaining six graphs of min7)."
 
 review:
   status: unchecked
   reviewers: []
   notes: >-
-    Mechanically checked via lake build, the Lean 4.35 kernel, XYXAvoid/Verify.lean
-    (zero sorry, zero native_decide, standard axioms only), and Palomar Comparator across all 7
-    compared main theorems. No human mathematician has yet refereed the proof.
+    Locally checked via lake build, the Lean 4.35 kernel, and XYXAvoid/Verify.lean
+    (zero sorry in Solution.lean and the XYXAvoid library, 7 intentional statement placeholders
+    in Challenge.lean, zero native_decide, standard axioms propext, Classical.choice, and
+    Quot.sound only). Independent Palomar Comparator checking of Solution.lean against
+    Challenge.lean and automated editorial review take place in the Palomar submission pipeline
+    after submission. No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "XYXAvoid.Challenge"
@@ -125,7 +131,7 @@ alignment:
       lean: "XYXAvoid.Challenge.lem_card_classes_complete"
       module: "Solution"
       status: proved
-    - source: "Lemma 4 (exclusive antichain dichotomy between min7 and max5 across all 4,096 masks)"
+    - source: "Lemma 4 (unconditional exclusive combinatorial partition of all 4,096 masks by the specified upper antichain min7 and lower antichain max5)"
       lean: "XYXAvoid.Challenge.lem_mask_dichotomy_complete"
       module: "Solution"
       status: proved
@@ -137,7 +143,7 @@ alignment:
       lean: "XYXAvoid.Challenge.freeze_or_desub_soundness"
       module: "Solution"
       status: proved
-    - source: "Proposition 7 (all five maximal unavoidable digraphs M_1..M_5 are not 2-avoidable)"
+    - source: "Proposition 7 (all five boundary unavoidable digraphs M_1..M_5 are not 2-avoidable)"
       lean: "XYXAvoid.Challenge.five_maximal_unavoidable"
       module: "Solution"
       status: proved

@@ -6,7 +6,7 @@
     }
   ],
   "title": "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula (Lean 4 Formalization)",
-  "description": "Pure-kernel Lean 4.35 + Mathlib formalization proving all 7 of 7 main results establishing that 9 is the exact minimum number of fragments of a 2-avoidable loopless four-variable xyx-formula: every 4-vertex loopless digraph with at most 8 arcs is unavoidable over {0, 1}, while the fixed point w = sigma^omega(0) of 0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1} (7 compared theorems in Challenge.lean / Solution.lean; zero sorry, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization proving all 7 of 7 main results establishing that 9 is the exact minimum number of fragments of a 2-avoidable loopless four-variable xyx-formula: every 4-vertex loopless digraph with at most 8 arcs is unavoidable over {0, 1}, while the fixed point w = sigma^omega(0) of 0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1} (Solution.lean and the audited XYXAvoid proof library contain zero sorry, zero native_decide, and only standard axioms, while Challenge.lean holds 7 intentional Palomar Comparator statement placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",

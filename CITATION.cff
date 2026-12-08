@@ -2,7 +2,7 @@ cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 title: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula (Lean 4 Formalization)"
-abstract: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 7 of 7 main results establishing that 9 is the exact minimum number of fragments of a 2-avoidable loopless four-variable xyx-formula (7 compared theorems in Challenge.lean / Solution.lean; zero sorry, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+abstract: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 7 of 7 main results establishing that 9 is the exact minimum number of fragments of a 2-avoidable loopless four-variable xyx-formula (Solution.lean and the audited XYXAvoid proof library contain zero sorry, zero native_decide, and only standard axioms, while Challenge.lean holds 7 intentional Palomar Comparator statement placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

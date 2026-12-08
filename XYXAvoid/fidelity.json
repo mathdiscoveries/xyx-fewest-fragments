@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "8d01d78a6ad93078074a2625e2e08c5b5fab1f424f50d2f4b4f11c89aa9642f8",
+  "sources_sha256": "64ebda3c1b9a0ed01002ee65e595da2bea09dd9a13fc9b1dd89c0a2b7dfb3086",
   "claims": [
     {
       "claim_id": "claim-01-four_var_le8_unavoidable_uncond",
@@ -78,5 +78,6 @@
       "status": "safe",
       "justification": "After the right shift, the natural quotient modulo the fixed positive divisor 2 is either 0 or 1. Comparing that remainder with 1 extracts exactly the original bit at i."
     }
-  ]
+  ],
+  "shipped_source_files": 59
 }

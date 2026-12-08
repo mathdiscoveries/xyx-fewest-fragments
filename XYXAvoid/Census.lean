@@ -17,10 +17,11 @@ import Mathlib.Tactic
 set_option maxRecDepth 4096
 
 /-!
-# Complete 4-Variable Loopless Digraph Census (`4096 → 217` Classes, Exact `12 / 205` Split)
+# Combinatorial 4-Variable Loopless Digraph Census (`4096 → 217` Classes, Exact `12 / 205` Antichain Partition)
 
-This module unconditionally formalizes the complete combinatorial census underlying
-the 4-variable binary avoidability classification (answering Ochem & Rosenfeld 2021, Section 7, item 1):
+This module unconditionally formalizes the combinatorial census and antichain partition
+underlying the 9-fragment threshold for 4-variable binary `xyx`-avoidability (answering
+Ochem & Rosenfeld 2021, Section 7, item 1):
 
 - Faithful 12-bit representation `Mask4 := Fin 4096` of all `2^12 = 4096` loopless digraphs
   on `Fin 4`, bridged via exact isomorphism to `LooplessDigraph (Fin 4)`.
@@ -29,20 +30,24 @@ the 4-variable binary avoidability classification (answering Ochem & Rosenfeld 2
 - **Exact orbit-partition census** (proved via kernel reduction, ZERO `native_decide`):
   - `card_all_classes_4`: `218` isomorphism classes (including the empty digraph).
   - `card_classes_4`: **`217`** non-empty isomorphism classes.
-- **Exact 7 minimal 2-avoidable classes** (`S1, G2, G3, G4, G5, G6, S10`), two 10-arc
-  supergraphs (`G7` containing `G2`, `G8` containing `G3`), and the **5 maximal
-  unavoidable classes** (`M1, M2, M3, M4, M5`):
+- **Specified upper antichain `min7`** (`S1, G2, G3, G4, G5, G6, S10`), two 10-arc
+  supergraphs (`G7` containing `G2`, `G8` containing `G3`), and **specified lower antichain
+  `max5`** (`M1, M2, M3, M4, M5`):
   - `min7_antichain` and `max5_antichain`: pairwise non-isomorphic & incomparable antichains.
   - `no_min7_embeds_max5`: complete disjointness between upward closure of `min7` and
     downward closure of `max5`.
-  - `card_avoidable_classes`: exact upward closure cardinality **`12`**.
-  - `card_unavoidable_classes`: exact complement cardinality **`205`**.
-  - `all_le8_arcs_unavoidable`: every class with `≤ 8` arcs lies among the `205` classes.
-  - `card_avoidable_9_arcs`: **exact 6 classes** with `9` arcs lie in the `12` (`S1, G2..G6`),
-    establishing `9` as the exact minimum arc count.
-- **Complete 4-Variable Classification Theorem (`four_var_classification`)**:
-  bridged directly to `Avoidable2` and parameterized cleanly by only the `7` minimal
-  avoidability witnesses (`h_min7`) and `5` maximal unavoidability witnesses (`h_max5`).
+  - `card_avoidable_classes`: exact upward closure cardinality **`12`** (the `min7` upward closure).
+  - `card_unavoidable_classes`: exact complement cardinality **`205`** (the `max5` downward closure).
+  - `all_le8_arcs_unavoidable`: every class with `≤ 8` arcs lies among the `205` classes under `max5`.
+  - `card_avoidable_9_arcs`: **exact 6 classes** with `9` arcs lie in the `12` (`S1, G2..G6`);
+    combined with the unconditional avoidability proof for `S1` (`thm_nine_suffice`) and the
+    unconditional unavoidability proofs for `M1..M5` (`five_maximal_unavoidable`), this
+    establishes `9` as the exact minimum arc count.
+- **Conditional 4-Variable Classification Theorem (`four_var_classification`)**:
+  bridged to `Avoidable2` and parameterized explicitly by the `7` positive witnesses `h_min7`
+  and `5` negative witnesses `h_max5`. This package discharges `h_max5` unconditionally and
+  discharges the `S1` positive witness unconditionally, without proving avoidability for the
+  other six graphs in `min7`.
 -/
 
 @[expose] public section
@@ -1220,7 +1225,8 @@ def M3_mask  : Mask4 := ⟨2431, by omega⟩  -- 01 02 03 10 12 13 20 23 32 (9 a
 def M4_mask  : Mask4 := ⟨3423, by omega⟩  -- 01 02 03 10 12 20 23 31 32 (9 arcs, max len 164)
 def M5_mask  : Mask4 := ⟨3487, by omega⟩  -- 01 02 03 10 12 21 23 31 32 (9 arcs, max len 163)
 
-/-- The 7 minimal 2-avoidable 4-vertex loopless digraph masks: `S1, G2, G3, G4, G5, G6, S10`. -/
+/-- The 7 specified upper-antichain 4-vertex loopless digraph masks: `S1, G2, G3, G4, G5, G6, S10`
+(unconditional 2-avoidability is proved in this package for `S1`). -/
 def min7Masks (i : Fin 7) : Mask4 :=
   match i.val with
   | 0 => S1_mask
@@ -1231,7 +1237,8 @@ def min7Masks (i : Fin 7) : Mask4 :=
   | 5 => G6_mask
   | _ => S10_mask
 
-/-- The 5 maximal unavoidable 4-vertex loopless digraph masks: `M1, M2, M3, M4, M5`. -/
+/-- The 5 specified lower-antichain 4-vertex loopless digraph masks: `M1, M2, M3, M4, M5`
+(all five are proved unconditionally unavoidable in `five_maximal_unavoidable`). -/
 def max5Masks (j : Fin 5) : Mask4 :=
   match j.val with
   | 0 => M1_mask
@@ -1259,11 +1266,11 @@ theorem G2_embeds_G7 : Nonempty (DigraphEmb G2_graph G7_graph) :=
 theorem G3_embeds_G8 : Nonempty (DigraphEmb G3_graph G8_graph) :=
   (embedsMask_iff_nonempty_emb G3_mask G8_mask).mp ⟨0, rfl⟩
 
-/-- The 7 minimal 2-avoidable digraphs form a strict antichain under subgraph isomorphism. -/
+/-- The 7 specified upper-antichain digraphs `min7` form a strict antichain under subgraph isomorphism. -/
 theorem min7_antichain : ∀ i j : Fin 7, i ≠ j → ¬ embedsMask (min7Masks i) (min7Masks j) := by
   decide
 
-/-- The 5 maximal unavoidable digraphs form a strict antichain under subgraph isomorphism. -/
+/-- The 5 specified lower-antichain digraphs `max5` form a strict antichain under subgraph isomorphism. -/
 theorem max5_antichain : ∀ i j : Fin 5, i ≠ j → ¬ embedsMask (max5Masks i) (max5Masks j) := by
   decide
 
@@ -1342,7 +1349,7 @@ theorem unavoid205_subset_canon217 : ∀ c ∈ unavoid205Nat, c ∈ canon218Nat.
 def isAboveMin7 (c : Mask4) : Prop :=
   ∃ i : Fin 7, embedsMask (min7Masks i) c
 
-/-- Downward-closure predicate: `c` embeds into at least one of the 5 maximal unavoidable digraphs. -/
+/-- Downward-closure predicate: `c` embeds into at least one of the 5 `max5` digraphs. -/
 def isBelowMax5 (c : Mask4) : Prop :=
   ∃ j : Fin 5, embedsMask c (max5Masks j)
 
@@ -1422,7 +1429,7 @@ theorem mask4_dichotomy (m : Mask4) : isAboveMin7 m ∨ isBelowMax5 m := by
       rw [← hk] at hj
       exact ⟨j, embedsMask_of_perm_left k hj⟩
 
-/-- The `Finset` of avoidable non-empty isomorphism classes (upward closure of `min7`). -/
+/-- The `Finset` of non-empty isomorphism classes in the upward closure of `min7`. -/
 def avoidableClasses4 : Finset Mask4 :=
   nonemptyClasses4.filter isAboveMin7
 
@@ -1528,13 +1535,13 @@ theorem card_avoidable_9_arcs :
   rw [List.toFinset_card_of_nodup hnd]
   rfl
 
-/-! ### Complete 4-Variable Classification Theorem Bridged to `Avoidable2` -/
+/-! ### Conditional 4-Variable Classification Theorem Bridged to `Avoidable2` -/
 
-/-- **Complete 4-Variable Classification Theorem**:
-Parameterised explicitly by the 7 minimal 2-avoidability certificates (`h_min7`) and the
-5 maximal unavoidability certificates (`h_max5`), a loopless digraph `G` on `Fin 4` is
-2-avoidable if and only if at least one of the 7 minimal digraphs `S1, G2, G3, G4, G5, G6, S10`
-embeds into `G`. -/
+/-- **Conditional 4-Variable Classification Theorem**:
+Parameterised explicitly by the 7 `min7` 2-avoidability hypotheses (`h_min7`, of which this
+package discharges `S1` unconditionally) and the 5 `max5` unavoidability hypotheses (`h_max5`,
+all five discharged unconditionally in `five_maximal_unavoidable`), a loopless digraph `G` on
+`Fin 4` is 2-avoidable if and only if at least one of `S1, G2, G3, G4, G5, G6, S10` embeds into `G`. -/
 theorem four_var_classification
     (h_min7 : ∀ i : Fin 7, Avoidable2 (min7Graph i))
     (h_max5 : ∀ j : Fin 5, ¬ Avoidable2 (max5Graph j))

@@ -4,9 +4,9 @@
   "files": [
     {
       "path": "README.md",
-      "source_sha256": "1ea08a68fa5adcea0acd45b388458223aea7e5bf33c957ea466927163e414209",
+      "source_sha256": "e179e1b7c5d24ee28f35f259a7cc1a0cb86d140ebe0eeef7dbfd34e71e9ea1b2",
       "source_lines": 27,
-      "reader_sha256": "9a0f51d3ca6eaeafa5b4a6422b416d51bd38aa3034433c6c7c88fe97c29bd337",
+      "reader_sha256": "f0b5e3b69be401e1bf5002fe5ca7c103b1c992829582d5f53f58a7f8a82bf444",
       "reader_lines": 29,
       "summary": "reader checksum note added"
     },
@@ -14,16 +14,16 @@
       "path": "XYXAvoid/fidelity.json",
       "source_sha256": "4dffed0c37f736f2fa0a0ea5f661df11893e3d6dc3e9533a60b6d8280c0913fc",
       "source_lines": 146,
-      "reader_sha256": "5f10aacd4945963bfeaeb7d1623e839d0b9c7f067939d9155ac894676ad55cd4",
-      "reader_lines": 82,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "4c31f0b4fcf79887f0bae0f817a2e65f993102caf5a9d5a5a4f54a225db96d90",
+      "reader_lines": 83,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "XYXAvoid/receipt.json",
-      "source_sha256": "3d67d2bf9c665c92d994b8c37d0287eeee1212956559193efa899ac2ff5ac6e9",
-      "source_lines": 4886,
-      "reader_sha256": "8d06ec9ed04fc923c7a8140731006a34b666dc2ca9ac7539e22a828affa9bc7b",
-      "reader_lines": 4868,
+      "source_sha256": "c4d98c82242ae64261d847df7c0eae81de320b5aa218b46163aef8d3eb4c19d6",
+      "source_lines": 4895,
+      "reader_sha256": "cf05750b315fac5ba42cd6df7910cb85b320b6797839448bd0cf0572f12e5bd8",
+      "reader_lines": 4869,
       "summary": "standalone reader metadata export"
     }
   ]

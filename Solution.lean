@@ -443,7 +443,7 @@ theorem freeze_or_desub_soundness {V α State : Type*} [Fintype V]
     AvoidsDigraphInf G W :=
   XYXAvoid.freeze_or_desub_soundness (toLibG G) W freeVars Sat Cert s₀ hstart hinit hclosed
 
-/-- Proposition 7: All five maximal unavoidable digraphs `M1..M5` are not 2-avoidable. -/
+/-- Proposition 7: All five boundary unavoidable digraphs `M1..M5` are not 2-avoidable. -/
 theorem five_maximal_unavoidable : ∀ j : Fin 5, ¬ Avoidable2 (max5Graph j) := by
   rw [max5_prop_eq]
   exact XYXAvoid.five_maximal_unavoidable
