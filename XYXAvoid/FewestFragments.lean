@@ -33,7 +33,7 @@ pure Lean 4 kernel (`0 sorry`, `0 native_decide`, standard 3 axioms only):
 5. `lem_le8_unavoidable_complete`: every non-empty canonical class with `≤ 8` arcs belongs to
    `unavoidableClasses4` and embeds into at least one of `M1..M5`.
 6. `freeze_or_desub_soundness` (in `XYXAvoid.Descent`): two-move lexicographic descent soundness.
-7. `five_maximal_unavoidable`: all 5 maximal digraphs `M1..M5` are unconditionally not 2-avoidable.
+7. `five_maximal_unavoidable`: all 5 boundary digraphs `M1..M5` are unconditionally not 2-avoidable.
 -/
 
 @[expose] public section
@@ -42,7 +42,7 @@ namespace XYXAvoid
 
 section FewestFragments
 
-/-- All 5 maximal unavoidable 4-vertex digraphs (`M1..M5`) are unconditionally NOT 2-avoidable. -/
+/-- All 5 boundary 4-vertex digraphs (`M1..M5`) are unconditionally NOT 2-avoidable (unavoidable). This proves unavoidability only, not maximality among unavoidable digraphs: e.g. `M2` (mask `1407`) has the strict supergraph `S10` (mask `3455`), whose 2-avoidability is not proved here. -/
 theorem five_maximal_unavoidable : ∀ j : Fin 5, ¬ Avoidable2 (max5Graph j) := by
   intro j
   fin_cases j

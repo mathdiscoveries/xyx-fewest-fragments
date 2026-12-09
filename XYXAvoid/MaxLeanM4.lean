@@ -10,7 +10,7 @@ public import XYXAvoid.MaxLeanUnavoidBase
 import Mathlib.Tactic
 
 /-!
-# Pure-Kernel Unavoidability Certificate for Maximal Digraph `M4`
+# Pure-Kernel Unavoidability Certificate for Boundary Digraph `M4`
 
 Pure-kernel verified two-sided factor-learning DAG (652 lemmas).
 -/

@@ -11,19 +11,82 @@
       "summary": "reader checksum note added"
     },
     {
+      "path": "XYXAvoid/FewestFragments.lean",
+      "source_sha256": "788f0a24d5a6e32f60211cd9fd965669e8e8628fe9e91b7c9e87d2cba2c12d55",
+      "source_lines": 114,
+      "reader_sha256": "788f0a24d5a6e32f60211cd9fd965669e8e8628fe9e91b7c9e87d2cba2c12d55",
+      "reader_lines": 114,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c1ff8ad43bf816f31691200e0317357d63abbc079de545439878268252ef13ca"
+    },
+    {
+      "path": "XYXAvoid/MaxLeanM1.lean",
+      "source_sha256": "a8e27d84dd46501f4e8241b4ffd0b3d46c5c733a4726b1caa080df85f88ef1f2",
+      "source_lines": 241,
+      "reader_sha256": "a8e27d84dd46501f4e8241b4ffd0b3d46c5c733a4726b1caa080df85f88ef1f2",
+      "reader_lines": 241,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "e00aecbe2128c23595fde09918ea92eceb1b042b903ba951616811d7f4844dc6"
+    },
+    {
+      "path": "XYXAvoid/MaxLeanM2.lean",
+      "source_sha256": "33c6473d03b112c24b877da23450fb077138a81cb678eb25cad5cfa823c6831d",
+      "source_lines": 330,
+      "reader_sha256": "33c6473d03b112c24b877da23450fb077138a81cb678eb25cad5cfa823c6831d",
+      "reader_lines": 330,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c864ca8e20404b6290136eeddad3d62481e96943bade55c28ef06565c87abba6"
+    },
+    {
+      "path": "XYXAvoid/MaxLeanM3.lean",
+      "source_sha256": "fda5cec40a98686297bfd3d388568319a0401af813733b23c62529a60fe5ce43",
+      "source_lines": 1148,
+      "reader_sha256": "fda5cec40a98686297bfd3d388568319a0401af813733b23c62529a60fe5ce43",
+      "reader_lines": 1148,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2e344049068152952fb1d60b5669072dc914e1f2fedda067e7707b47b0d35adc"
+    },
+    {
+      "path": "XYXAvoid/MaxLeanM4.lean",
+      "source_sha256": "e07a336cbb09d9d98ed5668a5182733b1e82c557de213f2297130d17a9316f22",
+      "source_lines": 853,
+      "reader_sha256": "e07a336cbb09d9d98ed5668a5182733b1e82c557de213f2297130d17a9316f22",
+      "reader_lines": 853,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f2a3e984cdf96995272fc2e47b37b25e2976db7291fa55f7384de37413ec2f58"
+    },
+    {
+      "path": "XYXAvoid/MaxLeanM5.lean",
+      "source_sha256": "2255e2e3cbb980a27ba238198bc90231eb4522edbf58abf0efffe0f715b07372",
+      "source_lines": 895,
+      "reader_sha256": "2255e2e3cbb980a27ba238198bc90231eb4522edbf58abf0efffe0f715b07372",
+      "reader_lines": 895,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "521f4b3fc09976f8e100bb89287131c3a33bbfcf5e655228bcc12704c6cd12ee"
+    },
+    {
+      "path": "XYXAvoid/Verify.lean",
+      "source_sha256": "7ace6a405b2bc5a8ef8ea3cf866cadacf30260df814184b82e827fafa475eef3",
+      "source_lines": 375,
+      "reader_sha256": "7ace6a405b2bc5a8ef8ea3cf866cadacf30260df814184b82e827fafa475eef3",
+      "reader_lines": 375,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a3705e2dd23712a38d7770a8d75aa0bc994d35f067d0aca6ddc87c7a042484b1"
+    },
+    {
       "path": "XYXAvoid/fidelity.json",
-      "source_sha256": "4dffed0c37f736f2fa0a0ea5f661df11893e3d6dc3e9533a60b6d8280c0913fc",
-      "source_lines": 146,
-      "reader_sha256": "2391152223b7f8e219a0d9498ce55a51b8201ad59122afb61a489b84eb00f025",
-      "reader_lines": 84,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "1cccb50f053d5906d7a1bc72958b64e2256e84ddda71d81dbd75fb2e7e4b396b",
+      "source_lines": 156,
+      "reader_sha256": "a598c11d4145d51c3ed48cbf664327d0833f7dfd52b6b78e8831a629b8e3086f",
+      "reader_lines": 83,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "XYXAvoid/receipt.json",
-      "source_sha256": "312116519d7558fb8af1f6466d77178b66809e72d17d8272f2033cce835d9c77",
-      "source_lines": 4895,
-      "reader_sha256": "7ed4066d9f61db8409c3e9dfd84952f2034dcdd393b9ef07cc4d244aff8795ac",
-      "reader_lines": 4869,
+      "source_sha256": "024176d6bee0dfa0b23c01087ed02906837c862f1a5e5306c6ceb7718b530a4c",
+      "source_lines": 4887,
+      "reader_sha256": "05933d42915aa2f0b52042d54395999c77e06c35945f306a1dc38935c220b911",
+      "reader_lines": 4868,
       "summary": "standalone reader metadata export"
     }
   ]

@@ -8,7 +8,7 @@ module
 public import XYXAvoid.FewestFragments
 
 /-!
-# Pure-Kernel Axiom Verification Audit for `XYXAvoid.FewestFragments` (361 declarations)
+# Pure-Kernel Axiom Verification Audit for `XYXAvoid.FewestFragments` (362 declarations)
 -/
 
 #print axioms XYXAvoid.C3_occurs_U

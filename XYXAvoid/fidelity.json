@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "9a5833074816d2cf4ff4304a41b1404ffa9bd538e8664018a3fcc313a0a7042f",
+  "sources_sha256": "b71615e518c92783da86dbf2a15da4143390a6ab00127458a2b78f73ee2a83e3",
   "claims": [
     {
       "claim_id": "claim-01-four_var_le8_unavoidable_uncond",
@@ -31,7 +31,7 @@
     },
     {
       "claim_id": "claim-04-lem_mask_dichotomy_complete",
-      "informal_statement": "Every 12-bit loopless digraph $m \\in \\mathrm{Mask}_4$ on 4 vertices either contains an isomorphic subgraph copy of at least one of the 7 minimal digraphs $\\{S_1, G_2, G_3, G_4, G_5, G_6, S_{10}\\}$ or embeds as a subgraph into at least one of the 5 maximal digraphs $\\{M_1, M_2, M_3, M_4, M_5\\}$, and never both.",
+      "informal_statement": "Every 12-bit loopless digraph $m \\in \\mathrm{Mask}_4$ on 4 vertices either contains an isomorphic subgraph copy of at least one of the 7 minimal digraphs $\\{S_1, G_2, G_3, G_4, G_5, G_6, S_{10}\\}$ or embeds as a subgraph into at least one of the 5 boundary digraphs $\\{M_1, M_2, M_3, M_4, M_5\\}$, and never both.",
       "lean_theorem": "XYXAvoid.Challenge.lem_mask_dichotomy_complete",
       "lean_statement_sha256": "700f5a1ce9ed640a4aa65825fad1f56295436cffe9ec4cb1d6fbd68a7e5841bb",
       "fidelity": "exact",
@@ -58,7 +58,7 @@
     },
     {
       "claim_id": "claim-07-five_maximal_unavoidable",
-      "informal_statement": "None of the five maximal unavoidable digraphs $M_1, M_2, M_3, M_4, M_5$ defines a 2-avoidable $xyx$-formula; every infinite binary word contains an occurrence of each $F_{M_j}$ ($1 \\le j \\le 5$).",
+      "informal_statement": "None of the five boundary digraphs $M_1, M_2, M_3, M_4, M_5$ defines a 2-avoidable $xyx$-formula; every infinite binary word contains an occurrence of each $F_{M_j}$ ($1 \\le j \\le 5$). This asserts unavoidability only, not maximality among unavoidable digraphs.",
       "lean_theorem": "XYXAvoid.Challenge.five_maximal_unavoidable",
       "lean_statement_sha256": "43a8031fb91c7502ce7ca8a2c69a14c181d36bf858c198fa0057ab19ba10132d",
       "fidelity": "exact",
@@ -71,14 +71,13 @@
       "declaration": "XYXAvoid.Challenge.hasBit",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "For i in Fin 12 the table gives exactly 2ⁱ, from 1 through 2048. Its last branch is reached only at 11. The positive divisor makes natural floor division the intended right shift by i places."
+      "justification": "The kernel receipt identifies HDiv.hDiv at Nat. For every Fin 12 index, pow2 returns the positive power of two for that position. Floor division in hasBit therefore discards exactly the lower bits before the parity test."
     },
     {
       "declaration": "XYXAvoid.Challenge.hasBit",
       "kind": "modulo_operator",
       "status": "safe",
-      "justification": "After the right shift, the natural quotient modulo the fixed positive divisor 2 is either 0 or 1. Comparing that remainder with 1 extracts exactly the original bit at i."
+      "justification": "The kernel receipt identifies HMod.hMod at Nat. In hasBit the modulus is the literal 2, applied after division. Equality of the remainder with 1 reads precisely the selected bit. XYXAvoidSanity.hasBit_pos and hasBit_neg exercise set and clear bits of the same mask."
     }
-  ],
-  "shipped_source_files": 59
+  ]
 }
