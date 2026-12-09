@@ -49,6 +49,7 @@
     },
     {
       "claim_id": "claim-06-freeze_or_desub_soundness",
+      "informal_statement": "Let $G$ be a loopless digraph on a finite vertex set $V$, let $W : \\mathbb{N} \\to \\alpha$ be an infinite word, and let $\\mathrm{freeVars} : \\mathcal{S} \\to \\mathbb{N}$, $\\mathrm{Sat} : \\mathcal{S} \\to \\mathbb{N} \\to \\mathrm{Prop}$, $\\mathcal{C} \\subseteq \\mathcal{S}$, and $s_0 \\in \\mathcal{C}$ be such that every occurrence $h : V \\to \\alpha^+$ of $F_G$ in $W$ satisfies $\\mathrm{Sat}(s_0, \\sum_{v \\in V} |h(v)|)$. If every $s \\in \\mathcal{C}$ and $\\mu \\in \\mathbb{N}$ with $\\mathrm{Sat}(s, \\mu)$ admits either a freeze transition to $s' \\in \\mathcal{C}$ with $\\mathrm{freeVars}(s') < \\mathrm{freeVars}(s)$ and $\\mathrm{Sat}(s', \\mu')$ for some $\\mu' \\in \\mathbb{N}$, or a desubstitution transition to $s' \\in \\mathcal{C}$ with $\\mathrm{freeVars}(s') = \\mathrm{freeVars}(s)$ and $\\mathrm{Sat}(s', \\mu')$ for some $\\mu' < \\mu$, then $W$ avoids $F_G$.",
       "lean_theorem": "XYXAvoid.Challenge.freeze_or_desub_soundness",
       "lean_statement_sha256": "6bafe85dd09c24b410190f6241b2bbe7851cc259b837035ce0475968ea7f773a",
       "fidelity": "exact",
