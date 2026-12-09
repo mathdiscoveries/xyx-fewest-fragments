@@ -22,8 +22,6 @@ No human mathematician has yet refereed the proof.
 
 ## Prior Work and Antecedents
 
-- **Pascal Ochem and Matthieu Rosenfeld**, *"Avoidability of palindrome patterns"* (`https://doi.org/10.37236/9593`, arXiv:2005.05505) — Defines `xyx`-formulas and their digraph correspondence, proves 12 fragments suffice on 4 variables (Theorem 23), and asks for fewer fragments in Section 7.
-- **Jeffrey Shallit**, *"The Narayana Morphism and Related Words"* (`https://arxiv.org/abs/2503.01026`) — Background on the Narayana morphism.
-- **OEIS Foundation Inc.**, *"Entry A105083"* (`https://oeis.org/A105083`) — Classical definition of Narayana's word.
-
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `source_sha256` records reader-copy edits, and `dossier_sha256` records Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts are reissued on each recertification, so their digests can differ from the printed ones.
+- **Pascal Ochem, Matthieu Rosenfeld**, *"Avoidability of palindrome patterns"* ([arXiv:2005.05505](https://arxiv.org/abs/2005.05505), [doi:10.37236/9593](https://doi.org/10.37236/9593)) — Read in full (both journal and arXiv printings). Defines xyx-formulas and their digraph correspondence (Section 5), Lemma 18, Theorem 19, Theorem 23 (12-arc complete 4-vertex digraph is 2-avoidable), and Section 7 open question asking for a 2-avoidable 4-variable xyx-formula with fewer fragments.
+- **Jeffrey Shallit**, *"The Narayana Morphism and Related Words"* ([arXiv:2503.01026](https://arxiv.org/abs/2503.01026)) — Read in full (arXiv PDF). Classical Narayana morphism background.
+- **OEIS Foundation Inc.**, *"Entry A105083: Trajectory of 1 under the morphism 1 -> 12, 2 -> 3, 3 -> 1"* ([OEIS A105083](https://oeis.org/A105083)) — Read in full (OEIS record). Classical definition of Narayana's word on {1, 2, 3}.

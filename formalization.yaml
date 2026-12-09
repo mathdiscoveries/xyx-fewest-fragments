@@ -146,3 +146,5 @@ alignment:
       lean: "XYXAvoid.Challenge.five_maximal_unavoidable"
       module: "Solution"
       status: proved
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Pascal Ochem, Jeffrey Shallit, and OEIS Foundation Inc. and cited authors in sources."
