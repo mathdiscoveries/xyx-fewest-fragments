@@ -30,9 +30,9 @@ sources:
   - title: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/xyx-fewest-fragments"
+    id: "https://doi.org/10.5281/zenodo.25384512"
     type: paper
-    location: "https://mathdiscoveries.org/results/xyx-fewest-fragments"
+    location: "https://doi.org/10.5281/zenodo.25384512"
     relationship: formalizes
     author_endorsement: participated
     note: >-
@@ -42,6 +42,7 @@ sources:
       sorry, zero native_decide, and only standard axioms, while Challenge.lean holds the 7
       intentional Palomar Comparator statement placeholders). Generated and checked by AI
       systems. No human mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/xyx-fewest-fragments.
   - title: "Avoidability of palindrome patterns"
     authors:
       - "Pascal Ochem"
