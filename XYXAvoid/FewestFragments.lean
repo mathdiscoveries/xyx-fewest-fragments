@@ -20,7 +20,8 @@ import Mathlib.Tactic
 # Unconditional Pure-Kernel Minimum-Fragment Threshold
 
 Assembles the exact minimal import closure (excluding the Narayana and pairwise-incompatibility
-modules) proving all 7/7 minimum-fragment threshold results unconditionally inside the
+modules) proving both main theorems (2 of 2 main results) and 5 supporting results
+(7 compared declarations) unconditionally inside the
 pure Lean 4 kernel (`0 sorry`, `0 native_decide`, standard 3 axioms only):
 
 1. `four_var_le8_unavoidable_uncond`: every loopless 4-vertex digraph with `≤ 8` arcs is not
@@ -86,8 +87,8 @@ theorem lem_card_classes_complete :
     nonemptyClasses4.card = 217 ∧ allClasses4.card = 218 :=
   ⟨card_classes_4, card_all_classes_4⟩
 
-/-- Exclusive antichain dichotomy bundle for Lemma 4 (`lem:mask-dichotomy`) and Proposition 3
-(`prop:mask-dichotomy`): every `12`-bit loopless 4-vertex digraph lies above `min7` or below
+/-- Exclusive antichain dichotomy bundle for Lemma 4 (`lem:mask-dichotomy`):
+every `12`-bit loopless 4-vertex digraph lies above `min7` or below
 `max5`, and never both. -/
 theorem lem_mask_dichotomy_complete (m : Mask4) :
     (isAboveMin7 m ∨ isBelowMax5 m) ∧ ¬ (isAboveMin7 m ∧ isBelowMax5 m) :=

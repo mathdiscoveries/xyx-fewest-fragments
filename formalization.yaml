@@ -6,14 +6,15 @@ project:
   description: >-
     Answers a question of Ochem and Rosenfeld (2021) by determining the exact minimum number of
     fragments of a 2-avoidable loopless four-variable xyx-formula: 9 fragments suffice, and 8 do
-    not. Proves all 7 of 7 main results unconditionally in pure-kernel Lean 4.35 + Mathlib (zero
-    sorry in proofs, zero native_decide, standard axioms only): every 4-vertex loopless digraph
-    with at most 8 arcs yields an unavoidable xyx-formula over {0, 1}, certified by an exact
-    217-class S_4 census, an exclusive combinatorial partition by the specified antichains min7
-    and max5, and reflected factor-learning DAGs refuting all five boundary unavoidable digraphs
-    M_1..M_5; conversely, the fixed point w = sigma^omega(0) of the binary bifix morphism
-    0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1}, certified by a 2,829-state
-    lexicographic two-move descent closure. Unrefereed.
+    not. Proves both main theorems (2 of 2 main results, plus 5 supporting results; 7 compared
+    theorems) unconditionally in pure-kernel Lean 4.35 + Mathlib (zero sorry in proofs, zero
+    native_decide, standard axioms only): every 4-vertex loopless digraph with at most 8 arcs
+    yields an unavoidable xyx-formula over {0, 1}, certified by an exact 218-class S_4 census
+    (re-verifying OEIS A000273(4)), an exclusive combinatorial partition by the specified
+    antichains min7 and max5, and reflected factor-learning DAGs refuting all five boundary
+    unavoidable digraphs M_1..M_5; conversely, the fixed point w = sigma^omega(0) of the binary
+    bifix morphism 0 -> 001011, 1 -> 0011001 avoids the 9-fragment formula F_{S_1}, certified by
+    a 2,829-state lexicographic descent closure. Unrefereed.
     https://mathdiscoveries.org/results/xyx-fewest-fragments
   authors:
     - "Tyler B. Hughes"
@@ -23,7 +24,7 @@ project:
 
 classification:
   arxiv: ["math.CO", "cs.FL"]
-  msc2020: ["68R15", "05C20", "68V20"]
+  msc2020: ["68R15", "05C20"]
 
 sources:
   - title: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
@@ -35,11 +36,12 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      Companion preprint. All 7 of 7 main results (4 of 4 abstract claims) are proved
-      unconditionally in pure-kernel Lean 4 (Solution.lean and the XYXAvoid.FewestFragments
-      closure contain zero sorry, zero native_decide, and only standard axioms, while
-      Challenge.lean holds the 7 intentional Palomar Comparator statement placeholders).
-      Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+      Companion preprint. Both main theorems (2 of 2 main results, 4 of 4 abstract claims) and
+      five supporting results (7 compared theorems total) are proved unconditionally in
+      pure-kernel Lean 4 (Solution.lean and the XYXAvoid.FewestFragments closure contain zero
+      sorry, zero native_decide, and only standard axioms, while Challenge.lean holds the 7
+      intentional Palomar Comparator statement placeholders). Generated and checked by AI
+      systems. No human mathematician has yet refereed the proof.
   - title: "Avoidability of palindrome patterns"
     authors:
       - "Pascal Ochem"
@@ -59,6 +61,15 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Read in full (arXiv PDF). Classical Narayana morphism background."
+  - title: "Entry A000273: Number of unlabeled directed graphs with n nodes"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A000273"
+    type: other
+    location: "https://oeis.org/A000273"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical count 218 of unlabeled loopless digraphs on 4 vertices (Harary-Palmer, Graphical Enumeration), re-verified inside Lean 4 in Lemma 3."
   - title: "Entry A105083: Trajectory of 1 under the morphism 1 -> 12, 2 -> 3, 3 -> 1"
     authors:
       - "OEIS Foundation Inc."
@@ -68,14 +79,57 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Read in full (OEIS record). Classical definition of Narayana's word on {1, 2, 3}."
+  - title: "A family of formulas with reversal of arbitrarily high avoidability index"
+    authors:
+      - "Pascal Ochem"
+    id: "https://arxiv.org/abs/2103.07693"
+    type: paper
+    location: "arXiv:2103.07693 (2021)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Neighbouring result on formulas with reversal of unbounded avoidability index, distinct from the fewest fragments of a 2-avoidable xyx-formula."
+  - title: "Avoidability of formulas with two variables"
+    authors:
+      - "Pascal Ochem"
+      - "Matthieu Rosenfeld"
+    id: "https://doi.org/10.37236/6536"
+    type: paper
+    location: "Electronic Journal of Combinatorics 24(4) (2017), #P4.30; arXiv:1606.03955"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and bibliographic metadata inspected only; full text not read. Contextual background on 2-avoidability of formulas with two variables."
+  - title: "Avoidability of circular formulas"
+    authors:
+      - "Guilhem Gamard"
+      - "Pascal Ochem"
+      - "Gwenael Richomme"
+      - "Patrice Seebold"
+    id: "https://doi.org/10.1016/j.tcs.2017.11.014"
+    type: paper
+    location: "Theoretical Computer Science 726 (2018), 1-4; arXiv:1610.04439"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and bibliographic metadata inspected only; full text not read. Contextual background on circular formulas."
+  - title: "Avoidance bases for formulas with reversal"
+    authors:
+      - "James D. Currie"
+      - "Lucas Mol"
+      - "Narad Rampersad"
+    id: "https://arxiv.org/abs/1711.08025"
+    type: paper
+    location: "Theoretical Computer Science 738 (2018), 25-41; arXiv:1711.08025"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and bibliographic metadata inspected only; full text not read. Contextual background on formulas with reversal."
 
 related_formalizations: []
 
 status:
   scope: >-
-    All 7 compared main theorems in comparator.json and the full XYXAvoid.FewestFragments closure
-    compile under leanprover/lean4:v4.35.0 with Mathlib, with zero sorry, zero native_decide, and
-    only the standard axioms [propext, Classical.choice, Quot.sound]. sorry_count does not count
+    Both main theorems and all 5 supporting compared theorems in comparator.json (7 total) and the
+    full XYXAvoid.FewestFragments closure compile under leanprover/lean4:v4.35.0 with Mathlib,
+    with zero sorry, zero native_decide, and only the standard axioms [propext, Classical.choice,
+    Quot.sound]. sorry_count does not count
     the sorry bodies of the statements in Challenge.lean, which Solution.lean proves.
   sorry_count: 0
   sorry_in_definitions: 0
@@ -86,23 +140,17 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Lean 4.35 + Mathlib with local lake build and XYXAvoid/Verify.lean axiom checks; independent Challenge.lean/Solution.lean verification by Palomar Comparator runs in the Palomar submission pipeline after submission; individual AI model identities and versions are unrecorded in this archive (models: [])."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization of the exact 9-fragment threshold for 2-avoidable 4-variable xyx-formulas."
   spend_usd: "not tracked"
-  notes: >-
-    The human author (Tyler B. Hughes) handled problem selection, workflow operation, and release
-    curation; AI systems carried out mathematical discovery and Lean 4 formalization; local
-    mechanical checking of Solution.lean and the library was performed by lake build, the
-    Lean 4.35 kernel, and XYXAvoid/Verify.lean, while independent Challenge.lean/Solution.lean
-    verification by Palomar Comparator takes place after submission. Specific AI model identities
-    and versions are unrecorded (models: []). No human mathematician has yet refereed the proof.
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None on the 7 compared main results (Challenge.lean restates all 7 theorems over proof-free Mathlib-only definitions bridged directly to XYXAvoid.FewestFragments in Solution.lean; Lemma 4 states the unconditional combinatorial partition of all 4,096 masks by the specified upper antichain min7 and lower antichain max5, while unconditional avoidability is proved here for S_1 and unavoidability for M_1..M_5, establishing the exact 9-fragment threshold without claiming avoidability proofs for the remaining six graphs of min7)."
+  divergences: "None on the 7 compared declarations (2 main theorems and 5 supporting results; Challenge.lean restates all 7 declarations over proof-free Mathlib-only definitions bridged directly to XYXAvoid.FewestFragments in Solution.lean; Lemma 4 states the unconditional combinatorial partition of all 4,096 masks by the specified upper antichain min7 and lower antichain max5, while unconditional avoidability is proved here for S_1 and unavoidability for M_1..M_5, establishing the exact 9-fragment threshold without claiming avoidability proofs for the remaining six graphs of min7)."
 
 review:
   status: unchecked
@@ -146,5 +194,4 @@ alignment:
       lean: "XYXAvoid.Challenge.five_maximal_unavoidable"
       module: "Solution"
       status: proved
-
-acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Pascal Ochem, Jeffrey Shallit, and OEIS Foundation Inc. and cited authors in sources."
+acknowledgements: "Built on Lean 4 and Mathlib; neighbouring results found in the full prior-work search: P. Ochem, A family of formulas with reversal of arbitrarily high avoidability index (arXiv:2103.07693, 2021)."

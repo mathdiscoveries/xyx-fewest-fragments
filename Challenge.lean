@@ -13,9 +13,10 @@ public import Mathlib.GroupTheory.Perm.Basic
 /-!
 # The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula: Challenge Statements
 
-Self-contained Mathlib-only challenge specification for all 7 of 7 proved main
-results (zero project imports and zero `by` tactic blocks inside definitions so
-Palomar Comparator matches kernel expressions identically).
+Self-contained Mathlib-only challenge specification for both main theorems (2 of 2
+main results) and 5 supporting results (7 compared declarations) (zero project imports
+and zero `by` tactic blocks inside definitions so Palomar Comparator matches kernel
+expressions identically).
 -/
 
 @[expose] public section
@@ -294,7 +295,7 @@ def fSigma : Bool → List Bool
 /-- The infinite binary fixed point `W_sigma = fSigma^ω(0)`. -/
 def W_sigma (i : ℕ) : Bool := (iterMorph fSigma i [false]).getD i false
 
-/-! ### Compared main results (7 of 7 proved main results) -/
+/-! ### Compared declarations (2 main theorems and 5 supporting results; 7 total) -/
 
 /-- Theorem 1: No loopless 4-vertex digraph with at most 8 arcs is 2-avoidable. -/
 theorem four_var_le8_unavoidable_uncond (m : Mask4) (h8 : arcCount m.val ≤ 8) :

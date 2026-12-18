@@ -12,7 +12,7 @@ import Mathlib.Tactic.FinCases
 # Literal-Mode Statement-Fidelity Sanity Checks for `XYXAvoid.Challenge`
 
 Affirmative and negative tests covering all 49 definitions in `Challenge.lean`
-and pure-kernel non-vacuity witnesses for all 5 quantified compared theorems
+and pure-kernel hypothesis-satisfiability witnesses and binder-inhabitation checks for all 5 quantified compared theorems
 (`thm_nine_suffice` and `lem_card_classes_complete` have 0 leading binders).
 -/
 
@@ -299,7 +299,7 @@ theorem fSigma_neg : fSigma false ≠ fSigma true := by decide
 theorem W_sigma_pos : W_sigma 0 = false := by decide
 theorem W_sigma_neg : W_sigma 2 ≠ false := by decide
 
-/-! ## Non-Vacuity Witnesses (All 5 Quantified Compared Theorems) -/
+/-! ## Hypothesis-Satisfiability Witnesses and Binder-Inhabitation Checks (All 5 Quantified Compared Theorems) -/
 
 theorem four_var_le8_unavoidable_uncond_nonvacuous :
     ∃ (m : Mask4) (_ : arcCount m.val ≤ 8), True :=

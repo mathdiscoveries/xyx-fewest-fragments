@@ -393,7 +393,7 @@ private theorem max5_prop_eq :
   · rw [← hj, ← avoidable2_iff_lib]; exact h j
   · rw [avoidable2_iff_lib, hj]; exact h j
 
-/-! ### Compared main results (7 of 7 proved main results) -/
+/-! ### Compared declarations (2 main theorems and 5 supporting results; 7 total) -/
 
 /-- Theorem 1: No loopless 4-vertex digraph with at most 8 arcs is 2-avoidable. -/
 theorem four_var_le8_unavoidable_uncond (m : Mask4) (h8 : arcCount m.val ≤ 8) :

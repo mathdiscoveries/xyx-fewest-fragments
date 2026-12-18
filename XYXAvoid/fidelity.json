@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "b71615e518c92783da86dbf2a15da4143390a6ab00127458a2b78f73ee2a83e3",
+  "sources_sha256": "2994763717b754c6be176df0a079a3c52ff55cb442679458b93694ffa0a0505d",
   "claims": [
     {
       "claim_id": "claim-01-four_var_le8_unavoidable_uncond",
@@ -79,5 +79,6 @@
       "status": "safe",
       "justification": "The kernel receipt identifies HMod.hMod at Nat. In hasBit the modulus is the literal 2, applied after division. Equality of the remainder with 1 reads precisely the selected bit. XYXAvoidSanity.hasBit_pos and hasBit_neg exercise set and clear bits of the same mask."
     }
-  ]
+  ],
+  "shipped_source_files": 59
 }
