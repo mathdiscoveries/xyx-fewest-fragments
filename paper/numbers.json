@@ -1349,7 +1349,7 @@
     "classes_9_avoid": {
       "auxiliary": true,
       "key": "classes_9_avoid",
-      "note": "9-arc avoidable classes",
+      "note": "9-arc classes above min7 (computed by embedding)",
       "ratio": null,
       "raw": "6",
       "tex": "6",
@@ -1367,7 +1367,7 @@
     "classes_9_unavoid": {
       "auxiliary": true,
       "key": "classes_9_unavoid",
-      "note": "9-arc unavoidable classes",
+      "note": "9-arc classes below M1..M5 (computed by embedding)",
       "ratio": null,
       "raw": "7",
       "tex": "7",
@@ -1385,7 +1385,7 @@
     "classes_avoid": {
       "auxiliary": false,
       "key": "classes_avoid",
-      "note": "2-avoidable non-empty classes",
+      "note": "Non-empty classes above min7 (computed by embedding)",
       "ratio": null,
       "raw": "12",
       "tex": "12",
@@ -1412,7 +1412,7 @@
     "classes_unavoid": {
       "auxiliary": false,
       "key": "classes_unavoid",
-      "note": "Unavoidable non-empty classes",
+      "note": "Non-empty classes below M1..M5 (computed by embedding)",
       "ratio": null,
       "raw": "205",
       "tex": "205",
@@ -1430,7 +1430,7 @@
     "m1_max_len": {
       "auxiliary": false,
       "key": "m1_max_len",
-      "note": "Verified sharp avoiding witness length for M1",
+      "note": "Length of the right-maximal avoiding witness for M1 (longest, by the full tree)",
       "ratio": null,
       "raw": "81",
       "tex": "81",
@@ -1457,7 +1457,7 @@
     "m1_tree_avoid": {
       "auxiliary": false,
       "key": "m1_tree_avoid",
-      "note": "Total binary words avoiding M1",
+      "note": "Non-empty binary words avoiding M1",
       "ratio": null,
       "raw": "31058",
       "tex": "31{,}058",
@@ -1475,7 +1475,7 @@
     "m2_max_len": {
       "auxiliary": false,
       "key": "m2_max_len",
-      "note": "Verified sharp avoiding witness length for M2",
+      "note": "Length of the right-maximal avoiding witness for M2 (that none is longer comes from external searches)",
       "ratio": null,
       "raw": "88",
       "tex": "88",
@@ -1484,7 +1484,7 @@
     "m3_max_len": {
       "auxiliary": false,
       "key": "m3_max_len",
-      "note": "Verified sharp avoiding witness length for M3",
+      "note": "Length of the right-maximal avoiding witness for M3 (that none is longer comes from external searches)",
       "ratio": null,
       "raw": "101",
       "tex": "101",
@@ -1493,7 +1493,7 @@
     "m4_max_len": {
       "auxiliary": false,
       "key": "m4_max_len",
-      "note": "Verified sharp avoiding witness length for M4",
+      "note": "Length of the right-maximal avoiding witness for M4 (that none is longer comes from external searches)",
       "ratio": null,
       "raw": "164",
       "tex": "164",
@@ -1502,7 +1502,7 @@
     "m5_max_len": {
       "auxiliary": false,
       "key": "m5_max_len",
-      "note": "Verified sharp avoiding witness length for M5",
+      "note": "Length of the right-maximal avoiding witness for M5 (that none is longer comes from external searches)",
       "ratio": null,
       "raw": "163",
       "tex": "163",

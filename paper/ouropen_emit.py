@@ -1,9 +1,9 @@
 """Zero-dependency value emitter for hermetic `compute.py` scripts.
 
 `compute.py` runs in an isolated staging directory with ZERO read access to
-any `.tex`, `.pdf`, `paper.toml`, or `claims.*` file. Every computed number,
-number word, ordered ratio, or table row printed in the manuscript must be
-emitted through this helper so `numbers.gen.tex` can be generated
+any `.tex`, `.pdf`, `paper.toml`, or `claims.*` file. Every number, number
+word, ordered ratio, or table row that `compute.py` computes and the manuscript
+prints must be emitted through this helper so `numbers.gen.tex` can be generated
 deterministically and audited in milliseconds.
 """
 

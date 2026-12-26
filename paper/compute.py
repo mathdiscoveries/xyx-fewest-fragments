@@ -1,12 +1,15 @@
-"""Hermetic exact replay of every computed number in the xyx-fewest-fragments manuscript.
+"""Hermetic exact replay of the finite computations listed below for the xyx-fewest-fragments manuscript.
 
-Zero external dependencies (Python standard library + `ouropen_emit`). Replays:
+Zero external dependencies (Python standard library + `ouropen_emit`). Not replayed here, and
+quoted in the paper from external runs: the full tree searches for M2..M5 (tested and avoiding
+counts and the upper bounds on their longest avoiding words) and the sizes of the external
+descent runs. Replays:
   1. Complete S_4 orbit census of all 2^12 = 4,096 loopless digraphs on 4 vertices
      (218 total classes, 217 non-empty), exact Lean 12-bit masks for the 7 minimal
      and 5 boundary classes (max5), antichain/disjointness checks, exact 12 / 205
      dichotomy, 197 <= 8-arc classes covered by M1..M5, and exact arc-count table.
   2. Worked 14-letter occurrence of F_G5 in alpha(nar)[:14] = 01101001101101 with
-     A = 1, B = 0, C = 10, D = 01, exact 1-based positions, shortest prefix 13,
+     A = 1, B = 0, C = 10, D = 01, shortest prefix 13,
      contrast against F_S1 (0 occurrences in all 14 letters), warm-up one-arrow
      ABA tree (lengths 1..4, 26 words tested), and cube-freeness witness 000.
   3. Coding and iterate lengths of sigma (0 -> 001011, 1 -> 0011001) and companion
@@ -356,11 +359,11 @@ def main() -> int:
     unavoid_count = sum(v[0] for v in by_arcs.values())
     le8_unavoid = sum(by_arcs[k][0] for k in range(1, 9))
     le8_avoid = sum(by_arcs[k][1] for k in range(1, 9))
-    em.emit("classes_avoid", avoid_count, note="2-avoidable non-empty classes")
-    em.emit("classes_unavoid", unavoid_count, note="Unavoidable non-empty classes")
+    em.emit("classes_avoid", avoid_count, note="Non-empty classes above min7 (computed by embedding)")
+    em.emit("classes_unavoid", unavoid_count, note="Non-empty classes below M1..M5 (computed by embedding)")
     em.emit("classes_le8", le8_unavoid, note="Non-empty classes with <= 8 arcs")
-    em.emit("classes_9_avoid", by_arcs[9][1], note="9-arc avoidable classes", auxiliary=True)
-    em.emit("classes_9_unavoid", by_arcs[9][0], note="9-arc unavoidable classes", auxiliary=True)
+    em.emit("classes_9_avoid", by_arcs[9][1], note="9-arc classes above min7 (computed by embedding)", auxiliary=True)
+    em.emit("classes_9_unavoid", by_arcs[9][0], note="9-arc classes below M1..M5 (computed by embedding)", auxiliary=True)
     em.emit("classes_9_total", by_arcs[9][0] + by_arcs[9][1], note="9-arc total classes", auxiliary=True)
     em.check("census_totals", avoid_count == 12 and unavoid_count == 205 and le8_unavoid == 197 and le8_avoid == 0)
 
@@ -458,7 +461,7 @@ def main() -> int:
         em.check(f"{name}_witness_ext0", find_occurrence(G, witness + "0") is not None)
         em.check(f"{name}_witness_ext1", find_occurrence(G, witness + "1") is not None)
         max_lens[name] = len(witness)
-        em.emit(f"{name.lower()}_max_len", len(witness), note=f"Verified sharp avoiding witness length for {name}")
+        em.emit(f"{name.lower()}_max_len", len(witness), note=f"Length of the right-maximal avoiding witness for {name}" + (" (longest, by the full tree)" if name == "M1" else " (that none is longer comes from external searches)"))
 
     em.emit("max5_force_len", max(max_lens.values()) + 1, note="max(M1..M5 witness lengths) + 1")
 
@@ -466,7 +469,7 @@ def main() -> int:
     m1_max = max(t_m1.counts)
     m1_avoid = sum(t_m1.counts.values())
     m1_peak_n, m1_peak_cnt = max(t_m1.counts.items(), key=lambda kv: kv[1])
-    em.emit("m1_tree_avoid", m1_avoid, note="Total binary words avoiding M1")
+    em.emit("m1_tree_avoid", m1_avoid, note="Non-empty binary words avoiding M1")
     em.emit("m1_tree_tested", t_m1.tested, note="Total binary words tested in M1 tree")
     em.emit("m1_peak_n", m1_peak_n, note="Length attaining peak M1-avoiding count")
     em.emit("m1_peak_cnt", m1_peak_cnt, note="Peak M1-avoiding count")
