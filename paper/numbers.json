@@ -1,0 +1,1620 @@
+{
+  "checks": [
+    {
+      "detail": "511 == 511",
+      "name": "mask_S1",
+      "ok": true
+    },
+    {
+      "detail": "2303 == 2303",
+      "name": "mask_G2",
+      "ok": true
+    },
+    {
+      "detail": "895 == 895",
+      "name": "mask_G3",
+      "ok": true
+    },
+    {
+      "detail": "3295 == 3295",
+      "name": "mask_G4",
+      "ok": true
+    },
+    {
+      "detail": "1887 == 1887",
+      "name": "mask_G5",
+      "ok": true
+    },
+    {
+      "detail": "3511 == 3511",
+      "name": "mask_G6",
+      "ok": true
+    },
+    {
+      "detail": "3455 == 3455",
+      "name": "mask_S10",
+      "ok": true
+    },
+    {
+      "detail": "1791 == 1791",
+      "name": "mask_M1",
+      "ok": true
+    },
+    {
+      "detail": "1407 == 1407",
+      "name": "mask_M2",
+      "ok": true
+    },
+    {
+      "detail": "2431 == 2431",
+      "name": "mask_M3",
+      "ok": true
+    },
+    {
+      "detail": "3423 == 3423",
+      "name": "mask_M4",
+      "ok": true
+    },
+    {
+      "detail": "3487 == 3487",
+      "name": "mask_M5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "classes_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "min7_antichain",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "max5_antichain",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "disjoint_antichains",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_73",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_75",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_76",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_77",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_79",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_81",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_83",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_84",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_85",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_86",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_87",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_90",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_91",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_92",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_93",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_94",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_95",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_98",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_99",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_102",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_103",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_106",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_107",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_108",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_109",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_110",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_111",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_115",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_116",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_117",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_118",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_119",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_122",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_123",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_124",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_125",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_126",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_127",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_219",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_220",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_221",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_223",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_228",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_229",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_230",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_231",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_237",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_238",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_239",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_246",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_247",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_255",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_292",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_293",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_295",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_301",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_302",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_303",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_310",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_311",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_319",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_365",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_367",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_373",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_375",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_382",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_383",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_511",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_585",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_587",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_591",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_593",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_594",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_595",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_596",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_597",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_598",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_599",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_601",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_602",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_603",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_604",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_605",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_606",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_607",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_625",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_626",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_627",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_630",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_631",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_633",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_634",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_635",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_638",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_639",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_659",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_660",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_661",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_663",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_666",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_667",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_669",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_670",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_671",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_674",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_675",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_678",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_679",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_683",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_686",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_687",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_694",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_695",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_703",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_729",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_731",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_732",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_733",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_735",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_737",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_739",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_741",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_742",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_743",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_745",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_746",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_747",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_748",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_749",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_750",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_751",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_753",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_755",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_756",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_757",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_758",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_759",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_761",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_762",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_763",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_764",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_765",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_766",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_767",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_819",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_822",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_823",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_826",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_827",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_830",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_831",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_875",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_876",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_877",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_879",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_883",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_885",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_886",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_887",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_891",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_892",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_893",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_894",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_895",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_947",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_949",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_951",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_955",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_957",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_958",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_959",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1019",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1020",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1021",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1023",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1755",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1757",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1758",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1759",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1782",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1783",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1791",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1883",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1887",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1907",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1911",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1917",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1918",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_1919",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_2029",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_2031",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_2039",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_2047",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dichotomy_4095",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_totals",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "nar13_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "g5_in_w14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s1_absent_w14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s1_missing_under_h",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "aba_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cube_witness",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sigma_bifix",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "nar_codes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sigma_recurrence",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w_1000_avoids_S1_S10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w_occ_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "alpha_1000_avoids_S1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gamma_1000_avoids_S1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M1_witness_avoids",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M1_witness_ext0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M1_witness_ext1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M2_witness_avoids",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M2_witness_ext0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M2_witness_ext1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M3_witness_avoids",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M3_witness_ext0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M3_witness_ext1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M4_witness_avoids",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M4_witness_ext0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M4_witness_ext1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M5_witness_avoids",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M5_witness_ext0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "M5_witness_ext1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m1_tree_exact",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "scan_len",
+      "note": "input_param: exact prefix scan length",
+      "raw": "1000"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "census_rows": "1 & 1 & 1 & 0 \\\\\n2 & 5 & 5 & 0 \\\\\n3 & 13 & 13 & 0 \\\\\n4 & 27 & 27 & 0 \\\\\n5 & 38 & 38 & 0 \\\\\n6 & 48 & 48 & 0 \\\\\n7 & 38 & 38 & 0 \\\\\n8 & 27 & 27 & 0 \\\\\n\\midrule\n$\\le 8$ subtotal & 197 & 197 & 0 \\\\\n\\midrule\n9 & 13 & 7 & 6 \\\\\n10 & 5 & 1 & 4 \\\\\n11 & 1 & 0 & 1 \\\\\n12 & 1 & 0 & 1 \\\\\n\\midrule\nTotal & 217 & 205 & 12 \\\\"
+  },
+  "values": {
+    "aba_max_len": {
+      "auxiliary": false,
+      "key": "aba_max_len",
+      "note": "Longest binary word avoiding ABA",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "aba_tested": {
+      "auxiliary": false,
+      "key": "aba_tested",
+      "note": "Words tested in one-arrow ABA tree",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "classes_9_avoid": {
+      "auxiliary": true,
+      "key": "classes_9_avoid",
+      "note": "9-arc avoidable classes",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "classes_9_total": {
+      "auxiliary": true,
+      "key": "classes_9_total",
+      "note": "9-arc total classes",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "classes_9_unavoid": {
+      "auxiliary": true,
+      "key": "classes_9_unavoid",
+      "note": "9-arc unavoidable classes",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "classes_all": {
+      "auxiliary": false,
+      "key": "classes_all",
+      "note": "All S_4 classes including empty",
+      "ratio": null,
+      "raw": "218",
+      "tex": "218",
+      "word": "two hundred eighteen"
+    },
+    "classes_avoid": {
+      "auxiliary": false,
+      "key": "classes_avoid",
+      "note": "2-avoidable non-empty classes",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "classes_le8": {
+      "auxiliary": false,
+      "key": "classes_le8",
+      "note": "Non-empty classes with <= 8 arcs",
+      "ratio": null,
+      "raw": "197",
+      "tex": "197",
+      "word": "one hundred ninety-seven"
+    },
+    "classes_nonempty": {
+      "auxiliary": false,
+      "key": "classes_nonempty",
+      "note": "Non-empty S_4 classes",
+      "ratio": null,
+      "raw": "217",
+      "tex": "217",
+      "word": "two hundred seventeen"
+    },
+    "classes_unavoid": {
+      "auxiliary": false,
+      "key": "classes_unavoid",
+      "note": "Unavoidable non-empty classes",
+      "ratio": null,
+      "raw": "205",
+      "tex": "205",
+      "word": "two hundred five"
+    },
+    "g5_short_prefix": {
+      "auxiliary": false,
+      "key": "g5_short_prefix",
+      "note": "Shortest prefix of w14 containing F_G5",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "m1_max_len": {
+      "auxiliary": false,
+      "key": "m1_max_len",
+      "note": "Verified sharp avoiding witness length for M1",
+      "ratio": null,
+      "raw": "81",
+      "tex": "81",
+      "word": "eighty-one"
+    },
+    "m1_peak_cnt": {
+      "auxiliary": false,
+      "key": "m1_peak_cnt",
+      "note": "Peak M1-avoiding count",
+      "ratio": null,
+      "raw": "752",
+      "tex": "752",
+      "word": "seven hundred fifty-two"
+    },
+    "m1_peak_n": {
+      "auxiliary": false,
+      "key": "m1_peak_n",
+      "note": "Length attaining peak M1-avoiding count",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "m1_tree_avoid": {
+      "auxiliary": false,
+      "key": "m1_tree_avoid",
+      "note": "Total binary words avoiding M1",
+      "ratio": null,
+      "raw": "31058",
+      "tex": "31{,}058",
+      "word": "thirty-one thousand fifty-eight"
+    },
+    "m1_tree_tested": {
+      "auxiliary": false,
+      "key": "m1_tree_tested",
+      "note": "Total binary words tested in M1 tree",
+      "ratio": null,
+      "raw": "62118",
+      "tex": "62{,}118",
+      "word": "sixty-two thousand one hundred eighteen"
+    },
+    "m2_max_len": {
+      "auxiliary": false,
+      "key": "m2_max_len",
+      "note": "Verified sharp avoiding witness length for M2",
+      "ratio": null,
+      "raw": "88",
+      "tex": "88",
+      "word": "eighty-eight"
+    },
+    "m3_max_len": {
+      "auxiliary": false,
+      "key": "m3_max_len",
+      "note": "Verified sharp avoiding witness length for M3",
+      "ratio": null,
+      "raw": "101",
+      "tex": "101",
+      "word": "one hundred one"
+    },
+    "m4_max_len": {
+      "auxiliary": false,
+      "key": "m4_max_len",
+      "note": "Verified sharp avoiding witness length for M4",
+      "ratio": null,
+      "raw": "164",
+      "tex": "164",
+      "word": "one hundred sixty-four"
+    },
+    "m5_max_len": {
+      "auxiliary": false,
+      "key": "m5_max_len",
+      "note": "Verified sharp avoiding witness length for M5",
+      "ratio": null,
+      "raw": "163",
+      "tex": "163",
+      "word": "one hundred sixty-three"
+    },
+    "max5_force_len": {
+      "auxiliary": false,
+      "key": "max5_force_len",
+      "note": "max(M1..M5 witness lengths) + 1",
+      "ratio": null,
+      "raw": "165",
+      "tex": "165",
+      "word": "one hundred sixty-five"
+    },
+    "pairs_alpha_1000": {
+      "auxiliary": false,
+      "key": "pairs_alpha_1000",
+      "note": "Distinct xyx-pairs in alpha(nar)[:1000]",
+      "ratio": null,
+      "raw": "1084177",
+      "tex": "1{,}084{,}177",
+      "word": null
+    },
+    "pairs_gamma_1000": {
+      "auxiliary": false,
+      "key": "pairs_gamma_1000",
+      "note": "Distinct xyx-pairs in gamma(nar)[:1000]",
+      "ratio": null,
+      "raw": "1043908",
+      "tex": "1{,}043{,}908",
+      "word": null
+    },
+    "pairs_w_1000": {
+      "auxiliary": false,
+      "key": "pairs_w_1000",
+      "note": "Distinct xyx-pairs in w[:1000]",
+      "ratio": null,
+      "raw": "982223",
+      "tex": "982{,}223",
+      "word": "nine hundred eighty-two thousand two hundred twenty-three"
+    },
+    "scan_len": {
+      "auxiliary": false,
+      "key": "scan_len",
+      "note": "input_param: exact prefix scan length",
+      "ratio": null,
+      "raw": "1000",
+      "tex": "1{,}000",
+      "word": "one thousand"
+    },
+    "sigma_len2": {
+      "auxiliary": false,
+      "key": "sigma_len2",
+      "note": "|sigma^2(0)|",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "sigma_len3": {
+      "auxiliary": false,
+      "key": "sigma_len3",
+      "note": "|sigma^3(0)|",
+      "ratio": null,
+      "raw": "252",
+      "tex": "252",
+      "word": "two hundred fifty-two"
+    },
+    "sigma_len4": {
+      "auxiliary": false,
+      "key": "sigma_len4",
+      "note": "|sigma^4(0)|",
+      "ratio": null,
+      "raw": "1629",
+      "tex": "1{,}629",
+      "word": "one thousand six hundred twenty-nine"
+    },
+    "sigma_len5": {
+      "auxiliary": false,
+      "key": "sigma_len5",
+      "note": "|sigma^5(0)|",
+      "ratio": null,
+      "raw": "10530",
+      "tex": "10{,}530",
+      "word": "ten thousand five hundred thirty"
+    },
+    "total_masks": {
+      "auxiliary": false,
+      "key": "total_masks",
+      "note": "2^12 loopless digraphs on 4 vertices",
+      "ratio": null,
+      "raw": "4096",
+      "tex": "4{,}096",
+      "word": "four thousand ninety-six"
+    },
+    "w_occ_g2_g5": {
+      "auxiliary": false,
+      "key": "w_occ_g2_g5",
+      "note": "Shortest occurrence of G2..G5 in w",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "w_occ_g6": {
+      "auxiliary": false,
+      "key": "w_occ_g6",
+      "note": "Shortest occurrence of G6 in w",
+      "ratio": null,
+      "raw": "141",
+      "tex": "141",
+      "word": "one hundred forty-one"
+    }
+  }
+}
