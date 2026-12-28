@@ -122,6 +122,73 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Abstract and bibliographic metadata inspected only; full text not read. Contextual background on formulas with reversal."
+  - title: "On some interesting ternary formulas"
+    authors:
+      - "Pascal Ochem"
+      - "Matthieu Rosenfeld"
+    id: "arXiv:1706.03233"
+    type: paper
+    location: "https://arxiv.org/abs/1706.03233"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Avoiding conjugacy classes on the 5-letter alphabet"
+    authors:
+      - "Golnaz Badkobeh"
+      - "Pascal Ochem"
+    id: "arXiv:1811.08231"
+    type: paper
+    location: "https://arxiv.org/abs/1811.08231"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The undirected repetition threshold and undirected pattern avoidance"
+    authors:
+      - "James D. Currie"
+      - "Lucas Mol"
+    id: "arXiv:2006.07474"
+    type: paper
+    location: "https://arxiv.org/abs/2006.07474"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Doubled patterns with reversal and square-free doubled patterns"
+    authors:
+      - "Antoine Domenech"
+      - "Pascal Ochem"
+    id: "arXiv:2105.04673"
+    type: paper
+    location: "https://arxiv.org/abs/2105.04673"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Half-flips are 5-avoidable"
+    authors:
+      - "Pascal Ochem"
+    id: "arXiv:2605.18811"
+    type: paper
+    location: "https://arxiv.org/abs/2605.18811"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The avoidability indices of formulas"
+    authors:
+      - "Pascal Ochem"
+    id: "arXiv:2612.26006"
+    type: paper
+    location: "https://arxiv.org/abs/2612.26006"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Undecidability of binary avoidability for triples of distinct variables"
+    authors:
+      - "Pascal Ochem"
+    id: "arXiv:2612.33867"
+    type: paper
+    location: "https://arxiv.org/abs/2612.33867"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

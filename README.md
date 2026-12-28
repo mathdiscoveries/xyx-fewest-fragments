@@ -30,5 +30,12 @@ No human mathematician has yet refereed the proof.
 - **Pascal Ochem and Matthieu Rosenfeld**, *"Avoidability of formulas with two variables"* (`doi:10.37236/6536`, `https://arxiv.org/abs/1606.03955`, *Electronic Journal of Combinatorics* 24(4), 2017, #P4.30) — Abstract and bibliographic metadata inspected only; full text not read. Contextual background on 2-avoidability of formulas with two variables.
 - **Guilhem Gamard, Pascal Ochem, Gwénaël Richomme, and Patrice Séébold**, *"Avoidability of circular formulas"* (`doi:10.1016/j.tcs.2017.11.014`, `https://arxiv.org/abs/1610.04439`, *Theoretical Computer Science* 726, 2018, 1–4) — Abstract and bibliographic metadata inspected only; full text not read. Contextual background on circular formulas.
 - **James D. Currie, Lucas Mol, and Narad Rampersad**, *"Avoidance bases for formulas with reversal"* (`https://arxiv.org/abs/1711.08025`, *Theoretical Computer Science* 738, 2018, 25–41) — Abstract and bibliographic metadata inspected only; full text not read. Contextual background on formulas with reversal.
+- Pascal Ochem, Matthieu Rosenfeld, "On some interesting ternary formulas" ([arXiv:1706.03233](https://arxiv.org/abs/1706.03233)).
+- Golnaz Badkobeh, Pascal Ochem, "Avoiding conjugacy classes on the 5-letter alphabet" ([arXiv:1811.08231](https://arxiv.org/abs/1811.08231)).
+- James D. Currie, Lucas Mol, "The undirected repetition threshold and undirected pattern avoidance" ([arXiv:2006.07474](https://arxiv.org/abs/2006.07474)).
+- Antoine Domenech, Pascal Ochem, "Doubled patterns with reversal and square-free doubled patterns" ([arXiv:2105.04673](https://arxiv.org/abs/2105.04673)).
+- Pascal Ochem, "Half-flips are 5-avoidable" ([arXiv:2605.18811](https://arxiv.org/abs/2605.18811)).
+- Pascal Ochem, "The avoidability indices of formulas" ([arXiv:2612.26006](https://arxiv.org/abs/2612.26006)).
+- Pascal Ochem, "Undecidability of binary avoidability for triples of distinct variables" ([arXiv:2612.33867](https://arxiv.org/abs/2612.33867)).
 
 Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
