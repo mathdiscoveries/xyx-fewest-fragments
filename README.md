@@ -1,4 +1,4 @@
-# The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula
+# Fewest Fragments of a 2-Avoidable 4-Variable xyx-Formula (Exact 9)
 
 Pure-kernel Lean 4.35 + Mathlib formalization covering **both main theorems (2 of 2 main results, 100%) and 5 supporting results** establishing that `9` is the exact minimum number of fragments of a 2-avoidable loopless four-variable `xyx`-formula (`7` compared theorems in `Challenge.lean` / `Solution.lean`; `Solution.lean` and the audited `XYXAvoid` proof library contain zero `sorry`, zero `native_decide`, and only the standard axioms `propext`, `Classical.choice`, and `Quot.sound`, while `Challenge.lean` intentionally holds the 7 Palomar Comparator `sorry` statement placeholders, checked against `Solution.lean` by Palomar Comparator after submission).
 
@@ -38,4 +38,4 @@ No human mathematician has yet refereed the proof.
 - Pascal Ochem, "The avoidability indices of formulas" ([arXiv:2612.26006](https://arxiv.org/abs/2612.26006)).
 - Pascal Ochem, "Undecidability of binary avoidability for triples of distinct variables" ([arXiv:2612.33867](https://arxiv.org/abs/2612.33867)).
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

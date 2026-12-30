@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
+  name: "Fewest Fragments of a 2-Avoidable 4-Variable xyx-Formula (Exact 9)"
   description: >-
     Answers a question of Ochem and Rosenfeld (2021) by determining the exact minimum number of
     fragments of a 2-avoidable loopless four-variable xyx-formula: 9 fragments suffice, and 8 do
@@ -27,7 +27,7 @@ classification:
   msc2020: ["68R15", "05C20"]
 
 sources:
-  - title: "The Fewest Fragments of a 2-Avoidable Four-Variable xyx-Formula"
+  - title: "Fewest Fragments of a 2-Avoidable 4-Variable xyx-Formula (Exact 9)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25384512"
